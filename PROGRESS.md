@@ -1,0 +1,2 @@
+# Misiunea 001
+Am separat eseul V9.0 de contribuțiile AI. Am executat șapte modele și exemplul vehiculului. Cele nouă teste Python au trecut, inclusiv toate cele 512 grafuri orientate pe trei noduri cu bucle permise. Lean 4.14.0 a verificat trei leme. Am consemnat cinci contraexemple și două surse bibliografice. Rămân deschise verificarea independentă, studiul bibliografic extins și validarea modelului REGENESIS. Nu avem documente V1–V8.

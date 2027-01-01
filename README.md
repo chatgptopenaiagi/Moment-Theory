@@ -1,0 +1,22 @@
+# MOMENT THEORY ♾
+**Mathematical Theory of Conditional Possibility, Accessibility and Observer Limitations**
+
+Founder and Concept Originator — Mihai-Bogdan Simion
+
+Private research prototype 0.1.0 · [Română](docs/ro.md) · [Deutsch](docs/de.md) · [Original V9.0](01-Origins/V9.0.ro.txt)
+
+Which target is unreachable, for whom, under which conditions and until when? For a 10 km trip at 40 km/h with 12 minutes of power, the shortfall is 2 km. Holding speed fixed, three extra minutes suffice. The model assumes independent parameters. [C5](COUNTEREXAMPLES.md) challenges that assumption.
+
+Start with [foundations](MATHEMATICAL_FOUNDATIONS.md), [claim status](SCIENTIFIC_STATUS.md), [graph proof](03-Mathematics/README.md), [experiments](13-Experiments/README.md) and [open questions](OPEN_QUESTIONS.md). See [authorship](AUTHORS.md) and [literature](BIBLIOGRAPHY.md) for provenance.
+
+## Reproduce from the repository root
+
+Python 3.10+ standard library and Lean 4.14.0. Python and Lean run independently.
+
+```sh
+python3 -m unittest discover -s 10-Simulations -v
+python3 10-Simulations/moment.py | diff -u 13-Experiments/results.json -
+lean 11-Formal-Proofs/Moment.lean
+```
+
+An empty diff means the output matches. Lean prints axiom dependencies. Keep all material private pending explicit founder authorization.
