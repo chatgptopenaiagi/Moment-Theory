@@ -24,3 +24,18 @@ def pick(worlds, costs, available):
     scores = {i:value(worlds,lambda w:w[i],costs[i])["guaranteed_eliminations_per_cost"]
               for i in available}
     return min(scores,key=lambda i:(-scores[i],costs[i],i)) if scores else None
+
+
+def decision_value(worlds,test,weights,decision,cost):
+    """Probability an unresolved decision becomes unique, given an explicit prior."""
+    result=value(worlds,test,cost,weights)
+    if weights is None:
+        return result
+    labels={decision(w) for w in worlds}
+    outcomes={}
+    for w in worlds:
+        outcomes.setdefault(test(w),set()).add(decision(w))
+    resolved=sum(p for w,p in zip(worlds,weights) if len(outcomes[test(w)])==1)
+    result["change_probability"]=resolved if len(labels)>1 else 0
+    result["change_per_cost"]=result["change_probability"]/cost
+    return result

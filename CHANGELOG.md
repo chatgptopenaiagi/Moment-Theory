@@ -6,3 +6,6 @@ Added MIDE-10.0.1, a standalone checker, finite intervention bounds, exact synch
 
 ## 0.3.0 · Experimental V11.0 · 2027-01-01
 Preserved v10.0-mide at a0b257e. Added full-snapshot certificate binding, model deltas, retrospective classifications, separate cost ledgers and reusable setup thresholds. Preregistered MIDE-REAL-001 before device inspection. Retained failed loader and CPU pilot evidence alongside paired runs. No changes to the V9.0 essay, V10 solver or independent REGENESIS projects.
+
+## 0.4.0 · Experimental V12.0 · 2027-01-01
+Preserved V11 as v11.0-evidence. Added scoped observations, two graph bounds, independent evidence replay, selector comparisons, 180 controlled decisions and four Lean results. Recorded authorization and publication review. No license selected.

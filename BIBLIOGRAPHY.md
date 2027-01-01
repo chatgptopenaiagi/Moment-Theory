@@ -44,3 +44,13 @@ Publisher pages, abstracts and engineering documentation. Earlier planning, coun
 |[llama.cpp build documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)|Vulkan source-build alternative. Local Termux package metadata and runtime logs take precedence for this build.|
 
 Known results include relation inclusion, accounting identities and cost thresholds. Version-bound replay with staged device evidence is a project design choice. Its value for reducing false diagnoses remains a testable question. No priority claim.
+
+## V12.0 · Evidence and experiment selection
+
+|Reference|Relationship and limits|
+|---|---|
+|P. Cousot and R. Cousot, [Abstract Interpretation](https://www.di.ens.fr/~cousot/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf), POPL 1977|Conservative approximation and reachability predate this work. V12 assumes coverage, without a sound abstraction construction from physical semantics.|
+|[Complexity Results in Epistemic Planning](https://ijcai.org/proceedings/2015/395), IJCAI 2015|Planning over knowledge and observations is established. A tagged finite graph does not implement general dynamic epistemic logic.|
+|[Variational Bayesian Optimal Experimental Design](https://arxiv.org/abs/1903.05480)|Expected information gain is an established objective. Small enumerated partitions suffice here. The phone trial has no estimated prior.|
+
+See the earlier entries for Reiter on diagnosis, Göbelbecker et al. on planning changes, reachability and inductive invariants, active learning and value of information. Choosing a test, selecting a repair and proving a negative answer are different decisions. The empirical question is whether an agent can use these distinctions reliably. No claim of mathematical priority.

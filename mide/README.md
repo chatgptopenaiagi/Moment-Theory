@@ -1,6 +1,6 @@
 # MIDE · Mathematical Impossibility Diagnostic Engine
 
-Experimental extension of MOMENT THEORY V10.0. Founder and Concept Originator — Mihai-Bogdan Simion. Private. [Results in Romanian](RESULTS.md) · [Formal scope](../11-Formal-Proofs/README.md) · [Prior art](../BIBLIOGRAPHY.md)
+Experimental extension of MOMENT THEORY V10.0. Founder and Concept Originator — Mihai-Bogdan Simion. [Results in Romanian](RESULTS.md) · [Formal scope](../11-Formal-Proofs/README.md) · [Prior art](../BIBLIOGRAPHY.md)
 
 ## Reproduction
 

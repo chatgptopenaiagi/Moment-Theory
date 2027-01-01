@@ -10,3 +10,5 @@
 - Q9 When can a changed model reuse only a verified fragment of a prior certificate without full replay?
 - Q10 Does the amortized time saving survive model drift and hidden setup labor in blinded technical trials?
 - Q11 Which placements of weights, batches and layer counts improve Mali throughput under fixed output-quality constraints?
+- Q12 How should stale, contradictory or selectively missing evidence change coverage bounds in a drifting environment?
+- Q13 Does the one-task selector advantage persist under hidden, counterbalanced response labels and independent test families?

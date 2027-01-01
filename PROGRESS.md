@@ -14,3 +14,6 @@ MIDE-REAL-001 a confirmat Mali-G57 MC2 și execuția hibridă cu 4/37 straturi. 
 Două probe exploratorii cu --no-host au atins 1,24 și 1,45 tokeni/s. Maximele observate de swap au crescut. Ipoteza reducerii swap-ului nu este susținută de aceste probe.
 
 Control final — 39 teste Python trecute, 13 certificate sau abțineri reverificate pentru V11.0, calculele pragului controlate în SymPy, PARI/GP, Octave și Maxima. Exemplul de 96/97 cazuri este ipotetic.
+
+## 1 ianuarie 2027 · V12.0
+Checkpoint V11.0 la 26077a3 cu rezultatele Vulkan nemodificate. Graful epistemic distinge confirmarea, presupunerea, necunoașterea și infirmarea. Am verificat 180 de decizii simulate în două ordini. Lista de verificare conduce cu 7/30, urmată de MIDE 5/30 și agentul independent 2/30. În condiția MIDE modelul a repetat aceeași intervenție. Avantajul general nu este demonstrat. Cele patru rezultate Lean au fost verificate. Fondatorul a autorizat publicarea acestui depozit fără a selecta o licență.

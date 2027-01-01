@@ -9,3 +9,6 @@ Mihai-Bogdan Simion — founder and concept originator. The continuation brief p
 ## V11.0 · 1 January 2027
 
 Mihai-Bogdan Simion — founder and concept originator, three-level research direction, diagnostic economics, reported device baseline and experimental questions. The founder reports discussion with ChatGPT, Claude and Grok. No transcripts allocating individual V11 results were provided. Codex implemented and executed the research prototype, model ledgers, evidence collection and formalization. Prior V10 philosophical attribution remains unchanged.
+
+## V12.0
+Founder and Concept Originator — Mihai-Bogdan Simion. The continuation brief proposes evidence bounds, experiment selection and the three-arm comparison. Codex implemented the scope and mode representation, test fixtures, checks and reports. Qwen3-4B proposed a dependency-version hypothesis. Qwen2.5-0.5B-Instruct generated the scored decisions. Neither model has editorial authority over the reference states.

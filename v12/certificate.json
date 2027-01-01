@@ -1,0 +1,22 @@
+{
+  "verdict": "ACCESSIBLE_IN_VERIFIED_MODEL",
+  "warnings": [
+    "COVERAGE_UNJUSTIFIED"
+  ],
+  "certificate": {
+    "graph": "lower",
+    "walk": [
+      0,
+      1,
+      2
+    ]
+  },
+  "investigate": [],
+  "revision": "V12-trace-1",
+  "scope": "MIDE-REAL-001/gpu4-2/Android-ARM64/Termux-1.3.0/Mali-G57/4-of-37",
+  "budget": 20,
+  "work": {
+    "peak_queue": 1,
+    "expanded": 4
+  }
+}

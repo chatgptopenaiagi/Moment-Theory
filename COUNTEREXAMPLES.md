@@ -17,3 +17,8 @@
 - C11 · A closed set {start} separating start and goal ceases to be closed when start→goal is introduced. Conversely deleting that edge breaks the old positive witness.
 - C12 · For setup 2 and marginal savings +4, −7 the cumulative gains are +2, −5. A temporary break-even point is no guarantee of long-run value.
 - C13 · A matching binary package alone guarantees no usable inference path. In the real trial the Android loader rejected an Arch temporary pathname. See v11/real/raw/discovery.txt.
+
+## V12.0
+- C14 · Edge s→m ends with an empty battery. A verified m→g starts with a full one. Projecting out battery state yields a fictitious walk. test_noncomposable retains the required mode.
+- C15 · Four hypothetical equally weighted worlds 0,1,2,3. The decision is whether the world is 0. Unit test A asks whether it is below 2, B whether it is 0. Entropy gain for A is 1 bit versus about 0.811 for B. A needs B half the time for mean cost 1.5. B alone always resolves the decision for 1. The prior is stipulated only for this example.
+- C16 · A closed cut in an upper graph with no exit proves no physical exclusion when an actual edge is missing from the vocabulary. Conversely, a false lower confirmation can certify an impossible route. Hash integrity preserves false data as faithfully as true data.

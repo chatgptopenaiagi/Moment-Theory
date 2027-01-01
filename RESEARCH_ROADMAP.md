@@ -12,3 +12,6 @@
 ## V11.0 · Controlled technical follow-up
 
 Preserve the [Vulkan protocol](v11/real/PROTOCOL.md). Use the [seven prepared pairs](v11/README.md) on disposable workspaces with independently labeled faults. Predeclare output equivalence and whether setup is reusable. Report failures and update costs. Investigate host buffers and offload fractions one variable at a time. Do not transfer GPU conclusions to Debian, other devices or other domains without measurements. Revisit Q8–Q11 after replicated data.
+
+## V12.0 follow-up
+Predeclare counterbalanced labels, multiple models, input-length controls and fresh held-out jobs. Cross probe selection with diagnostic advice. Record actual human setup and maintenance hours prospectively. Test whether mode refinement predicts composition failures on independent traces.

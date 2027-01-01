@@ -1,6 +1,6 @@
 # Model Evolution and Diagnostic Economics · V11.0
 
-Founder and Concept Originator — Mihai-Bogdan Simion · 1 January 2027 · Private research
+Founder and Concept Originator — Mihai-Bogdan Simion · 1 January 2027 · Historical checkpoint
 
 [Română](ro.md) · [English](en.md) · [Deutsch](de.md) · [MIDE-REAL-001](real/README.md) · [Mathematics F10–F12](../MATHEMATICAL_FOUNDATIONS.md)
 

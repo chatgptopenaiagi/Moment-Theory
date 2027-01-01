@@ -38,3 +38,10 @@ The JSON field verification records checker outcome, distinct from this evidence
 - INCONCLUSIVE · Independent troubleshooting advantage, energy, unobserved hardware behavior, output-quality equivalence and societal impact. The “one hour saved” objective has no confirming trial.
 - FORMALLY_VERIFIED · Lean 4.14.0 with Mathlib accepted Evolution.liftPath, preserveCut, deletion, strictGain, must_abstain and finiteOpt. The last two assume soundness on opposite completions and a nonempty finite list of natural costs, respectively.
 - EXPERIMENTALLY_SUPPORTED · The primary CPU median exceeded the primary four-layer Vulkan median on this handset, build and input. The claim concerns speed alone.
+
+## V12.0
+- ASSUMPTION · Evidence coverage and completeness of encoded modes. Hashes check bytes, not truth.
+- FORMALLY_VERIFIED · Mathlib and Lean 4.14.0 accepted Evidence.monotone, cut, upperExcludes and gap with no axiom dependencies reported.
+- IMPLEMENTATION_TESTED · 64 status combinations for three steps, noncomposable states, altered artifacts, budget limits and independent replay.
+- EXPERIMENTAL RESULT · 180 short decisions on 30 synthetic jobs. Checklist 7, MIDE 5, independent 2 correct in each order. Label collapse under C. See v12/RESULTS.md.
+- INCONCLUSIVE · No cross-model, open-ended troubleshooting or full economic superiority result.
