@@ -1,0 +1,185 @@
+{
+  "assumptions": [
+    "SIMULATED",
+    "monotone permanent setup before horizon",
+    "single fixed-duration job",
+    "closed intervals",
+    "finite catalog only",
+    "no physical validation"
+  ],
+  "candidates": [
+    {
+      "actions": [],
+      "certificate": {
+        "closed": [
+          "Termux",
+          "erased",
+          "mount",
+          "scene"
+        ]
+      },
+      "cost": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "learn"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        1,
+        1,
+        1,
+        20,
+        1,
+        0
+      ],
+      "verdict": "ACCESSIBLE"
+    }
+  ],
+  "certificate": {
+    "closed": [
+      "Termux",
+      "erased",
+      "mount",
+      "scene"
+    ]
+  },
+  "complete": true,
+  "cost": {
+    "best_known": [
+      [
+        "learn"
+      ]
+    ],
+    "lower": 1,
+    "minimum": 1,
+    "upper": 1
+  },
+  "diagnosis_complete": true,
+  "experiment": "10-cannot_plan",
+  "goal": "RENDER_IMAGE_WITH_BLENDER",
+  "initial": {
+    "missing": [
+      "recipe"
+    ],
+    "state": "Termux",
+    "windows": {
+      "A": [
+        "0",
+        "12"
+      ],
+      "C": [
+        "0",
+        "12"
+      ],
+      "L": [
+        "0",
+        "10"
+      ],
+      "P": [
+        "0",
+        "12"
+      ],
+      "R": [
+        "0",
+        "12"
+      ],
+      "duration": "2",
+      "latency": "1"
+    }
+  },
+  "interventions": {
+    "learn": {
+      "cost": [
+        1,
+        1,
+        1,
+        20,
+        1,
+        0
+      ],
+      "grants": [
+        "recipe"
+      ],
+      "requires": []
+    }
+  },
+  "minimal_blockers": [
+    [
+      "recipe"
+    ]
+  ],
+  "minimal_known": [
+    [
+      "learn"
+    ]
+  ],
+  "minimal_relaxations": [
+    [
+      "recipe"
+    ]
+  ],
+  "observer_gap": 1,
+  "obstacles": [
+    "KNOWLEDGE_DEFICIT"
+  ],
+  "pareto": [
+    [
+      "learn"
+    ]
+  ],
+  "path": null,
+  "prior_certificate": null,
+  "resources": {
+    "budget": 10000,
+    "cache_hits": 2,
+    "expanded": 24,
+    "peak_queue": 3
+  },
+  "source": "SIMULATED",
+  "timing": {
+    "empty_gates": [],
+    "index": "9/10",
+    "interval": [
+      "1",
+      "10"
+    ],
+    "isolated": false,
+    "obstacle": null,
+    "reserve": "9"
+  },
+  "units": [
+    "credits",
+    "joules",
+    "setup_seconds",
+    "bits",
+    "operations",
+    "parts"
+  ],
+  "verdict": "INACCESSIBLE_IN_MODEL",
+  "verification": "VERIFIED_IN_MODEL",
+  "version": "MIDE-10.0.1"
+}

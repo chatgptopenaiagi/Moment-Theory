@@ -1,0 +1,189 @@
+{
+  "assumptions": [
+    "SIMULATED",
+    "monotone permanent setup before horizon",
+    "single fixed-duration job",
+    "closed intervals",
+    "finite catalog only",
+    "no physical validation"
+  ],
+  "candidates": [
+    {
+      "actions": [],
+      "certificate": {
+        "closed": [
+          "Termux",
+          "arch",
+          "arch_bin",
+          "arch_ready",
+          "deb",
+          "deb_bin",
+          "deb_ready",
+          "erased",
+          "loaded",
+          "mount",
+          "plan",
+          "scene"
+        ]
+      },
+      "cost": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "reinstall"
+      ],
+      "certificate": {
+        "closed": [
+          "Termux",
+          "arch",
+          "arch_bin",
+          "arch_ready",
+          "deb",
+          "deb_bin",
+          "deb_ready",
+          "erased",
+          "loaded",
+          "mount",
+          "plan",
+          "scene"
+        ]
+      },
+      "cost": [
+        3,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    }
+  ],
+  "certificate": {
+    "closed": [
+      "Termux",
+      "arch",
+      "arch_bin",
+      "arch_ready",
+      "deb",
+      "deb_bin",
+      "deb_ready",
+      "erased",
+      "loaded",
+      "mount",
+      "plan",
+      "scene"
+    ]
+  },
+  "complete": true,
+  "cost": {
+    "best_known": [],
+    "lower": "+infinity",
+    "minimum": "+infinity",
+    "upper": "+infinity"
+  },
+  "diagnosis_complete": true,
+  "experiment": "13-immutable",
+  "goal": "RENDER_IMAGE_WITH_BLENDER",
+  "initial": {
+    "missing": [
+      "hardware"
+    ],
+    "state": "Termux",
+    "windows": {
+      "A": [
+        "0",
+        "12"
+      ],
+      "C": [
+        "0",
+        "12"
+      ],
+      "L": [
+        "0",
+        "10"
+      ],
+      "P": [
+        "0",
+        "12"
+      ],
+      "R": [
+        "0",
+        "12"
+      ],
+      "duration": "2",
+      "latency": "1"
+    }
+  },
+  "interventions": {
+    "reinstall": {
+      "cost": [
+        3,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "grants": [
+        "runtime"
+      ],
+      "requires": []
+    }
+  },
+  "minimal_blockers": [
+    [
+      "hardware"
+    ]
+  ],
+  "minimal_known": [],
+  "minimal_relaxations": [
+    [
+      "hardware"
+    ]
+  ],
+  "observer_gap": 1,
+  "obstacles": [
+    "PHYSICAL_CONSTRAINT"
+  ],
+  "pareto": [],
+  "path": null,
+  "prior_certificate": null,
+  "resources": {
+    "budget": 10000,
+    "cache_hits": 2,
+    "expanded": 32,
+    "peak_queue": 3
+  },
+  "source": "SIMULATED",
+  "timing": {
+    "empty_gates": [],
+    "index": "9/10",
+    "interval": [
+      "1",
+      "10"
+    ],
+    "isolated": false,
+    "obstacle": null,
+    "reserve": "9"
+  },
+  "units": [
+    "credits",
+    "joules",
+    "setup_seconds",
+    "bits",
+    "operations",
+    "parts"
+  ],
+  "verdict": "INACCESSIBLE_IN_MODEL",
+  "verification": "VERIFIED_IN_MODEL",
+  "version": "MIDE-10.0.1"
+}

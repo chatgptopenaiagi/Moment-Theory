@@ -1,0 +1,212 @@
+{
+  "actions": {},
+  "budget": 10000,
+  "data": "complete",
+  "edges": [
+    [
+      "Termux",
+      "mount",
+      [
+        "shared"
+      ]
+    ],
+    [
+      "mount",
+      "scene",
+      [
+        "input"
+      ]
+    ],
+    [
+      "scene",
+      "plan",
+      [
+        "recipe"
+      ]
+    ],
+    [
+      "plan",
+      "arch",
+      []
+    ],
+    [
+      "arch",
+      "arch_bin",
+      [
+        "arch_blender"
+      ]
+    ],
+    [
+      "arch_bin",
+      "arch_ready",
+      [
+        "arch_lib",
+        "runtime"
+      ]
+    ],
+    [
+      "arch_ready",
+      "loaded",
+      [
+        "ram"
+      ]
+    ],
+    [
+      "plan",
+      "deb",
+      []
+    ],
+    [
+      "deb",
+      "deb_bin",
+      [
+        "deb_blender"
+      ]
+    ],
+    [
+      "deb_bin",
+      "deb_ready",
+      [
+        "deb_lib",
+        "runtime"
+      ]
+    ],
+    [
+      "deb_ready",
+      "loaded",
+      [
+        "ram"
+      ]
+    ],
+    [
+      "loaded",
+      "compatible",
+      [
+        "hardware"
+      ]
+    ],
+    [
+      "compatible",
+      "CPU",
+      [
+        "cpu"
+      ]
+    ],
+    [
+      "compatible",
+      "GPU",
+      [
+        "gpu"
+      ]
+    ],
+    [
+      "CPU",
+      "render",
+      [
+        "compute",
+        "runtime"
+      ]
+    ],
+    [
+      "GPU",
+      "render",
+      [
+        "compute",
+        "runtime"
+      ]
+    ],
+    [
+      "render",
+      "interrupted",
+      []
+    ],
+    [
+      "interrupted",
+      "resume",
+      [
+        "checkpoint"
+      ]
+    ],
+    [
+      "resume",
+      "render",
+      [
+        "runtime"
+      ]
+    ],
+    [
+      "render",
+      "pixels",
+      [
+        "slot"
+      ]
+    ],
+    [
+      "pixels",
+      "RENDER_IMAGE_WITH_BLENDER",
+      [
+        "shared"
+      ]
+    ],
+    [
+      "scene",
+      "erased",
+      []
+    ]
+  ],
+  "goal": "RENDER_IMAGE_WITH_BLENDER",
+  "id": "15-scales-1_1000",
+  "missing": [],
+  "source": "SIMULATED",
+  "start": "Termux",
+  "types": {
+    "arch_blender": "RESOURCE_DEFICIT",
+    "arch_lib": "RESOURCE_DEFICIT",
+    "checkpoint": "RESOURCE_DEFICIT",
+    "compute": "COMPUTATIONAL_LIMIT",
+    "cpu": "EXECUTION_LIMIT",
+    "deb_blender": "RESOURCE_DEFICIT",
+    "deb_lib": "RESOURCE_DEFICIT",
+    "gpu": "EXECUTION_LIMIT",
+    "hardware": "PHYSICAL_CONSTRAINT",
+    "input": "INFORMATION_DEFICIT",
+    "lost": "IRREVERSIBLE_TRANSITION",
+    "ram": "MEMORY_LIMIT",
+    "recipe": "KNOWLEDGE_DEFICIT",
+    "runtime": "RESOURCE_DEFICIT",
+    "shared": "STRUCTURAL_CONSTRAINT"
+  },
+  "units": [
+    "credits",
+    "joules",
+    "setup_seconds",
+    "bits",
+    "operations",
+    "parts"
+  ],
+  "version": "MIDE-10.0.1",
+  "windows": {
+    "A": [
+      "0",
+      "3/250"
+    ],
+    "C": [
+      "0",
+      "3/250"
+    ],
+    "L": [
+      "0",
+      "1/100"
+    ],
+    "P": [
+      "0",
+      "3/250"
+    ],
+    "R": [
+      "0",
+      "3/250"
+    ],
+    "duration": "1/500",
+    "latency": "1/1000"
+  }
+}

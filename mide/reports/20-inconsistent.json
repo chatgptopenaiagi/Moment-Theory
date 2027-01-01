@@ -1,0 +1,94 @@
+{
+  "assumptions": [
+    "SIMULATED",
+    "monotone permanent setup before horizon",
+    "single fixed-duration job",
+    "closed intervals",
+    "finite catalog only",
+    "no physical validation"
+  ],
+  "candidates": [
+    {
+      "actions": [],
+      "certificate": null,
+      "cost": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verdict": "UNKNOWN"
+    }
+  ],
+  "certificate": null,
+  "complete": false,
+  "cost": {
+    "best_known": [],
+    "lower": 0,
+    "minimum": null,
+    "upper": null
+  },
+  "diagnosis_complete": false,
+  "experiment": "20-inconsistent",
+  "goal": "RENDER_IMAGE_WITH_BLENDER",
+  "initial": {
+    "missing": [],
+    "state": "Termux",
+    "windows": {
+      "A": [
+        "0",
+        "12"
+      ],
+      "C": [
+        "0",
+        "12"
+      ],
+      "L": [
+        "0",
+        "10"
+      ],
+      "P": [
+        "9",
+        "1"
+      ],
+      "R": [
+        "0",
+        "12"
+      ],
+      "duration": "2",
+      "latency": "1"
+    }
+  },
+  "interventions": {},
+  "minimal_blockers": [],
+  "minimal_known": [],
+  "minimal_relaxations": [],
+  "observer_gap": null,
+  "obstacles": [
+    "MODEL_INCONSISTENCY"
+  ],
+  "pareto": [],
+  "path": null,
+  "prior_certificate": null,
+  "resources": {
+    "budget": 10000,
+    "cache_hits": 0,
+    "expanded": 0,
+    "peak_queue": 0
+  },
+  "source": "SIMULATED",
+  "timing": null,
+  "units": [
+    "credits",
+    "joules",
+    "setup_seconds",
+    "bits",
+    "operations",
+    "parts"
+  ],
+  "verdict": "UNKNOWN",
+  "verification": "PARTIAL_OR_INCONCLUSIVE",
+  "version": "MIDE-10.0.1"
+}

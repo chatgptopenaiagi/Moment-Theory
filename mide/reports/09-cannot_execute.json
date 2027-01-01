@@ -1,0 +1,286 @@
+{
+  "assumptions": [
+    "SIMULATED",
+    "monotone permanent setup before horizon",
+    "single fixed-duration job",
+    "closed intervals",
+    "finite catalog only",
+    "no physical validation"
+  ],
+  "candidates": [
+    {
+      "actions": [],
+      "certificate": {
+        "closed": [
+          "Termux",
+          "arch",
+          "arch_bin",
+          "arch_ready",
+          "compatible",
+          "deb",
+          "deb_bin",
+          "deb_ready",
+          "erased",
+          "loaded",
+          "mount",
+          "plan",
+          "scene"
+        ]
+      },
+      "cost": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "driver"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          13,
+          15,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        3,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "verdict": "ACCESSIBLE"
+    },
+    {
+      "actions": [
+        "enable_cpu"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "verdict": "ACCESSIBLE"
+    },
+    {
+      "actions": [
+        "driver",
+        "enable_cpu"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        4,
+        2,
+        2,
+        0,
+        2,
+        0
+      ],
+      "verdict": "ACCESSIBLE"
+    }
+  ],
+  "certificate": {
+    "closed": [
+      "Termux",
+      "arch",
+      "arch_bin",
+      "arch_ready",
+      "compatible",
+      "deb",
+      "deb_bin",
+      "deb_ready",
+      "erased",
+      "loaded",
+      "mount",
+      "plan",
+      "scene"
+    ]
+  },
+  "complete": true,
+  "cost": {
+    "best_known": [
+      [
+        "enable_cpu"
+      ]
+    ],
+    "lower": 1,
+    "minimum": 1,
+    "upper": 1
+  },
+  "diagnosis_complete": true,
+  "experiment": "09-cannot_execute",
+  "goal": "RENDER_IMAGE_WITH_BLENDER",
+  "initial": {
+    "missing": [
+      "cpu",
+      "gpu"
+    ],
+    "state": "Termux",
+    "windows": {
+      "A": [
+        "0",
+        "12"
+      ],
+      "C": [
+        "0",
+        "12"
+      ],
+      "L": [
+        "0",
+        "10"
+      ],
+      "P": [
+        "0",
+        "12"
+      ],
+      "R": [
+        "0",
+        "12"
+      ],
+      "duration": "2",
+      "latency": "1"
+    }
+  },
+  "interventions": {
+    "driver": {
+      "cost": [
+        3,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "grants": [
+        "gpu"
+      ],
+      "requires": []
+    },
+    "enable_cpu": {
+      "cost": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "grants": [
+        "cpu"
+      ],
+      "requires": []
+    }
+  },
+  "minimal_blockers": [
+    [
+      "cpu",
+      "gpu"
+    ]
+  ],
+  "minimal_known": [
+    [
+      "driver"
+    ],
+    [
+      "enable_cpu"
+    ]
+  ],
+  "minimal_relaxations": [
+    [
+      "cpu"
+    ],
+    [
+      "gpu"
+    ]
+  ],
+  "observer_gap": 1,
+  "obstacles": [
+    "EXECUTION_LIMIT"
+  ],
+  "pareto": [
+    [
+      "enable_cpu"
+    ]
+  ],
+  "path": null,
+  "prior_certificate": null,
+  "resources": {
+    "budget": 10000,
+    "cache_hits": 3,
+    "expanded": 71,
+    "peak_queue": 3
+  },
+  "source": "SIMULATED",
+  "timing": {
+    "empty_gates": [],
+    "index": "9/10",
+    "interval": [
+      "1",
+      "10"
+    ],
+    "isolated": false,
+    "obstacle": null,
+    "reserve": "9"
+  },
+  "units": [
+    "credits",
+    "joules",
+    "setup_seconds",
+    "bits",
+    "operations",
+    "parts"
+  ],
+  "verdict": "INACCESSIBLE_IN_MODEL",
+  "verification": "VERIFIED_IN_MODEL",
+  "version": "MIDE-10.0.1"
+}

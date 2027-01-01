@@ -1,0 +1,162 @@
+{
+  "assumptions": [
+    "SIMULATED",
+    "monotone permanent setup before horizon",
+    "single fixed-duration job",
+    "closed intervals",
+    "finite catalog only",
+    "no physical validation"
+  ],
+  "candidates": [
+    {
+      "actions": [],
+      "certificate": {
+        "closed": [
+          "erased"
+        ]
+      },
+      "cost": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "buy_ram"
+      ],
+      "certificate": {
+        "closed": [
+          "erased"
+        ]
+      },
+      "cost": [
+        4,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    }
+  ],
+  "certificate": {
+    "closed": [
+      "erased"
+    ]
+  },
+  "complete": true,
+  "cost": {
+    "best_known": [],
+    "lower": "+infinity",
+    "minimum": "+infinity",
+    "upper": "+infinity"
+  },
+  "diagnosis_complete": true,
+  "experiment": "08-erased",
+  "goal": "RENDER_IMAGE_WITH_BLENDER",
+  "initial": {
+    "missing": [],
+    "state": "erased",
+    "windows": {
+      "A": [
+        "0",
+        "12"
+      ],
+      "C": [
+        "0",
+        "12"
+      ],
+      "L": [
+        "0",
+        "10"
+      ],
+      "P": [
+        "0",
+        "12"
+      ],
+      "R": [
+        "0",
+        "12"
+      ],
+      "duration": "2",
+      "latency": "1"
+    }
+  },
+  "interventions": {
+    "buy_ram": {
+      "cost": [
+        4,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "grants": [
+        "ram"
+      ],
+      "requires": []
+    }
+  },
+  "minimal_blockers": [
+    []
+  ],
+  "minimal_known": [],
+  "minimal_relaxations": [],
+  "observer_gap": 0,
+  "obstacles": [
+    "STRUCTURAL_CONSTRAINT",
+    "IRREVERSIBLE_TRANSITION"
+  ],
+  "pareto": [],
+  "path": null,
+  "prior_certificate": {
+    "walk": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      11,
+      12,
+      14,
+      19,
+      20
+    ]
+  },
+  "resources": {
+    "budget": 10000,
+    "cache_hits": 2,
+    "expanded": 19,
+    "peak_queue": 3
+  },
+  "source": "SIMULATED",
+  "timing": {
+    "empty_gates": [],
+    "index": "9/10",
+    "interval": [
+      "1",
+      "10"
+    ],
+    "isolated": false,
+    "obstacle": null,
+    "reserve": "9"
+  },
+  "units": [
+    "credits",
+    "joules",
+    "setup_seconds",
+    "bits",
+    "operations",
+    "parts"
+  ],
+  "verdict": "INACCESSIBLE_IN_MODEL",
+  "verification": "VERIFIED_IN_MODEL",
+  "version": "MIDE-10.0.1"
+}

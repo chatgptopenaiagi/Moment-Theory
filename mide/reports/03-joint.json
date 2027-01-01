@@ -1,0 +1,356 @@
+{
+  "assumptions": [
+    "SIMULATED",
+    "monotone permanent setup before horizon",
+    "single fixed-duration job",
+    "closed intervals",
+    "finite catalog only",
+    "no physical validation"
+  ],
+  "candidates": [
+    {
+      "actions": [],
+      "certificate": {
+        "closed": [
+          "Termux"
+        ]
+      },
+      "cost": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "copy"
+      ],
+      "certificate": {
+        "closed": [
+          "Termux"
+        ]
+      },
+      "cost": [
+        2,
+        1,
+        1,
+        100,
+        1,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "expand"
+      ],
+      "certificate": {
+        "closed": [
+          "Termux"
+        ]
+      },
+      "cost": [
+        8,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "mount"
+      ],
+      "certificate": {
+        "closed": [
+          "Termux",
+          "mount"
+        ]
+      },
+      "cost": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "copy",
+        "expand"
+      ],
+      "certificate": {
+        "closed": [
+          "Termux"
+        ]
+      },
+      "cost": [
+        10,
+        2,
+        2,
+        100,
+        2,
+        1
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "copy",
+        "mount"
+      ],
+      "certificate": {
+        "closed": [
+          "Termux",
+          "arch",
+          "arch_bin",
+          "arch_ready",
+          "deb",
+          "deb_bin",
+          "deb_ready",
+          "erased",
+          "mount",
+          "plan",
+          "scene"
+        ]
+      },
+      "cost": [
+        3,
+        2,
+        2,
+        100,
+        2,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "expand",
+        "mount"
+      ],
+      "certificate": {
+        "closed": [
+          "Termux",
+          "mount"
+        ]
+      },
+      "cost": [
+        9,
+        2,
+        2,
+        0,
+        2,
+        1
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "copy",
+        "expand",
+        "mount"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        11,
+        3,
+        3,
+        100,
+        3,
+        1
+      ],
+      "verdict": "ACCESSIBLE"
+    }
+  ],
+  "certificate": {
+    "closed": [
+      "Termux"
+    ]
+  },
+  "complete": true,
+  "cost": {
+    "best_known": [
+      [
+        "copy",
+        "expand",
+        "mount"
+      ]
+    ],
+    "lower": 11,
+    "minimum": 11,
+    "upper": 11
+  },
+  "diagnosis_complete": true,
+  "experiment": "03-joint",
+  "goal": "RENDER_IMAGE_WITH_BLENDER",
+  "initial": {
+    "missing": [
+      "input",
+      "ram",
+      "shared"
+    ],
+    "state": "Termux",
+    "windows": {
+      "A": [
+        "0",
+        "12"
+      ],
+      "C": [
+        "0",
+        "12"
+      ],
+      "L": [
+        "0",
+        "10"
+      ],
+      "P": [
+        "0",
+        "12"
+      ],
+      "R": [
+        "0",
+        "12"
+      ],
+      "duration": "2",
+      "latency": "1"
+    }
+  },
+  "interventions": {
+    "copy": {
+      "cost": [
+        2,
+        1,
+        1,
+        100,
+        1,
+        0
+      ],
+      "grants": [
+        "input"
+      ],
+      "requires": []
+    },
+    "expand": {
+      "cost": [
+        8,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "grants": [
+        "ram"
+      ],
+      "requires": []
+    },
+    "mount": {
+      "cost": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "grants": [
+        "shared"
+      ],
+      "requires": []
+    }
+  },
+  "minimal_blockers": [
+    [
+      "input"
+    ],
+    [
+      "ram"
+    ],
+    [
+      "shared"
+    ]
+  ],
+  "minimal_known": [
+    [
+      "copy",
+      "expand",
+      "mount"
+    ]
+  ],
+  "minimal_relaxations": [
+    [
+      "input",
+      "ram",
+      "shared"
+    ]
+  ],
+  "observer_gap": 1,
+  "obstacles": [
+    "INFORMATION_DEFICIT",
+    "MEMORY_LIMIT",
+    "STRUCTURAL_CONSTRAINT"
+  ],
+  "pareto": [
+    [
+      "copy",
+      "expand",
+      "mount"
+    ]
+  ],
+  "path": null,
+  "prior_certificate": null,
+  "resources": {
+    "budget": 10000,
+    "cache_hits": 8,
+    "expanded": 39,
+    "peak_queue": 3
+  },
+  "source": "SIMULATED",
+  "timing": {
+    "empty_gates": [],
+    "index": "9/10",
+    "interval": [
+      "1",
+      "10"
+    ],
+    "isolated": false,
+    "obstacle": null,
+    "reserve": "9"
+  },
+  "units": [
+    "credits",
+    "joules",
+    "setup_seconds",
+    "bits",
+    "operations",
+    "parts"
+  ],
+  "verdict": "INACCESSIBLE_IN_MODEL",
+  "verification": "VERIFIED_IN_MODEL",
+  "version": "MIDE-10.0.1"
+}

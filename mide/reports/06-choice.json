@@ -1,0 +1,421 @@
+{
+  "assumptions": [
+    "SIMULATED",
+    "monotone permanent setup before horizon",
+    "single fixed-duration job",
+    "closed intervals",
+    "finite catalog only",
+    "no physical validation"
+  ],
+  "candidates": [
+    {
+      "actions": [],
+      "certificate": {
+        "closed": [
+          "Termux",
+          "arch",
+          "arch_bin",
+          "arch_ready",
+          "deb",
+          "deb_bin",
+          "deb_ready",
+          "erased",
+          "mount",
+          "plan",
+          "scene"
+        ]
+      },
+      "cost": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "expand"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        8,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "verdict": "ACCESSIBLE"
+    },
+    {
+      "actions": [
+        "replace"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        12,
+        5,
+        3,
+        0,
+        1,
+        2
+      ],
+      "verdict": "ACCESSIBLE"
+    },
+    {
+      "actions": [
+        "tile"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        2,
+        7,
+        4,
+        0,
+        12,
+        0
+      ],
+      "verdict": "ACCESSIBLE"
+    },
+    {
+      "actions": [
+        "expand",
+        "replace"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        20,
+        6,
+        4,
+        0,
+        2,
+        3
+      ],
+      "verdict": "ACCESSIBLE"
+    },
+    {
+      "actions": [
+        "expand",
+        "tile"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        10,
+        8,
+        5,
+        0,
+        13,
+        1
+      ],
+      "verdict": "ACCESSIBLE"
+    },
+    {
+      "actions": [
+        "replace",
+        "tile"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        14,
+        12,
+        7,
+        0,
+        13,
+        2
+      ],
+      "verdict": "ACCESSIBLE"
+    },
+    {
+      "actions": [
+        "expand",
+        "replace",
+        "tile"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        22,
+        13,
+        8,
+        0,
+        14,
+        3
+      ],
+      "verdict": "ACCESSIBLE"
+    }
+  ],
+  "certificate": {
+    "closed": [
+      "Termux",
+      "arch",
+      "arch_bin",
+      "arch_ready",
+      "deb",
+      "deb_bin",
+      "deb_ready",
+      "erased",
+      "mount",
+      "plan",
+      "scene"
+    ]
+  },
+  "complete": true,
+  "cost": {
+    "best_known": [
+      [
+        "tile"
+      ]
+    ],
+    "lower": 2,
+    "minimum": 2,
+    "upper": 2
+  },
+  "diagnosis_complete": true,
+  "experiment": "06-choice",
+  "goal": "RENDER_IMAGE_WITH_BLENDER",
+  "initial": {
+    "missing": [
+      "ram"
+    ],
+    "state": "Termux",
+    "windows": {
+      "A": [
+        "0",
+        "12"
+      ],
+      "C": [
+        "0",
+        "12"
+      ],
+      "L": [
+        "0",
+        "10"
+      ],
+      "P": [
+        "0",
+        "12"
+      ],
+      "R": [
+        "0",
+        "12"
+      ],
+      "duration": "2",
+      "latency": "1"
+    }
+  },
+  "interventions": {
+    "expand": {
+      "cost": [
+        8,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "grants": [
+        "ram"
+      ],
+      "requires": []
+    },
+    "replace": {
+      "cost": [
+        12,
+        5,
+        3,
+        0,
+        1,
+        2
+      ],
+      "grants": [
+        "ram"
+      ],
+      "requires": []
+    },
+    "tile": {
+      "cost": [
+        2,
+        7,
+        4,
+        0,
+        12,
+        0
+      ],
+      "grants": [
+        "ram"
+      ],
+      "requires": []
+    }
+  },
+  "minimal_blockers": [
+    [
+      "ram"
+    ]
+  ],
+  "minimal_known": [
+    [
+      "expand"
+    ],
+    [
+      "replace"
+    ],
+    [
+      "tile"
+    ]
+  ],
+  "minimal_relaxations": [
+    [
+      "ram"
+    ]
+  ],
+  "observer_gap": 1,
+  "obstacles": [
+    "MEMORY_LIMIT"
+  ],
+  "pareto": [
+    [
+      "expand"
+    ],
+    [
+      "tile"
+    ]
+  ],
+  "path": null,
+  "prior_certificate": null,
+  "resources": {
+    "budget": 10000,
+    "cache_hits": 8,
+    "expanded": 31,
+    "peak_queue": 3
+  },
+  "source": "SIMULATED",
+  "timing": {
+    "empty_gates": [],
+    "index": "9/10",
+    "interval": [
+      "1",
+      "10"
+    ],
+    "isolated": false,
+    "obstacle": null,
+    "reserve": "9"
+  },
+  "units": [
+    "credits",
+    "joules",
+    "setup_seconds",
+    "bits",
+    "operations",
+    "parts"
+  ],
+  "verdict": "INACCESSIBLE_IN_MODEL",
+  "verification": "VERIFIED_IN_MODEL",
+  "version": "MIDE-10.0.1"
+}

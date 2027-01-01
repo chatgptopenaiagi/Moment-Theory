@@ -1,0 +1,212 @@
+{
+  "assumptions": [
+    "SIMULATED",
+    "monotone permanent setup before horizon",
+    "single fixed-duration job",
+    "closed intervals",
+    "finite catalog only",
+    "no physical validation"
+  ],
+  "candidates": [
+    {
+      "actions": [],
+      "certificate": {
+        "closed": [
+          "CPU",
+          "GPU",
+          "Termux",
+          "arch",
+          "arch_bin",
+          "arch_ready",
+          "compatible",
+          "deb",
+          "deb_bin",
+          "deb_ready",
+          "erased",
+          "interrupted",
+          "loaded",
+          "mount",
+          "plan",
+          "render",
+          "resume",
+          "scene"
+        ]
+      },
+      "cost": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "precompute"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        4,
+        1,
+        1,
+        0,
+        100,
+        0
+      ],
+      "verdict": "ACCESSIBLE"
+    }
+  ],
+  "certificate": {
+    "closed": [
+      "CPU",
+      "GPU",
+      "Termux",
+      "arch",
+      "arch_bin",
+      "arch_ready",
+      "compatible",
+      "deb",
+      "deb_bin",
+      "deb_ready",
+      "erased",
+      "interrupted",
+      "loaded",
+      "mount",
+      "plan",
+      "render",
+      "resume",
+      "scene"
+    ]
+  },
+  "complete": true,
+  "cost": {
+    "best_known": [
+      [
+        "precompute"
+      ]
+    ],
+    "lower": 4,
+    "minimum": 4,
+    "upper": 4
+  },
+  "diagnosis_complete": true,
+  "experiment": "22-late",
+  "goal": "RENDER_IMAGE_WITH_BLENDER",
+  "initial": {
+    "missing": [
+      "slot"
+    ],
+    "state": "Termux",
+    "windows": {
+      "A": [
+        "0",
+        "12"
+      ],
+      "C": [
+        "0",
+        "12"
+      ],
+      "L": [
+        "0",
+        "10"
+      ],
+      "P": [
+        "0",
+        "12"
+      ],
+      "R": [
+        "0",
+        "12"
+      ],
+      "duration": "2",
+      "latency": "11"
+    }
+  },
+  "interventions": {
+    "precompute": {
+      "cost": [
+        4,
+        1,
+        1,
+        0,
+        100,
+        0
+      ],
+      "grants": [
+        "slot"
+      ],
+      "requires": []
+    }
+  },
+  "minimal_blockers": [
+    [
+      "slot"
+    ]
+  ],
+  "minimal_known": [
+    [
+      "precompute"
+    ]
+  ],
+  "minimal_relaxations": [
+    [
+      "slot"
+    ]
+  ],
+  "observer_gap": 1,
+  "obstacles": [
+    "TEMPORAL_CONSTRAINT"
+  ],
+  "pareto": [
+    [
+      "precompute"
+    ]
+  ],
+  "path": null,
+  "prior_certificate": null,
+  "resources": {
+    "budget": 10000,
+    "cache_hits": 2,
+    "expanded": 38,
+    "peak_queue": 3
+  },
+  "source": "SIMULATED",
+  "timing": {
+    "empty_gates": [
+      "decision"
+    ],
+    "index": "0",
+    "interval": [],
+    "isolated": false,
+    "obstacle": "TEMPORAL_CONSTRAINT",
+    "reserve": "-1"
+  },
+  "units": [
+    "credits",
+    "joules",
+    "setup_seconds",
+    "bits",
+    "operations",
+    "parts"
+  ],
+  "verdict": "INACCESSIBLE_IN_MODEL",
+  "verification": "VERIFIED_IN_MODEL",
+  "version": "MIDE-10.0.1"
+}

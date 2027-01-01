@@ -1,0 +1,223 @@
+{
+  "assumptions": [
+    "SIMULATED",
+    "monotone permanent setup before horizon",
+    "single fixed-duration job",
+    "closed intervals",
+    "finite catalog only",
+    "no physical validation"
+  ],
+  "candidates": [
+    {
+      "actions": [],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verdict": "ACCESSIBLE"
+    }
+  ],
+  "certificate": {
+    "walk": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      11,
+      12,
+      14,
+      19,
+      20
+    ]
+  },
+  "complete": true,
+  "cost": {
+    "best_known": [
+      []
+    ],
+    "lower": 0,
+    "minimum": 0,
+    "upper": 0
+  },
+  "diagnosis_complete": true,
+  "experiment": "05-instant",
+  "goal": "RENDER_IMAGE_WITH_BLENDER",
+  "initial": {
+    "missing": [],
+    "state": "Termux",
+    "windows": {
+      "A": [
+        "0",
+        "12"
+      ],
+      "C": [
+        "0",
+        "7"
+      ],
+      "L": [
+        "0",
+        "10"
+      ],
+      "P": [
+        "0",
+        "12"
+      ],
+      "R": [
+        "5",
+        "12"
+      ],
+      "duration": "2",
+      "latency": "1"
+    }
+  },
+  "interventions": {},
+  "minimal_blockers": [],
+  "minimal_known": [
+    []
+  ],
+  "minimal_relaxations": [],
+  "observer_gap": 0,
+  "obstacles": [],
+  "pareto": [
+    []
+  ],
+  "path": [
+    [
+      "Termux",
+      "mount",
+      [
+        "shared"
+      ]
+    ],
+    [
+      "mount",
+      "scene",
+      [
+        "input"
+      ]
+    ],
+    [
+      "scene",
+      "plan",
+      [
+        "recipe"
+      ]
+    ],
+    [
+      "plan",
+      "arch",
+      []
+    ],
+    [
+      "arch",
+      "arch_bin",
+      [
+        "arch_blender"
+      ]
+    ],
+    [
+      "arch_bin",
+      "arch_ready",
+      [
+        "arch_lib",
+        "runtime"
+      ]
+    ],
+    [
+      "arch_ready",
+      "loaded",
+      [
+        "ram"
+      ]
+    ],
+    [
+      "loaded",
+      "compatible",
+      [
+        "hardware"
+      ]
+    ],
+    [
+      "compatible",
+      "CPU",
+      [
+        "cpu"
+      ]
+    ],
+    [
+      "CPU",
+      "render",
+      [
+        "compute",
+        "runtime"
+      ]
+    ],
+    [
+      "render",
+      "pixels",
+      [
+        "slot"
+      ]
+    ],
+    [
+      "pixels",
+      "RENDER_IMAGE_WITH_BLENDER",
+      [
+        "shared"
+      ]
+    ]
+  ],
+  "prior_certificate": null,
+  "resources": {
+    "budget": 10000,
+    "cache_hits": 0,
+    "expanded": 20,
+    "peak_queue": 3
+  },
+  "source": "SIMULATED",
+  "timing": {
+    "empty_gates": [],
+    "index": "0",
+    "interval": [
+      "5",
+      "5"
+    ],
+    "isolated": true,
+    "obstacle": null,
+    "reserve": "0"
+  },
+  "units": [
+    "credits",
+    "joules",
+    "setup_seconds",
+    "bits",
+    "operations",
+    "parts"
+  ],
+  "verdict": "ACCESSIBLE",
+  "verification": "VERIFIED_IN_MODEL",
+  "version": "MIDE-10.0.1"
+}

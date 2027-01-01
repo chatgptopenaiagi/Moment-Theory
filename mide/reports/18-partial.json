@@ -1,0 +1,349 @@
+{
+  "assumptions": [
+    "SIMULATED",
+    "monotone permanent setup before horizon",
+    "single fixed-duration job",
+    "closed intervals",
+    "finite catalog only",
+    "no physical validation"
+  ],
+  "candidates": [
+    {
+      "actions": [],
+      "certificate": {
+        "closed": [
+          "Termux",
+          "arch",
+          "arch_bin",
+          "arch_ready",
+          "deb",
+          "deb_bin",
+          "deb_ready",
+          "erased",
+          "mount",
+          "plan",
+          "scene"
+        ]
+      },
+      "cost": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verdict": "INACCESSIBLE_IN_MODEL"
+    },
+    {
+      "actions": [
+        "expand"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        8,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "verdict": "ACCESSIBLE"
+    },
+    {
+      "actions": [
+        "replace"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        12,
+        5,
+        3,
+        0,
+        1,
+        2
+      ],
+      "verdict": "ACCESSIBLE"
+    },
+    {
+      "actions": [
+        "tile"
+      ],
+      "certificate": null,
+      "cost": [
+        2,
+        7,
+        4,
+        0,
+        12,
+        0
+      ],
+      "verdict": "UNKNOWN"
+    },
+    {
+      "actions": [
+        "expand",
+        "replace"
+      ],
+      "certificate": {
+        "walk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          14,
+          19,
+          20
+        ]
+      },
+      "cost": [
+        20,
+        6,
+        4,
+        0,
+        2,
+        3
+      ],
+      "verdict": "ACCESSIBLE"
+    },
+    {
+      "actions": [
+        "expand",
+        "tile"
+      ],
+      "certificate": null,
+      "cost": [
+        10,
+        8,
+        5,
+        0,
+        13,
+        1
+      ],
+      "verdict": "UNKNOWN"
+    },
+    {
+      "actions": [
+        "replace",
+        "tile"
+      ],
+      "certificate": null,
+      "cost": [
+        14,
+        12,
+        7,
+        0,
+        13,
+        2
+      ],
+      "verdict": "UNKNOWN"
+    },
+    {
+      "actions": [
+        "expand",
+        "replace",
+        "tile"
+      ],
+      "certificate": null,
+      "cost": [
+        22,
+        13,
+        8,
+        0,
+        14,
+        3
+      ],
+      "verdict": "UNKNOWN"
+    }
+  ],
+  "certificate": {
+    "closed": [
+      "Termux",
+      "arch",
+      "arch_bin",
+      "arch_ready",
+      "deb",
+      "deb_bin",
+      "deb_ready",
+      "erased",
+      "mount",
+      "plan",
+      "scene"
+    ]
+  },
+  "complete": false,
+  "cost": {
+    "best_known": [
+      [
+        "expand"
+      ]
+    ],
+    "lower": 2,
+    "minimum": null,
+    "upper": 8
+  },
+  "diagnosis_complete": false,
+  "experiment": "18-partial",
+  "goal": "RENDER_IMAGE_WITH_BLENDER",
+  "initial": {
+    "missing": [
+      "gpu",
+      "ram"
+    ],
+    "state": "Termux",
+    "windows": {
+      "A": [
+        "0",
+        "12"
+      ],
+      "C": [
+        "0",
+        "12"
+      ],
+      "L": [
+        "0",
+        "10"
+      ],
+      "P": [
+        "0",
+        "12"
+      ],
+      "R": [
+        "0",
+        "12"
+      ],
+      "duration": "2",
+      "latency": "1"
+    }
+  },
+  "interventions": {
+    "expand": {
+      "cost": [
+        8,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "grants": [
+        "ram"
+      ],
+      "requires": []
+    },
+    "replace": {
+      "cost": [
+        12,
+        5,
+        3,
+        0,
+        1,
+        2
+      ],
+      "grants": [
+        "ram"
+      ],
+      "requires": []
+    },
+    "tile": {
+      "cost": [
+        2,
+        7,
+        4,
+        0,
+        12,
+        0
+      ],
+      "grants": [
+        "ram",
+        "gpu"
+      ],
+      "requires": []
+    }
+  },
+  "minimal_blockers": [],
+  "minimal_known": [
+    [
+      "expand"
+    ],
+    [
+      "replace"
+    ]
+  ],
+  "minimal_relaxations": [],
+  "observer_gap": null,
+  "obstacles": [
+    "UNKNOWN_OBSTACLE"
+  ],
+  "pareto": [
+    [
+      "expand"
+    ]
+  ],
+  "path": null,
+  "prior_certificate": null,
+  "resources": {
+    "budget": 32,
+    "cache_hits": 3,
+    "expanded": 32,
+    "peak_queue": 3
+  },
+  "source": "SIMULATED",
+  "timing": {
+    "empty_gates": [],
+    "index": "9/10",
+    "interval": [
+      "1",
+      "10"
+    ],
+    "isolated": false,
+    "obstacle": null,
+    "reserve": "9"
+  },
+  "units": [
+    "credits",
+    "joules",
+    "setup_seconds",
+    "bits",
+    "operations",
+    "parts"
+  ],
+  "verdict": "INACCESSIBLE_IN_MODEL",
+  "verification": "PARTIAL_OR_INCONCLUSIVE",
+  "version": "MIDE-10.0.1"
+}
