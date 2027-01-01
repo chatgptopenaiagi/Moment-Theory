@@ -1,0 +1,196 @@
+{
+  "pilot": {
+    "run": "cpu-1",
+    "ok": false,
+    "elapsed_s": 106.02474839099159,
+    "first_stdout_s": 51.520208002999425,
+    "reported_load_ms": null,
+    "prompt_tps": null,
+    "generation_tps": null,
+    "peak_RSS_KiB": 2328356,
+    "peak_swap_KiB": 2982300,
+    "device_model_MiB": null,
+    "layers": null,
+    "temperature": "UNKNOWN",
+    "energy": "UNKNOWN",
+    "actual_device_peak": "UNKNOWN"
+  },
+  "cpu": {
+    "runs": [
+      {
+        "run": "cpu-2",
+        "ok": true,
+        "elapsed_s": 20.710559386003297,
+        "first_stdout_s": 13.310827078006696,
+        "reported_load_ms": 2777.0,
+        "prompt_tps": 3.97,
+        "generation_tps": 4.46,
+        "peak_RSS_KiB": 3085572,
+        "peak_swap_KiB": 162008,
+        "device_model_MiB": null,
+        "layers": null,
+        "temperature": "UNKNOWN",
+        "energy": "UNKNOWN",
+        "actual_device_peak": "UNKNOWN"
+      },
+      {
+        "run": "cpu-3",
+        "ok": true,
+        "elapsed_s": 21.840218847995857,
+        "first_stdout_s": 13.972428616005345,
+        "reported_load_ms": 2730.14,
+        "prompt_tps": 4.03,
+        "generation_tps": 4.16,
+        "peak_RSS_KiB": 2855528,
+        "peak_swap_KiB": 346292,
+        "device_model_MiB": null,
+        "layers": null,
+        "temperature": "UNKNOWN",
+        "energy": "UNKNOWN",
+        "actual_device_peak": "UNKNOWN"
+      },
+      {
+        "run": "cpu-4",
+        "ok": true,
+        "elapsed_s": 14.342952309001703,
+        "first_stdout_s": 7.11135623199516,
+        "reported_load_ms": 1640.7,
+        "prompt_tps": 6.71,
+        "generation_tps": 4.53,
+        "peak_RSS_KiB": 3089196,
+        "peak_swap_KiB": 111840,
+        "device_model_MiB": null,
+        "layers": null,
+        "temperature": "UNKNOWN",
+        "energy": "UNKNOWN",
+        "actual_device_peak": "UNKNOWN"
+      }
+    ],
+    "min_median_max": {
+      "generation_tps": [
+        4.16,
+        4.46,
+        4.53
+      ],
+      "prompt_tps": [
+        3.97,
+        4.03,
+        6.71
+      ],
+      "reported_load_ms": [
+        1640.7,
+        2730.14,
+        2777.0
+      ],
+      "elapsed_s": [
+        14.342952309001703,
+        20.710559386003297,
+        21.840218847995857
+      ],
+      "first_stdout_s": [
+        7.11135623199516,
+        13.310827078006696,
+        13.972428616005345
+      ],
+      "peak_RSS_KiB": [
+        2855528,
+        3085572,
+        3089196
+      ],
+      "peak_swap_KiB": [
+        111840,
+        162008,
+        346292
+      ]
+    }
+  },
+  "gpu4": {
+    "runs": [
+      {
+        "run": "gpu4-2",
+        "ok": true,
+        "elapsed_s": 140.54296985401015,
+        "first_stdout_s": 64.80720408100751,
+        "reported_load_ms": 47820.01,
+        "prompt_tps": 0.23,
+        "generation_tps": 0.41,
+        "peak_RSS_KiB": 2894548,
+        "peak_swap_KiB": 934912,
+        "device_model_MiB": 182.8,
+        "layers": 4.0,
+        "temperature": "UNKNOWN",
+        "energy": "UNKNOWN",
+        "actual_device_peak": "UNKNOWN"
+      },
+      {
+        "run": "gpu4-3",
+        "ok": true,
+        "elapsed_s": 124.63815693100332,
+        "first_stdout_s": 46.71578400301223,
+        "reported_load_ms": 33722.24,
+        "prompt_tps": 0.33,
+        "generation_tps": 0.4,
+        "peak_RSS_KiB": 3089780,
+        "peak_swap_KiB": 609320,
+        "device_model_MiB": 182.8,
+        "layers": 4.0,
+        "temperature": "UNKNOWN",
+        "energy": "UNKNOWN",
+        "actual_device_peak": "UNKNOWN"
+      },
+      {
+        "run": "gpu4-4",
+        "ok": true,
+        "elapsed_s": 151.6564077780058,
+        "first_stdout_s": 68.1799403890036,
+        "reported_load_ms": 52971.79,
+        "prompt_tps": 0.21,
+        "generation_tps": 0.38,
+        "peak_RSS_KiB": 2882368,
+        "peak_swap_KiB": 937816,
+        "device_model_MiB": 182.8,
+        "layers": 4.0,
+        "temperature": "UNKNOWN",
+        "energy": "UNKNOWN",
+        "actual_device_peak": "UNKNOWN"
+      }
+    ],
+    "min_median_max": {
+      "generation_tps": [
+        0.38,
+        0.4,
+        0.41
+      ],
+      "prompt_tps": [
+        0.21,
+        0.23,
+        0.33
+      ],
+      "reported_load_ms": [
+        33722.24,
+        47820.01,
+        52971.79
+      ],
+      "elapsed_s": [
+        124.63815693100332,
+        140.54296985401015,
+        151.6564077780058
+      ],
+      "first_stdout_s": [
+        46.71578400301223,
+        64.80720408100751,
+        68.1799403890036
+      ],
+      "peak_RSS_KiB": [
+        2882368,
+        2894548,
+        3089780
+      ],
+      "peak_swap_KiB": [
+        609320,
+        934912,
+        937816
+      ]
+    }
+  }
+}

@@ -23,3 +23,6 @@ An empty diff means the output matches. Lean prints axiom dependencies. Keep all
 
 ## V10.0 · Experimental extension
 [MIDE](mide/README.md) diagnoses conditional impossibility on a simulated 20-state graph. [Reports](mide/RESULTS.md) distinguish witnesses, invariant certificates and abstention. The V9.0 source and prototype remain independent of the extension. Run `python3 -m unittest mide.test_mide` from this directory. No REGENESIS integration or verified Blender deployment is implied.
+
+## V11.0 · Model Evolution and Diagnostic Economics
+[Experiment and reproducibility guide](v11/README.md) · [Română](v11/ro.md) · [English](v11/en.md) · [Deutsch](v11/de.md). Device evidence, synthetic revisions and economic projections have separate scopes. Historical V10 checkpoint is tagged v10.0-mide.

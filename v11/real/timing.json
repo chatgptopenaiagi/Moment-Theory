@@ -1,0 +1,33 @@
+{
+  "seconds": {
+    "collection": 17.368296,
+    "initial_model_proxy": 16.052,
+    "ranking_and_orchestration": 6.579704,
+    "intervention_download_extract_probe": 10.0,
+    "recovery_path": 6.0,
+    "validation_setup": 19.383251,
+    "validation_cpu-1": 106.024748,
+    "recovery_pilot": 16.249515,
+    "validation_cpu-2": 20.710559,
+    "between_gpu4-2": 0.026235,
+    "validation_gpu4-2": 140.54297,
+    "between_gpu4-3": 2.355443,
+    "validation_gpu4-3": 124.638157,
+    "between_cpu-3": 0.028469,
+    "validation_cpu-3": 21.840219,
+    "between_cpu-4": 0.015299,
+    "validation_cpu-4": 14.342952,
+    "between_gpu4-4": 0.016789,
+    "validation_gpu4-4": 151.656408
+  },
+  "wall_to_first_gpu": 358.937278,
+  "wall_to_series_end": 673.831014,
+  "nested_in_ranking_seconds": {
+    "diagnostic_ns": 0.003656923,
+    "optimization_ns": 0.000144616
+  },
+  "traditional": "NOT_RUN",
+  "G_T": "UNKNOWN",
+  "G_C": "UNKNOWN",
+  "G_E": "UNKNOWN"
+}

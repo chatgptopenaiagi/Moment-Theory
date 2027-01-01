@@ -1,0 +1,13 @@
+{
+  "cpu": {
+    "completed": 3,
+    "distinct_outputs": 1
+  },
+  "gpu4": {
+    "completed": 3,
+    "distinct_outputs": 1
+  },
+  "identical_outputs": false,
+  "gpu_speed_advantage": false,
+  "ratio_gpu_over_cpu": 0.08968609865470853
+}

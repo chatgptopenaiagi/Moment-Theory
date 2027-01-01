@@ -5,3 +5,7 @@ OpenAI Codex — transcription, interpretations, literature notes, model choices
 
 ## V10.0
 Mihai-Bogdan Simion — founder and concept originator. The continuation brief proposes MIDE, the intervention infimum, synchronization index, experimental priorities and falsification mandate. The founder reports prior interdisciplinary analysis with ChatGPT, Claude and Grok. No separate transcripts or attributable division of results were provided. Codex supplied the finite semantics, synthetic costs, implementation, literature comparison, tests and formal derivations. Local Qwen3-4B supplied one quarantined proposal documented in mide/README.md. No AI output is treated as independent empirical evidence.
+
+## V11.0 · 1 January 2027
+
+Mihai-Bogdan Simion — founder and concept originator, three-level research direction, diagnostic economics, reported device baseline and experimental questions. The founder reports discussion with ChatGPT, Claude and Grok. No transcripts allocating individual V11 results were provided. Codex implemented and executed the research prototype, model ledgers, evidence collection and formalization. Prior V10 philosophical attribution remains unchanged.

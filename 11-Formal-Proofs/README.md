@@ -11,3 +11,6 @@ proof="$PWD/11-Formal-Proofs/MIDE.lean"
 ```
 
 Both exclude and complete report no axiom dependencies. They concern one arbitrary binary relation and one target. The Python checker, JSON encoding, cost optimization and physical correspondence remain outside these proofs.
+
+## V11.0
+Use the same v4.14.0 environment as V10 with proof="$PWD/11-Formal-Proofs/Evolution.lean". The symbols liftPath and preserveCut concern the same type of vertices. deletion uses a two-element carrier. strictGain compares natural-number times and uses truncated subtraction after multiplying. must_abstain assumes the same observation and excludes both unsound answers. finiteOpt requires a nonempty list of natural costs. No declaration equates a software observation with a physical law.

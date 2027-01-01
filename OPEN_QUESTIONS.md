@@ -6,3 +6,7 @@
 - Q5 Which scheduling measures are meaningful for mixed discrete and continuous opportunities under timestamp uncertainty?
 - Q6 Can incomplete optimization certificates be compressed without losing independently checkable bounds?
 - Q7 Does the joint diagnostic report reduce misclassification relative to planning-only and cost-only baselines on blinded tasks?
+- Q8 Which observations discriminate unknown mechanisms from absent mechanisms at minimum expected query cost?
+- Q9 When can a changed model reuse only a verified fragment of a prior certificate without full replay?
+- Q10 Does the amortized time saving survive model drift and hidden setup labor in blinded technical trials?
+- Q11 Which placements of weights, batches and layer counts improve Mali throughput under fixed output-quality constraints?

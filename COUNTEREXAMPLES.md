@@ -11,3 +11,9 @@
 - C7 · “D=0 implies current access.” A free installation or a sequence of repairs costing 1/n defeats the converse. See F7.
 - C8 · “Every inaccessible problem has a single individually sufficient blocker.” In 09 disabling only CPU leaves GPU and vice versa. The pair blocks execution.
 - C9 · “The first affordable success proves optimality.” Case 18 bounds the optimum between 2 and 8. Raising the budget admits tile at 2. Exhaustion in case 11 cannot support a negative certificate.
+
+## V11.0
+- C10 · Removing the only edge false→true destroys reachability. Adding an isolated state at the same time still enlarges X. S1→S2 even retains the raw edges while correcting a guard.
+- C11 · A closed set {start} separating start and goal ceases to be closed when start→goal is introduced. Conversely deleting that edge breaks the old positive witness.
+- C12 · For setup 2 and marginal savings +4, −7 the cumulative gains are +2, −5. A temporary break-even point is no guarantee of long-run value.
+- C13 · A matching binary package alone guarantees no usable inference path. In the real trial the Android loader rejected an Arch temporary pathname. See v11/real/raw/discovery.txt.

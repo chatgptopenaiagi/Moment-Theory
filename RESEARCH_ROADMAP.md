@@ -8,3 +8,7 @@
 1. Q5 — Add unions of windows, setup inside the clock and uncertainty in latency. Compare against exact interval arithmetic.
 2. Q6 — Compare explicit enumeration with incremental SAT/SMT on preregistered graph families. Bound enumeration memory and distinguish optional grants from consumables.
 3. Q7 — Design blinded human comparisons. Obtain authorized device traces before calibration. Keep REGENESIS independent.
+
+## V11.0 · Controlled technical follow-up
+
+Preserve the [Vulkan protocol](v11/real/PROTOCOL.md). Use the [seven prepared pairs](v11/README.md) on disposable workspaces with independently labeled faults. Predeclare output equivalence and whether setup is reusable. Report failures and update costs. Investigate host buffers and offload fractions one variable at a time. Do not transfer GPU conclusions to Debian, other devices or other domains without measurements. Revisit Q8–Q11 after replicated data.

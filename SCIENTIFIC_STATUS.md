@@ -29,3 +29,12 @@ Proof status applies only to each stated implication. Formal scope is recorded i
 |INCONCLUSIVE|Insufficient evidence, including UNKNOWN and unfinished cost optimization.|
 
 The JSON field verification records checker outcome, distinct from this evidence axis. See [models](mide/models) and [reports](mide/reports). Philosophical statements in V9.0 enter no guard or Lean premise.
+
+## V11.0 · January 2027
+- DEFINITION · F10 and F12 are working proposals. All engineering scores in plan.py are declared assumptions.
+- PROVEN_IN_MODEL · Positive walks and closed sets are checked against their exact trusted snapshots. Candidate and incomplete-input abstentions certify no physical claim.
+- DEVICE_CONFIRMED · MIDE-REAL-001 recorded the Android loader restriction, successful device listing and partial Vulkan execution with the named GGUF and context. Device counters in MiB describe backend allocation accounting.
+- FALSIFIED · C10–C13 refute unconditional monotonicity, automatic certificate transfer, permanent savings from one crossing and package sufficiency.
+- INCONCLUSIVE · Independent troubleshooting advantage, energy, unobserved hardware behavior, output-quality equivalence and societal impact. The “one hour saved” objective has no confirming trial.
+- FORMALLY_VERIFIED · Lean 4.14.0 with Mathlib accepted Evolution.liftPath, preserveCut, deletion, strictGain, must_abstain and finiteOpt. The last two assume soundness on opposite completions and a nonempty finite list of natural costs, respectively.
+- EXPERIMENTALLY_SUPPORTED · The primary CPU median exceeded the primary four-layer Vulkan median on this handset, build and input. The claim concerns speed alone.

@@ -26,3 +26,21 @@ Targeted comparison using publisher records, abstracts and selected passages. No
 |MIT [Dynamic Programming and Stochastic Control](https://ocw.mit.edu/courses/6-231-dynamic-programming-and-stochastic-control-fall-2015/)|Sequential decisions under uncertainty|Binary F9 values form a deterministic special case. Stochastic transition estimation remains open.|
 
 Known ingredients include reachability, minimal corrections, Pareto filtering and scheduling. The combination of replayable certificates, synchronized opportunities and typed resource changes is an engineering synthesis. A research candidate is whether joint reporting reduces false diagnoses under partial budgets. No novelty or empirical superiority has been established.
+
+## V11.0 · Additional targeted comparison
+
+Publisher pages, abstracts and engineering documentation. Earlier planning, counterfactual, plan repair and diagnosis comparisons still apply.
+
+|Source|Relation to the extension|
+|---|---|
+|[Logic of Belief Revision](https://plato.stanford.edu/entries/logic-belief-revision/)|Revision can retract beliefs. A graph diff records the result but supplies no AGM selection rule.|
+|[Learning Action Models from Disordered and Noisy Plan Traces](https://arxiv.org/abs/1908.09800)|Learning operational rules from traces is established work. Here revisions are explicit and manually reviewed.|
+|[Active Learning: Problem Settings and Recent Developments](https://arxiv.org/abs/2012.04225)|The cost of selecting observations matters. Ordinal probes do not implement statistical active learning.|
+|[Efficient Estimation of the Value of Information in Monte Carlo Models](https://arxiv.org/abs/1302.6794)|Decision value depends on the change in expected outcome. No prior distribution or expected utility was estimated for the phone.|
+|[MIT, Amortized analysis](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2012/resources/mit6_046js12_lec11/)|Aggregate sequence cost is familiar. F12 is deterministic accounting, separate from V10 search complexity.|
+|[NIST, What is experimental design?](https://itl.nist.gov/div898/handbook/pri/section1/pri11.htm)|Controlled changes and measured responses motivate separating backend trials from method comparisons.|
+|[ALF: An Active Learning Framework for Scientific Discovery](https://arxiv.org/abs/2609.31197)|Candidate selection and costly validation are related. A proposed mechanism here is manually gated.|
+|[HM Treasury, The Green Book](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026)|Comparative costs, benefits and risks matter. This short technical pilot has no societal valuation or long-term discount model.|
+|[llama.cpp build documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)|Vulkan source-build alternative. Local Termux package metadata and runtime logs take precedence for this build.|
+
+Known results include relation inclusion, accounting identities and cost thresholds. Version-bound replay with staged device evidence is a project design choice. Its value for reducing false diagnoses remains a testable question. No priority claim.
