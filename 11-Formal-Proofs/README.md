@@ -17,3 +17,14 @@ Use the same v4.14.0 environment as V10 with proof="$PWD/11-Formal-Proofs/Evolut
 
 ## V12.0
 Repeat the V10 Mathlib procedure with proof="$PWD/11-Formal-Proofs/Evidence.lean". The lower projection lifts through monotone. The upper cut and upperExcludes use an explicit relation inclusion. The gap proof requires soundness for every intermediate relation including both extremes. No declarations assume that the device matches a graph.
+
+## V13.0
+Use the same Mathlib invocation with proof="$PWD/11-Formal-Proofs/Onset.lean". The kernel accepted 11 declarations. Axiom dependency output:
+
+|Declarations|Reported dependencies|
+|---|---|
+|ordered, accessImpliesFeasible, temporary, soleLost, otherSurvives, independent|none|
+|telescope|propext, Quot.sound|
+|detectionBound, firstNat, openRay, gain|propext, Classical.choice, Quot.sound|
+
+The open-ray statement assumes a total relation and an intermediate point between strictly ordered elements. It gives a greatest lower bound and rules out a minimum. The discrete theorem uses Nat. The order theorem assumes first occurrences and sound current evidence. The delay identity uses integers. The dependency lemmas capture logical necessity and disjunction, not a proof of the full revision algorithm. independent gives two Boolean pair counterexamples. gain compares integral aggregate costs, with summation done externally. For monotone graph evolution reuse Evolution.liftPath from V11. None verifies physical correspondence.

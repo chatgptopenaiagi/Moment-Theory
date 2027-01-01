@@ -104,3 +104,33 @@ The output mode of each step must equal the next input mode. Locally successful 
 ## F14 · DEFINITION · Probe selection
 
 For positive cost C and uncertainty U, V(a)=E[U(before)−U(after)]/C(a). With an explicit prior and deterministic observations, the expected reduction of Shannon entropy in bits equals the entropy of the outcome partition. The implementation also computes expected hypothesis eliminations and the probability that an ambiguous decision becomes unique. They need not rank experiments alike. In the absence of a prior, use (|H|−max_y |H_y|)/C, where H_y is the cell compatible with observation y. Missing cost dimensions remain unknown. Use seconds or joules separately if measured. A score in synthetic cost units has no conversion to seconds or energy. Selection is one-step and finite. It ignores unrepresented hypotheses and does not optimize a sequential policy.
+
+## V13.0 · Temporal accessibility, epistemic transitions and knowledge revision
+
+### F15 · DEFINITION · Conditions and claims
+
+Fix system, configuration trajectory, success criterion E, admissible horizon and resources. Real feasibility F(E,t) means some physically permitted plan starting at t succeeds. Agent access A(E,O,t) restricts plans to those available to O under the declared information, actions and resources. For uncertainty specify whether success means a realized outcome, a probability threshold, or robust success. U(E,O,t) means that an available plan achieving E satisfies a declared comparative criterion against specified alternatives (e.g. strictly less latency for equivalent output). If the comparison is unspecified leave U unevaluated. This executable definition gives U ⇒ A ⇒ F under common conditions and plan inclusion. A utility assigned to a hypothetical plan need not imply access. Access alone implies no economic advantage.
+
+$$V(E,O,t)=\begin{pmatrix}F(E,t)&K_F(E,O,t)\\A(E,O,t)&K_A(E,O,t)\\U(E,O,t)&K_U(E,O,t)\end{pmatrix}.$$
+
+The left entries refer to real properties. A model has separate predictions. K describes available evidence for each proposition, not extra physical capabilities or calibrated probabilities. The engine's reported value is a computed assessment of K. A scoped negative model certificate alone never establishes real impossibility. No presumption that the observer has direct access to the left column.
+
+### F16 · DEFINITION · Thresholds and episodes
+
+For P in {F,A,current positive evidence for A}, define W_P relative to the declared timeline T starting at t₀. Its boundary in T is closure(W_P) ∩ closure(T∖W_P). Define τ_P=inf W_P in the extended reals. Empty W_P gives +∞ only for a proved empty set in scope. Unknown observations do not imply emptiness. A first time exists iff the finite infimum belongs to W_P. A nonempty closed subset of [t₀,∞) contains its finite lower bound by a converging sequence of members approaching its infimum. Continuity alone is insufficient for strict inequalities. W=(2,5] can arise from t>2 and t≤5. A singleton can be both onset and boundary. If t₀ already works, the observed threshold is t₀ and actual onset may be earlier.
+
+Natural ticks have a minimum for every nonempty subset. Discrete topology alone is insufficient: {1/n | positive integer n} with its relative topology is discrete and has no minimum. Tick switches are directional changes, not topological boundaries. For real windows use maximal connected components, recording both endpoint inclusions. A boundary point need not be an isolated switch, for example rational times in the real line. An arbitrary pathological set need not admit a useful episode summary.
+
+Write t_R, t_A, t_K for attained onsets with matched scope. If A ⇒ F and a sound current confirmation implies A at receipt, then W_K ⊆ W_A ⊆ W_F and ordered global onsets satisfy t_R ≤ t_A ≤ t_K. For one episode, use its containing feasibility component and its first current confirmation, not global timestamps from unrelated episodes. A forecast at 1 of access at 5 has lead 4. A report received at 7 about expired access at 5 is retrospective. Neither is a current confirmation at 5. False premises may make reported confirmation earlier than real access. A confirmation at 5 while access holds from 3 in a system feasible since 1 gives delays 2,2,4.
+
+$$\Delta t_A=t_A-t_R,\qquad \Delta t_K=t_K-t_A,\qquad \Delta t_{total}=t_K-t_R=\Delta t_A+\Delta t_K.$$
+
+Only subtract comparable finite times from matched episodes. This is elementary cancellation. Under a single onset between a sound negative l and positive u with current confirmation k≥u, l<t_A≤u implies k−u≤Δt_K<k−l. For l=2,u=5,k=6 the delay is in [1,4). If the first positive probe itself confirms, take k=u. Hidden switches between probes defeat the single-onset inference. A closed missed episode and a still-open unconfirmed episode have distinct censoring. An isolated opening can be missed entirely.
+
+### F17 · ASSUMPTION · Processes and costs
+
+With a random trajectory, τ(ω) is a first-passage variable, possibly infinite. For adapted natural-tick indicators, {τ≤n} is the union of observable hit events through n. A latent physical hit need not be a stopping time in the observer's information. Three independent fair opportunities give cumulative hit probabilities 1/2, 3/4, 7/8. An access threshold of 3/4 is reached after two trials; no finite trial count guarantees success. These probabilities are stipulated, not learned.
+
+$$G(N)=\sum_{i=1}^N(a_i-b_i-r_i)-s.$$
+
+Charge setup once, diagnosis and matched operational costs to b, revision and maintenance to r, and count failed probes and recovery once on the corresponding side. In one unit strict gain requires cumulative marginal savings above setup. If every marginal saving is nonpositive and setup is nonnegative, strict gain never occurs. Partial reuse can reduce setup while recurring updates erase savings. Evaluate each resource separately. Use Pareto dominance for matched outcome vectors, never treating an unobserved dimension as zero. The F17 example in v13/models.py passes from equality to gain to loss.

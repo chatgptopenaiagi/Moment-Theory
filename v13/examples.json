@@ -1,0 +1,1098 @@
+{
+  "revision": [
+    {
+      "conflicts": [],
+      "revision": "R13.1",
+      "observer": "operator",
+      "scope": "lab",
+      "tick": 0,
+      "assumptions": [
+        [
+          "route",
+          [
+            "permission",
+            "package"
+          ]
+        ],
+        [
+          "route",
+          [
+            "backup"
+          ]
+        ],
+        [
+          "A",
+          [
+            "route"
+          ]
+        ],
+        [
+          "certificate",
+          [
+            "A"
+          ]
+        ],
+        [
+          "decision",
+          [
+            "certificate"
+          ]
+        ],
+        [
+          "x",
+          [
+            "y"
+          ]
+        ],
+        [
+          "y",
+          [
+            "x"
+          ]
+        ]
+      ],
+      "observations": {
+        "obs": {
+          "literal": "permission",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "f": {
+          "literal": "F",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        }
+      },
+      "supports": {
+        "permission": [
+          [
+            "obs"
+          ]
+        ],
+        "F": [
+          [
+            "f"
+          ]
+        ]
+      },
+      "K": {
+        "F": "CONFIRMED_TRUE",
+        "A": "UNKNOWN",
+        "U": "UNKNOWN"
+      },
+      "invalidation": "expiry, withdrawal or scope change",
+      "changed": [
+        "F",
+        "permission"
+      ],
+      "lost": [],
+      "investigate": [
+        "A",
+        "U"
+      ],
+      "decision_enabled": false,
+      "valid_certificates": []
+    },
+    {
+      "conflicts": [],
+      "revision": "R13.1",
+      "observer": "operator",
+      "scope": "lab",
+      "tick": 1,
+      "assumptions": [
+        [
+          "route",
+          [
+            "permission",
+            "package"
+          ]
+        ],
+        [
+          "route",
+          [
+            "backup"
+          ]
+        ],
+        [
+          "A",
+          [
+            "route"
+          ]
+        ],
+        [
+          "certificate",
+          [
+            "A"
+          ]
+        ],
+        [
+          "decision",
+          [
+            "certificate"
+          ]
+        ],
+        [
+          "x",
+          [
+            "y"
+          ]
+        ],
+        [
+          "y",
+          [
+            "x"
+          ]
+        ]
+      ],
+      "observations": {
+        "obs": {
+          "literal": "permission",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "f": {
+          "literal": "F",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "h": {
+          "literal": "package",
+          "from_tick": 1,
+          "until": 5,
+          "scope": "lab",
+          "revoked": null
+        },
+        "b": {
+          "literal": "backup",
+          "from_tick": 1,
+          "until": 3,
+          "scope": "lab",
+          "revoked": null
+        }
+      },
+      "supports": {
+        "permission": [
+          [
+            "obs"
+          ]
+        ],
+        "F": [
+          [
+            "f"
+          ]
+        ],
+        "package": [
+          [
+            "h"
+          ]
+        ],
+        "backup": [
+          [
+            "b"
+          ]
+        ],
+        "route": [
+          [
+            "b"
+          ],
+          [
+            "h",
+            "obs"
+          ]
+        ],
+        "A": [
+          [
+            "b"
+          ],
+          [
+            "h",
+            "obs"
+          ]
+        ],
+        "certificate": [
+          [
+            "b"
+          ],
+          [
+            "h",
+            "obs"
+          ]
+        ],
+        "decision": [
+          [
+            "b"
+          ],
+          [
+            "h",
+            "obs"
+          ]
+        ]
+      },
+      "K": {
+        "F": "CONFIRMED_TRUE",
+        "A": "CONFIRMED_TRUE",
+        "U": "UNKNOWN"
+      },
+      "invalidation": "expiry, withdrawal or scope change",
+      "changed": [
+        "A",
+        "backup",
+        "certificate",
+        "decision",
+        "package",
+        "route"
+      ],
+      "lost": [],
+      "investigate": [
+        "U"
+      ],
+      "decision_enabled": true,
+      "valid_certificates": [
+        "certificate"
+      ]
+    },
+    {
+      "conflicts": [],
+      "revision": "R13.1",
+      "observer": "operator",
+      "scope": "lab",
+      "tick": 2,
+      "assumptions": [
+        [
+          "route",
+          [
+            "permission",
+            "package"
+          ]
+        ],
+        [
+          "route",
+          [
+            "backup"
+          ]
+        ],
+        [
+          "A",
+          [
+            "route"
+          ]
+        ],
+        [
+          "certificate",
+          [
+            "A"
+          ]
+        ],
+        [
+          "decision",
+          [
+            "certificate"
+          ]
+        ],
+        [
+          "x",
+          [
+            "y"
+          ]
+        ],
+        [
+          "y",
+          [
+            "x"
+          ]
+        ]
+      ],
+      "observations": {
+        "obs": {
+          "literal": "permission",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "f": {
+          "literal": "F",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "h": {
+          "literal": "package",
+          "from_tick": 1,
+          "until": 5,
+          "scope": "lab",
+          "revoked": 2
+        },
+        "b": {
+          "literal": "backup",
+          "from_tick": 1,
+          "until": 3,
+          "scope": "lab",
+          "revoked": null
+        }
+      },
+      "supports": {
+        "permission": [
+          [
+            "obs"
+          ]
+        ],
+        "F": [
+          [
+            "f"
+          ]
+        ],
+        "backup": [
+          [
+            "b"
+          ]
+        ],
+        "route": [
+          [
+            "b"
+          ]
+        ],
+        "A": [
+          [
+            "b"
+          ]
+        ],
+        "certificate": [
+          [
+            "b"
+          ]
+        ],
+        "decision": [
+          [
+            "b"
+          ]
+        ]
+      },
+      "K": {
+        "F": "CONFIRMED_TRUE",
+        "A": "CONFIRMED_TRUE",
+        "U": "UNKNOWN"
+      },
+      "invalidation": "expiry, withdrawal or scope change",
+      "changed": [
+        "A",
+        "certificate",
+        "decision",
+        "package",
+        "route"
+      ],
+      "lost": [
+        "package"
+      ],
+      "investigate": [
+        "U"
+      ],
+      "decision_enabled": true,
+      "valid_certificates": [
+        "certificate"
+      ]
+    },
+    {
+      "conflicts": [],
+      "revision": "R13.1",
+      "observer": "operator",
+      "scope": "lab",
+      "tick": 3,
+      "assumptions": [
+        [
+          "route",
+          [
+            "permission",
+            "package"
+          ]
+        ],
+        [
+          "route",
+          [
+            "backup"
+          ]
+        ],
+        [
+          "A",
+          [
+            "route"
+          ]
+        ],
+        [
+          "certificate",
+          [
+            "A"
+          ]
+        ],
+        [
+          "decision",
+          [
+            "certificate"
+          ]
+        ],
+        [
+          "x",
+          [
+            "y"
+          ]
+        ],
+        [
+          "y",
+          [
+            "x"
+          ]
+        ]
+      ],
+      "observations": {
+        "obs": {
+          "literal": "permission",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "f": {
+          "literal": "F",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "h": {
+          "literal": "package",
+          "from_tick": 1,
+          "until": 5,
+          "scope": "lab",
+          "revoked": 2
+        },
+        "b": {
+          "literal": "backup",
+          "from_tick": 1,
+          "until": 3,
+          "scope": "lab",
+          "revoked": null
+        }
+      },
+      "supports": {
+        "permission": [
+          [
+            "obs"
+          ]
+        ],
+        "F": [
+          [
+            "f"
+          ]
+        ]
+      },
+      "K": {
+        "F": "CONFIRMED_TRUE",
+        "A": "STALE",
+        "U": "UNKNOWN"
+      },
+      "invalidation": "expiry, withdrawal or scope change",
+      "changed": [
+        "A",
+        "backup",
+        "certificate",
+        "decision",
+        "route"
+      ],
+      "lost": [
+        "A",
+        "backup",
+        "certificate",
+        "decision",
+        "route"
+      ],
+      "investigate": [
+        "A",
+        "U"
+      ],
+      "decision_enabled": false,
+      "valid_certificates": []
+    },
+    {
+      "conflicts": [],
+      "revision": "R13.1",
+      "observer": "operator",
+      "scope": "lab",
+      "tick": 4,
+      "assumptions": [
+        [
+          "route",
+          [
+            "permission",
+            "package"
+          ]
+        ],
+        [
+          "route",
+          [
+            "backup"
+          ]
+        ],
+        [
+          "A",
+          [
+            "route"
+          ]
+        ],
+        [
+          "certificate",
+          [
+            "A"
+          ]
+        ],
+        [
+          "decision",
+          [
+            "certificate"
+          ]
+        ],
+        [
+          "x",
+          [
+            "y"
+          ]
+        ],
+        [
+          "y",
+          [
+            "x"
+          ]
+        ]
+      ],
+      "observations": {
+        "obs": {
+          "literal": "permission",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "f": {
+          "literal": "F",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "h": {
+          "literal": "package",
+          "from_tick": 1,
+          "until": 5,
+          "scope": "lab",
+          "revoked": 2
+        },
+        "b": {
+          "literal": "backup",
+          "from_tick": 1,
+          "until": 3,
+          "scope": "lab",
+          "revoked": null
+        },
+        "a": {
+          "literal": "A",
+          "from_tick": 4,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        }
+      },
+      "supports": {
+        "permission": [
+          [
+            "obs"
+          ]
+        ],
+        "F": [
+          [
+            "f"
+          ]
+        ],
+        "A": [
+          [
+            "a"
+          ]
+        ],
+        "certificate": [
+          [
+            "a"
+          ]
+        ],
+        "decision": [
+          [
+            "a"
+          ]
+        ]
+      },
+      "K": {
+        "F": "CONFIRMED_TRUE",
+        "A": "CONFIRMED_TRUE",
+        "U": "UNKNOWN"
+      },
+      "invalidation": "expiry, withdrawal or scope change",
+      "changed": [
+        "A",
+        "certificate",
+        "decision"
+      ],
+      "lost": [],
+      "investigate": [
+        "U"
+      ],
+      "decision_enabled": true,
+      "valid_certificates": [
+        "certificate"
+      ]
+    },
+    {
+      "conflicts": [],
+      "revision": "R13.1",
+      "observer": "operator",
+      "scope": "lab",
+      "tick": 5,
+      "assumptions": [
+        [
+          "route",
+          [
+            "permission",
+            "package"
+          ]
+        ],
+        [
+          "route",
+          [
+            "backup"
+          ]
+        ],
+        [
+          "A",
+          [
+            "route"
+          ]
+        ],
+        [
+          "certificate",
+          [
+            "A"
+          ]
+        ],
+        [
+          "decision",
+          [
+            "certificate"
+          ]
+        ],
+        [
+          "x",
+          [
+            "y"
+          ]
+        ],
+        [
+          "y",
+          [
+            "x"
+          ]
+        ]
+      ],
+      "observations": {
+        "obs": {
+          "literal": "permission",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "f": {
+          "literal": "F",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "h": {
+          "literal": "package",
+          "from_tick": 1,
+          "until": 5,
+          "scope": "lab",
+          "revoked": 2
+        },
+        "b": {
+          "literal": "backup",
+          "from_tick": 1,
+          "until": 3,
+          "scope": "lab",
+          "revoked": null
+        },
+        "a": {
+          "literal": "A",
+          "from_tick": 4,
+          "until": 9,
+          "scope": "lab",
+          "revoked": 5
+        },
+        "n": {
+          "literal": "!A",
+          "from_tick": 5,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        }
+      },
+      "supports": {
+        "permission": [
+          [
+            "obs"
+          ]
+        ],
+        "F": [
+          [
+            "f"
+          ]
+        ],
+        "!A": [
+          [
+            "n"
+          ]
+        ]
+      },
+      "K": {
+        "F": "CONFIRMED_TRUE",
+        "A": "CONFIRMED_FALSE",
+        "U": "UNKNOWN"
+      },
+      "invalidation": "expiry, withdrawal or scope change",
+      "changed": [
+        "!A",
+        "A",
+        "certificate",
+        "decision"
+      ],
+      "lost": [
+        "A",
+        "certificate",
+        "decision"
+      ],
+      "investigate": [
+        "U"
+      ],
+      "decision_enabled": false,
+      "valid_certificates": []
+    },
+    {
+      "conflicts": [],
+      "revision": "R13.1",
+      "observer": "operator",
+      "scope": "lab",
+      "tick": 6,
+      "assumptions": [
+        [
+          "route",
+          [
+            "permission",
+            "package"
+          ]
+        ],
+        [
+          "route",
+          [
+            "backup"
+          ]
+        ],
+        [
+          "A",
+          [
+            "route"
+          ]
+        ],
+        [
+          "certificate",
+          [
+            "A"
+          ]
+        ],
+        [
+          "decision",
+          [
+            "certificate"
+          ]
+        ],
+        [
+          "x",
+          [
+            "y"
+          ]
+        ],
+        [
+          "y",
+          [
+            "x"
+          ]
+        ]
+      ],
+      "observations": {
+        "obs": {
+          "literal": "permission",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "f": {
+          "literal": "F",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "h": {
+          "literal": "package",
+          "from_tick": 1,
+          "until": 5,
+          "scope": "lab",
+          "revoked": 2
+        },
+        "b": {
+          "literal": "backup",
+          "from_tick": 1,
+          "until": 3,
+          "scope": "lab",
+          "revoked": null
+        },
+        "a": {
+          "literal": "A",
+          "from_tick": 4,
+          "until": 9,
+          "scope": "lab",
+          "revoked": 5
+        },
+        "n": {
+          "literal": "!A",
+          "from_tick": 5,
+          "until": 9,
+          "scope": "lab",
+          "revoked": 6
+        }
+      },
+      "supports": {
+        "permission": [
+          [
+            "obs"
+          ]
+        ],
+        "F": [
+          [
+            "f"
+          ]
+        ]
+      },
+      "K": {
+        "F": "CONFIRMED_TRUE",
+        "A": "UNKNOWN",
+        "U": "UNKNOWN"
+      },
+      "invalidation": "expiry, withdrawal or scope change",
+      "changed": [
+        "!A"
+      ],
+      "lost": [
+        "!A"
+      ],
+      "investigate": [
+        "A",
+        "U"
+      ],
+      "decision_enabled": false,
+      "valid_certificates": []
+    },
+    {
+      "conflicts": [
+        "A"
+      ],
+      "revision": "R13.1",
+      "observer": "operator",
+      "scope": "lab",
+      "tick": 7,
+      "assumptions": [
+        [
+          "route",
+          [
+            "permission",
+            "package"
+          ]
+        ],
+        [
+          "route",
+          [
+            "backup"
+          ]
+        ],
+        [
+          "A",
+          [
+            "route"
+          ]
+        ],
+        [
+          "certificate",
+          [
+            "A"
+          ]
+        ],
+        [
+          "decision",
+          [
+            "certificate"
+          ]
+        ],
+        [
+          "x",
+          [
+            "y"
+          ]
+        ],
+        [
+          "y",
+          [
+            "x"
+          ]
+        ]
+      ],
+      "observations": {
+        "obs": {
+          "literal": "permission",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "f": {
+          "literal": "F",
+          "from_tick": 0,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "h": {
+          "literal": "package",
+          "from_tick": 1,
+          "until": 5,
+          "scope": "lab",
+          "revoked": 2
+        },
+        "b": {
+          "literal": "backup",
+          "from_tick": 1,
+          "until": 3,
+          "scope": "lab",
+          "revoked": null
+        },
+        "a": {
+          "literal": "A",
+          "from_tick": 4,
+          "until": 9,
+          "scope": "lab",
+          "revoked": 5
+        },
+        "n": {
+          "literal": "!A",
+          "from_tick": 5,
+          "until": 9,
+          "scope": "lab",
+          "revoked": 6
+        },
+        "p": {
+          "literal": "A",
+          "from_tick": 7,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        },
+        "m": {
+          "literal": "!A",
+          "from_tick": 7,
+          "until": 9,
+          "scope": "lab",
+          "revoked": null
+        }
+      },
+      "supports": {
+        "permission": [
+          [
+            "obs"
+          ]
+        ],
+        "F": [
+          [
+            "f"
+          ]
+        ],
+        "A": [
+          [
+            "p"
+          ]
+        ],
+        "!A": [
+          [
+            "m"
+          ]
+        ]
+      },
+      "K": {
+        "F": "CONFIRMED_TRUE",
+        "A": "CONFLICTING_EVIDENCE",
+        "U": "UNKNOWN"
+      },
+      "invalidation": "expiry, withdrawal or scope change",
+      "changed": [
+        "!A",
+        "A"
+      ],
+      "lost": [],
+      "investigate": [
+        "A",
+        "U"
+      ],
+      "decision_enabled": false,
+      "valid_certificates": []
+    }
+  ],
+  "transport_starts": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "control": [],
+  "probability_hit_by_n": [
+    "1/2",
+    "3/4",
+    "7/8"
+  ],
+  "example_lags": {
+    "access": 2,
+    "knowledge": 2,
+    "total": 4
+  },
+  "bounds": [
+    1,
+    4
+  ],
+  "credit_gains": [
+    "0",
+    "5",
+    "-1"
+  ]
+}

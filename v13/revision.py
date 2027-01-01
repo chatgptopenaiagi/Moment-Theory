@@ -53,7 +53,11 @@ class Registry:
             rows[uid]=dict(literal=literal,from_tick=t,until=until,scope=scope,revoked=None)
         live=[(r["literal"],i) for i,r in rows.items()
               if r["revoked"] is None and t<r["until"] and r["scope"]==self.key[2]]
-        grounded=labels(live,self.rules)
+        raw=labels(live,self.rules)
+        conflicts=sorted(k for k in raw if not k.startswith("!") and "!"+k in raw)
+        # Keep both direct signs visible but quarantine conflicting premises.
+        grounded=labels(live,[(head,body) for head,body in self.rules
+                              if not any(x.lstrip("!") in conflicts for x in body)])
         before=self.history[-1]["supports"] if self.history else {}
         supports={k:sorted(sorted(s) for s in v) for k,v in grounded.items()}
         props={}
@@ -64,12 +68,16 @@ class Registry:
             if status==UNK and (expired or (self.history and self.history[-1]["K"][k]==OLD)):
                 status=OLD
             props[k]=status
-        snap=dict(revision=self.key[0],observer=self.key[1],scope=self.key[2],tick=t,
+        snap=dict(conflicts=conflicts,revision=self.key[0],observer=self.key[1],scope=self.key[2],tick=t,
                   assumptions=self.rules,observations=rows,supports=supports,K=props,
                   invalidation="expiry, withdrawal or scope change",
                   changed=sorted(k for k in set(before)|set(supports) if before.get(k)!=supports.get(k)),
                   lost=sorted(set(before)-set(supports)),
                   investigate=[k for k,v in props.items() if v in (UNK,OLD,BOTH)])
+        # Signed support is retained for explanation. Never authorize action
+        # from conflicting support, even if a conditional proof exists.
+        snap["decision_enabled"]=props["A"]==POS and "decision" in grounded
+        snap["valid_certificates"]=["certificate"] if props["A"]==POS and "certificate" in grounded else []
         self.rows=rows
         self.history.append(deepcopy(snap))
         return deepcopy(snap)
