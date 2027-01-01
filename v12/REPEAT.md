@@ -1,0 +1,2 @@
+# Replication amendment
+After 37 primary decisions, the observed throughput allowed a second independently shuffled order (12002), fixed greedy decoding, same tasks and conditions. These are repeatability checks, not additional independent tasks. A preliminary socket request returned HTTP 400 before scoring. The Host header was corrected to localhost. The first output file was empty. No scored rows were discarded.

@@ -21,7 +21,7 @@ def infer(address,prompt):
                  n_predict=1,temperature=0,seed=42,cache_prompt=False,grammar="root ::= [ABCDEF]")
     conn=Local(address)
     try:
-        conn.request("POST","/completion",json.dumps(request),{"Content-Type":"application/json"})
+        conn.request("POST","/completion",json.dumps(request),{"Content-Type":"application/json","Host":"localhost"})
         response=conn.getresponse()
         if response.status!=200:
             raise RuntimeError(response.status)
