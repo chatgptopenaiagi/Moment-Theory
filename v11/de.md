@@ -5,3 +5,5 @@
 Der Android-Lader lehnte den temporären Arch-Pfad ab. Dieselbe Bibliothek unter einem Termux-Pfad ermöglichte die Registrierung. Erst nach erfolgreicher Ausführung erhielt V4 die letzte Kante. Frühere negative Zertifikate gelten nur für ihr jeweiliges Modell. Die erste erfolgreiche GPU-Ausführung endete etwa 359 Sekunden nach Beginn der Bestandsaufnahme, die Messreihe nach etwa 674 Sekunden. Davon entfielen geschätzt 16 Sekunden auf die anfängliche Modellierung. Arbeitsaufwand, Temperatur, Energie und physischer GPU-Spitzenverbrauch bleiben unbekannt. Ohne unabhängige Vergleichsgruppe ist keine Ersparnis durch MIDE belegt.
 
 [Messwerte](real/summary.json) · [Modellverlauf](device-history.json) · [Rohdaten](real/raw)
+
+Zwei [nachträgliche Tests](real/nohost) mit --no-host ergaben 1,24 und 1,45 Token/s bei höheren beobachteten Swap-Spitzen als in der ersten Vulkan-Messreihe. Die Ursache bleibt offen. Die CPU bleibt die Empfehlung.

@@ -5,3 +5,5 @@
 The first Arch temporary pathname failed. The same plugin under a Termux path registered the GPU. Revision V4 adds generation only after an observed completed trial. Earlier negative certificates apply to their own graph. The first successful GPU trial ended about 359 s after inventory started. The series took about 674 s, including a 16 s initial modeling proxy. Full labor, temperature, energy and physical device memory peak remain unknown. No independent traditional baseline exists. No diagnostic savings have been demonstrated.
 
 [Full metrics and limitations](real/README.md) · [Ledger](device-history.json) · [Raw evidence](real/raw)
+
+Two [post hoc probes](real/nohost) with --no-host yielded 1.24 and 1.45 tokens/s, with higher sampled peak swap than the primary hybrid series. This does not establish causation or change the CPU recommendation.

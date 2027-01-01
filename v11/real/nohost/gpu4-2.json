@@ -1,0 +1,1167 @@
+{
+ "start": "2027-01-01T20:23:31.751428+00:00",
+ "cmd": [
+  "llama-completion",
+  "-m",
+  "/data/data/com.termux/files/home/guff/Qwen3-4B-Q4_K_M.gguf",
+  "-p",
+  "List the integers from 1 to 20.",
+  "-t",
+  "4",
+  "-c",
+  "4096",
+  "-n",
+  "32",
+  "--seed",
+  "42",
+  "--temp",
+  "0",
+  "-ngl",
+  "4",
+  "--no-display-prompt",
+  "--no-conversation",
+  "--no-warmup",
+  "--fit",
+  "off",
+  "--perf",
+  "--no-repack",
+  "-b",
+  "64",
+  "-ub",
+  "64",
+  "-lv",
+  "4",
+  "--no-host"
+ ],
+ "returncode": 0,
+ "elapsed": 52.7206526180089,
+ "first_stdout_s": 30.61909730901243,
+ "text": "  Then, for each integer, write a sentence that describes the number in terms of its properties.  For example, 1 is the only even number that\n\n",
+ "samples_kib": [
+  [
+   0.03,
+   {
+    "VmRSS": 992,
+    "VmSwap": 0,
+    "MemAvailable": 4112448,
+    "SwapFree": 5483424
+   }
+  ],
+  [
+   0.534,
+   {
+    "VmRSS": 12556,
+    "VmSwap": 0,
+    "MemAvailable": 4108504,
+    "SwapFree": 5487008
+   }
+  ],
+  [
+   1.038,
+   {
+    "VmRSS": 12556,
+    "VmSwap": 0,
+    "MemAvailable": 4108340,
+    "SwapFree": 5487008
+   }
+  ],
+  [
+   1.544,
+   {
+    "VmRSS": 12556,
+    "VmSwap": 0,
+    "MemAvailable": 4105072,
+    "SwapFree": 5487520
+   }
+  ],
+  [
+   2.047,
+   {
+    "VmRSS": 12556,
+    "VmSwap": 0,
+    "MemAvailable": 4105132,
+    "SwapFree": 5487776
+   }
+  ],
+  [
+   2.584,
+   {
+    "VmRSS": 12556,
+    "VmSwap": 0,
+    "MemAvailable": 4095032,
+    "SwapFree": 5492128
+   }
+  ],
+  [
+   3.087,
+   {
+    "VmRSS": 12556,
+    "VmSwap": 0,
+    "MemAvailable": 4060580,
+    "SwapFree": 5505696
+   }
+  ],
+  [
+   3.65,
+   {
+    "VmRSS": 12556,
+    "VmSwap": 0,
+    "MemAvailable": 4038148,
+    "SwapFree": 5505696
+   }
+  ],
+  [
+   4.248,
+   {
+    "VmRSS": 12556,
+    "VmSwap": 0,
+    "MemAvailable": 4024348,
+    "SwapFree": 5512864
+   }
+  ],
+  [
+   4.752,
+   {
+    "VmRSS": 23108,
+    "VmSwap": 0,
+    "MemAvailable": 4010916,
+    "SwapFree": 5513052
+   }
+  ],
+  [
+   5.261,
+   {
+    "VmRSS": 87744,
+    "VmSwap": 0,
+    "MemAvailable": 3950448,
+    "SwapFree": 5514332
+   }
+  ],
+  [
+   5.766,
+   {
+    "VmRSS": 297192,
+    "VmSwap": 0,
+    "MemAvailable": 3730776,
+    "SwapFree": 5516124
+   }
+  ],
+  [
+   6.268,
+   {
+    "VmRSS": 386692,
+    "VmSwap": 0,
+    "MemAvailable": 3615812,
+    "SwapFree": 5517660
+   }
+  ],
+  [
+   6.772,
+   {
+    "VmRSS": 614276,
+    "VmSwap": 0,
+    "MemAvailable": 3410436,
+    "SwapFree": 5490036
+   }
+  ],
+  [
+   7.276,
+   {
+    "VmRSS": 860008,
+    "VmSwap": 0,
+    "MemAvailable": 3162608,
+    "SwapFree": 5491828
+   }
+  ],
+  [
+   7.78,
+   {
+    "VmRSS": 1024744,
+    "VmSwap": 0,
+    "MemAvailable": 2974024,
+    "SwapFree": 5503348
+   }
+  ],
+  [
+   8.286,
+   {
+    "VmRSS": 1211616,
+    "VmSwap": 0,
+    "MemAvailable": 2828736,
+    "SwapFree": 5498460
+   }
+  ],
+  [
+   8.789,
+   {
+    "VmRSS": 1424208,
+    "VmSwap": 0,
+    "MemAvailable": 2629096,
+    "SwapFree": 5483116
+   }
+  ],
+  [
+   9.292,
+   {
+    "VmRSS": 1584640,
+    "VmSwap": 30648,
+    "MemAvailable": 2469348,
+    "SwapFree": 5418060
+   }
+  ],
+  [
+   9.796,
+   {
+    "VmRSS": 1619240,
+    "VmSwap": 196636,
+    "MemAvailable": 2300044,
+    "SwapFree": 5242740
+   }
+  ],
+  [
+   10.302,
+   {
+    "VmRSS": 1711976,
+    "VmSwap": 310480,
+    "MemAvailable": 2100324,
+    "SwapFree": 5113476
+   }
+  ],
+  [
+   10.807,
+   {
+    "VmRSS": 1680984,
+    "VmSwap": 451464,
+    "MemAvailable": 1989112,
+    "SwapFree": 4964724
+   }
+  ],
+  [
+   11.311,
+   {
+    "VmRSS": 1651728,
+    "VmSwap": 565196,
+    "MemAvailable": 1907728,
+    "SwapFree": 4835324
+   }
+  ],
+  [
+   11.817,
+   {
+    "VmRSS": 1614212,
+    "VmSwap": 671296,
+    "MemAvailable": 1846352,
+    "SwapFree": 4713764
+   }
+  ],
+  [
+   12.325,
+   {
+    "VmRSS": 1584832,
+    "VmSwap": 782408,
+    "MemAvailable": 1774808,
+    "SwapFree": 4581732
+   }
+  ],
+  [
+   12.839,
+   {
+    "VmRSS": 1527008,
+    "VmSwap": 896156,
+    "MemAvailable": 1713048,
+    "SwapFree": 4464116
+   }
+  ],
+  [
+   13.346,
+   {
+    "VmRSS": 1506804,
+    "VmSwap": 987312,
+    "MemAvailable": 1642276,
+    "SwapFree": 4366164
+   }
+  ],
+  [
+   13.854,
+   {
+    "VmRSS": 1524284,
+    "VmSwap": 1084192,
+    "MemAvailable": 1533640,
+    "SwapFree": 4258288
+   }
+  ],
+  [
+   14.36,
+   {
+    "VmRSS": 1646912,
+    "VmSwap": 1166436,
+    "MemAvailable": 1351684,
+    "SwapFree": 4156984
+   }
+  ],
+  [
+   14.869,
+   {
+    "VmRSS": 1693696,
+    "VmSwap": 1304296,
+    "MemAvailable": 1187144,
+    "SwapFree": 3991684
+   }
+  ],
+  [
+   15.384,
+   {
+    "VmRSS": 1795748,
+    "VmSwap": 1387328,
+    "MemAvailable": 1013876,
+    "SwapFree": 3890200
+   }
+  ],
+  [
+   15.893,
+   {
+    "VmRSS": 1713660,
+    "VmSwap": 1473828,
+    "MemAvailable": 1014312,
+    "SwapFree": 3785928
+   }
+  ],
+  [
+   16.401,
+   {
+    "VmRSS": 1647564,
+    "VmSwap": 1569820,
+    "MemAvailable": 1011440,
+    "SwapFree": 3668936
+   }
+  ],
+  [
+   16.907,
+   {
+    "VmRSS": 1579872,
+    "VmSwap": 1654612,
+    "MemAvailable": 1076232,
+    "SwapFree": 3677876
+   }
+  ],
+  [
+   17.43,
+   {
+    "VmRSS": 1507936,
+    "VmSwap": 1738800,
+    "MemAvailable": 1089724,
+    "SwapFree": 3598052
+   }
+  ],
+  [
+   17.936,
+   {
+    "VmRSS": 1614084,
+    "VmSwap": 1633468,
+    "MemAvailable": 1104124,
+    "SwapFree": 3705800
+   }
+  ],
+  [
+   18.441,
+   {
+    "VmRSS": 1731276,
+    "VmSwap": 1516412,
+    "MemAvailable": 1107704,
+    "SwapFree": 3811604
+   }
+  ],
+  [
+   18.944,
+   {
+    "VmRSS": 1838820,
+    "VmSwap": 1408800,
+    "MemAvailable": 1112728,
+    "SwapFree": 3911972
+   }
+  ],
+  [
+   19.449,
+   {
+    "VmRSS": 2058548,
+    "VmSwap": 1189188,
+    "MemAvailable": 1109008,
+    "SwapFree": 4128600
+   }
+  ],
+  [
+   19.953,
+   {
+    "VmRSS": 2255408,
+    "VmSwap": 991668,
+    "MemAvailable": 1096352,
+    "SwapFree": 4325040
+   }
+  ],
+  [
+   20.457,
+   {
+    "VmRSS": 2482100,
+    "VmSwap": 764992,
+    "MemAvailable": 1088900,
+    "SwapFree": 4551856
+   }
+  ],
+  [
+   20.962,
+   {
+    "VmRSS": 2638348,
+    "VmSwap": 606532,
+    "MemAvailable": 1100496,
+    "SwapFree": 4708708
+   }
+  ],
+  [
+   21.466,
+   {
+    "VmRSS": 2767588,
+    "VmSwap": 475524,
+    "MemAvailable": 1109732,
+    "SwapFree": 4835668
+   }
+  ],
+  [
+   21.97,
+   {
+    "VmRSS": 2886044,
+    "VmSwap": 356380,
+    "MemAvailable": 1113440,
+    "SwapFree": 4942412
+   }
+  ],
+  [
+   22.474,
+   {
+    "VmRSS": 2870692,
+    "VmSwap": 356020,
+    "MemAvailable": 1118404,
+    "SwapFree": 4945484
+   }
+  ],
+  [
+   22.976,
+   {
+    "VmRSS": 2879488,
+    "VmSwap": 355976,
+    "MemAvailable": 1120360,
+    "SwapFree": 4938776
+   }
+  ],
+  [
+   23.479,
+   {
+    "VmRSS": 2891540,
+    "VmSwap": 355968,
+    "MemAvailable": 1113620,
+    "SwapFree": 4930024
+   }
+  ],
+  [
+   23.984,
+   {
+    "VmRSS": 2891252,
+    "VmSwap": 355924,
+    "MemAvailable": 1112976,
+    "SwapFree": 4931268
+   }
+  ],
+  [
+   24.486,
+   {
+    "VmRSS": 2883984,
+    "VmSwap": 355884,
+    "MemAvailable": 1116432,
+    "SwapFree": 4931524
+   }
+  ],
+  [
+   24.989,
+   {
+    "VmRSS": 2896020,
+    "VmSwap": 382556,
+    "MemAvailable": 1114320,
+    "SwapFree": 4897768
+   }
+  ],
+  [
+   25.497,
+   {
+    "VmRSS": 2846344,
+    "VmSwap": 399776,
+    "MemAvailable": 1161120,
+    "SwapFree": 4880756
+   }
+  ],
+  [
+   26.002,
+   {
+    "VmRSS": 2856088,
+    "VmSwap": 399764,
+    "MemAvailable": 1150588,
+    "SwapFree": 4881268
+   }
+  ],
+  [
+   26.508,
+   {
+    "VmRSS": 2863648,
+    "VmSwap": 399764,
+    "MemAvailable": 1144260,
+    "SwapFree": 4881780
+   }
+  ],
+  [
+   27.015,
+   {
+    "VmRSS": 2856400,
+    "VmSwap": 443580,
+    "MemAvailable": 1149420,
+    "SwapFree": 4832996
+   }
+  ],
+  [
+   27.521,
+   {
+    "VmRSS": 2850792,
+    "VmSwap": 449680,
+    "MemAvailable": 1151956,
+    "SwapFree": 4829220
+   }
+  ],
+  [
+   28.024,
+   {
+    "VmRSS": 2755536,
+    "VmSwap": 487064,
+    "MemAvailable": 1239724,
+    "SwapFree": 4793012
+   }
+  ],
+  [
+   28.527,
+   {
+    "VmRSS": 2779992,
+    "VmSwap": 487056,
+    "MemAvailable": 1217284,
+    "SwapFree": 4799668
+   }
+  ],
+  [
+   29.031,
+   {
+    "VmRSS": 2763456,
+    "VmSwap": 507316,
+    "MemAvailable": 1239420,
+    "SwapFree": 4796136
+   }
+  ],
+  [
+   29.536,
+   {
+    "VmRSS": 2750028,
+    "VmSwap": 517712,
+    "MemAvailable": 1264872,
+    "SwapFree": 4800164
+   }
+  ],
+  [
+   30.04,
+   {
+    "VmRSS": 2725692,
+    "VmSwap": 548368,
+    "MemAvailable": 1306396,
+    "SwapFree": 4767260
+   }
+  ],
+  [
+   30.542,
+   {
+    "VmRSS": 2949456,
+    "VmSwap": 302880,
+    "MemAvailable": 1312836,
+    "SwapFree": 5014300
+   }
+  ],
+  [
+   30.619,
+   {
+    "VmRSS": 3006512,
+    "VmSwap": 236876,
+    "MemAvailable": 1319496,
+    "SwapFree": 5079580
+   }
+  ],
+  [
+   31.124,
+   {
+    "VmRSS": 3010700,
+    "VmSwap": 236740,
+    "MemAvailable": 1316584,
+    "SwapFree": 5080092
+   }
+  ],
+  [
+   31.629,
+   {
+    "VmRSS": 3029324,
+    "VmSwap": 236740,
+    "MemAvailable": 1301508,
+    "SwapFree": 5079580
+   }
+  ],
+  [
+   32.136,
+   {
+    "VmRSS": 3042092,
+    "VmSwap": 248992,
+    "MemAvailable": 1291560,
+    "SwapFree": 5066376
+   }
+  ],
+  [
+   32.642,
+   {
+    "VmRSS": 3016388,
+    "VmSwap": 248988,
+    "MemAvailable": 1310856,
+    "SwapFree": 5066376
+   }
+  ],
+  [
+   32.815,
+   {
+    "VmRSS": 3015716,
+    "VmSwap": 248980,
+    "MemAvailable": 1311616,
+    "SwapFree": 5066888
+   }
+  ],
+  [
+   33.319,
+   {
+    "VmRSS": 3028192,
+    "VmSwap": 248960,
+    "MemAvailable": 1302588,
+    "SwapFree": 5068680
+   }
+  ],
+  [
+   33.338,
+   {
+    "VmRSS": 3028192,
+    "VmSwap": 248960,
+    "MemAvailable": 1301988,
+    "SwapFree": 5068680
+   }
+  ],
+  [
+   33.843,
+   {
+    "VmRSS": 3008848,
+    "VmSwap": 268940,
+    "MemAvailable": 1314392,
+    "SwapFree": 5064456
+   }
+  ],
+  [
+   33.997,
+   {
+    "VmRSS": 3004364,
+    "VmSwap": 273424,
+    "MemAvailable": 1317172,
+    "SwapFree": 5060408
+   }
+  ],
+  [
+   34.503,
+   {
+    "VmRSS": 2940140,
+    "VmSwap": 337876,
+    "MemAvailable": 1343428,
+    "SwapFree": 5001404
+   }
+  ],
+  [
+   34.98,
+   {
+    "VmRSS": 2889380,
+    "VmSwap": 388628,
+    "MemAvailable": 1391196,
+    "SwapFree": 4952940
+   }
+  ],
+  [
+   35.484,
+   {
+    "VmRSS": 2866200,
+    "VmSwap": 411796,
+    "MemAvailable": 1419916,
+    "SwapFree": 4930392
+   }
+  ],
+  [
+   35.588,
+   {
+    "VmRSS": 2866200,
+    "VmSwap": 411796,
+    "MemAvailable": 1416088,
+    "SwapFree": 4930904
+   }
+  ],
+  [
+   36.093,
+   {
+    "VmRSS": 2827676,
+    "VmSwap": 450300,
+    "MemAvailable": 1459452,
+    "SwapFree": 4899392
+   }
+  ],
+  [
+   36.281,
+   {
+    "VmRSS": 2827676,
+    "VmSwap": 450300,
+    "MemAvailable": 1455448,
+    "SwapFree": 4899648
+   }
+  ],
+  [
+   36.785,
+   {
+    "VmRSS": 2827676,
+    "VmSwap": 450300,
+    "MemAvailable": 1448932,
+    "SwapFree": 4898384
+   }
+  ],
+  [
+   36.8,
+   {
+    "VmRSS": 2827676,
+    "VmSwap": 450300,
+    "MemAvailable": 1448932,
+    "SwapFree": 4898384
+   }
+  ],
+  [
+   37.297,
+   {
+    "VmRSS": 2827840,
+    "VmSwap": 450204,
+    "MemAvailable": 1448100,
+    "SwapFree": 4898384
+   }
+  ],
+  [
+   37.802,
+   {
+    "VmRSS": 2811628,
+    "VmSwap": 466292,
+    "MemAvailable": 1472612,
+    "SwapFree": 4883088
+   }
+  ],
+  [
+   37.834,
+   {
+    "VmRSS": 2811628,
+    "VmSwap": 466292,
+    "MemAvailable": 1470604,
+    "SwapFree": 4883088
+   }
+  ],
+  [
+   38.336,
+   {
+    "VmRSS": 2811760,
+    "VmSwap": 466160,
+    "MemAvailable": 1468836,
+    "SwapFree": 4883856
+   }
+  ],
+  [
+   38.494,
+   {
+    "VmRSS": 2811760,
+    "VmSwap": 466160,
+    "MemAvailable": 1453128,
+    "SwapFree": 4884368
+   }
+  ],
+  [
+   38.997,
+   {
+    "VmRSS": 2789724,
+    "VmSwap": 488116,
+    "MemAvailable": 1459824,
+    "SwapFree": 4862460
+   }
+  ],
+  [
+   39.281,
+   {
+    "VmRSS": 2782836,
+    "VmSwap": 495004,
+    "MemAvailable": 1486680,
+    "SwapFree": 4853072
+   }
+  ],
+  [
+   39.788,
+   {
+    "VmRSS": 2783100,
+    "VmSwap": 494740,
+    "MemAvailable": 1481672,
+    "SwapFree": 4854424
+   }
+  ],
+  [
+   39.836,
+   {
+    "VmRSS": 2783100,
+    "VmSwap": 494740,
+    "MemAvailable": 1480900,
+    "SwapFree": 4854608
+   }
+  ],
+  [
+   40.34,
+   {
+    "VmRSS": 2783100,
+    "VmSwap": 494740,
+    "MemAvailable": 1477844,
+    "SwapFree": 4854864
+   }
+  ],
+  [
+   40.469,
+   {
+    "VmRSS": 2783100,
+    "VmSwap": 494740,
+    "MemAvailable": 1477080,
+    "SwapFree": 4854864
+   }
+  ],
+  [
+   40.974,
+   {
+    "VmRSS": 2779388,
+    "VmSwap": 498452,
+    "MemAvailable": 1455200,
+    "SwapFree": 4860880
+   }
+  ],
+  [
+   41.334,
+   {
+    "VmRSS": 2767560,
+    "VmSwap": 510260,
+    "MemAvailable": 1476912,
+    "SwapFree": 4847900
+   }
+  ],
+  [
+   41.839,
+   {
+    "VmRSS": 2767560,
+    "VmSwap": 510260,
+    "MemAvailable": 1479232,
+    "SwapFree": 4862748
+   }
+  ],
+  [
+   42.035,
+   {
+    "VmRSS": 2767560,
+    "VmSwap": 510260,
+    "MemAvailable": 1478396,
+    "SwapFree": 4859460
+   }
+  ],
+  [
+   42.54,
+   {
+    "VmRSS": 2767692,
+    "VmSwap": 510128,
+    "MemAvailable": 1474420,
+    "SwapFree": 4862020
+   }
+  ],
+  [
+   42.69,
+   {
+    "VmRSS": 2767692,
+    "VmSwap": 510128,
+    "MemAvailable": 1473952,
+    "SwapFree": 4862020
+   }
+  ],
+  [
+   43.195,
+   {
+    "VmRSS": 2767692,
+    "VmSwap": 510128,
+    "MemAvailable": 1476536,
+    "SwapFree": 4864644
+   }
+  ],
+  [
+   43.429,
+   {
+    "VmRSS": 2756640,
+    "VmSwap": 521160,
+    "MemAvailable": 1482952,
+    "SwapFree": 4856692
+   }
+  ],
+  [
+   43.935,
+   {
+    "VmRSS": 2744256,
+    "VmSwap": 533544,
+    "MemAvailable": 1490244,
+    "SwapFree": 4842308
+   }
+  ],
+  [
+   44.043,
+   {
+    "VmRSS": 2744256,
+    "VmSwap": 533544,
+    "MemAvailable": 1488416,
+    "SwapFree": 4842308
+   }
+  ],
+  [
+   44.547,
+   {
+    "VmRSS": 2739108,
+    "VmSwap": 538692,
+    "MemAvailable": 1462548,
+    "SwapFree": 4861372
+   }
+  ],
+  [
+   45.054,
+   {
+    "VmRSS": 2731024,
+    "VmSwap": 546192,
+    "MemAvailable": 1476796,
+    "SwapFree": 4884840
+   }
+  ],
+  [
+   45.319,
+   {
+    "VmRSS": 2711160,
+    "VmSwap": 566056,
+    "MemAvailable": 1476184,
+    "SwapFree": 4882184
+   }
+  ],
+  [
+   45.824,
+   {
+    "VmRSS": 2711292,
+    "VmSwap": 565924,
+    "MemAvailable": 1466968,
+    "SwapFree": 4880536
+   }
+  ],
+  [
+   45.986,
+   {
+    "VmRSS": 2711292,
+    "VmSwap": 565924,
+    "MemAvailable": 1475704,
+    "SwapFree": 4891800
+   }
+  ],
+  [
+   46.49,
+   {
+    "VmRSS": 2711404,
+    "VmSwap": 565796,
+    "MemAvailable": 1476204,
+    "SwapFree": 4892312
+   }
+  ],
+  [
+   46.504,
+   {
+    "VmRSS": 2711404,
+    "VmSwap": 565796,
+    "MemAvailable": 1476212,
+    "SwapFree": 4892312
+   }
+  ],
+  [
+   47.008,
+   {
+    "VmRSS": 2711532,
+    "VmSwap": 565668,
+    "MemAvailable": 1472216,
+    "SwapFree": 4892312
+   }
+  ],
+  [
+   47.093,
+   {
+    "VmRSS": 2711532,
+    "VmSwap": 565668,
+    "MemAvailable": 1472188,
+    "SwapFree": 4892568
+   }
+  ],
+  [
+   47.597,
+   {
+    "VmRSS": 2711532,
+    "VmSwap": 565668,
+    "MemAvailable": 1495956,
+    "SwapFree": 4892824
+   }
+  ],
+  [
+   47.625,
+   {
+    "VmRSS": 2711532,
+    "VmSwap": 565668,
+    "MemAvailable": 1496016,
+    "SwapFree": 4892824
+   }
+  ],
+  [
+   48.132,
+   {
+    "VmRSS": 2711796,
+    "VmSwap": 565404,
+    "MemAvailable": 1493608,
+    "SwapFree": 4893592
+   }
+  ],
+  [
+   48.138,
+   {
+    "VmRSS": 2711796,
+    "VmSwap": 565404,
+    "MemAvailable": 1493608,
+    "SwapFree": 4893592
+   }
+  ],
+  [
+   48.639,
+   {
+    "VmRSS": 2711848,
+    "VmSwap": 565352,
+    "MemAvailable": 1479548,
+    "SwapFree": 4902552
+   }
+  ],
+  [
+   49.138,
+   {
+    "VmRSS": 2711976,
+    "VmSwap": 565224,
+    "MemAvailable": 1478832,
+    "SwapFree": 4902808
+   }
+  ],
+  [
+   49.642,
+   {
+    "VmRSS": 2708468,
+    "VmSwap": 568676,
+    "MemAvailable": 1511516,
+    "SwapFree": 4903084
+   }
+  ],
+  [
+   49.799,
+   {
+    "VmRSS": 2708468,
+    "VmSwap": 568676,
+    "MemAvailable": 1505740,
+    "SwapFree": 4909228
+   }
+  ],
+  [
+   50.304,
+   {
+    "VmRSS": 2708732,
+    "VmSwap": 568412,
+    "MemAvailable": 1499512,
+    "SwapFree": 4917676
+   }
+  ],
+  [
+   50.308,
+   {
+    "VmRSS": 2708732,
+    "VmSwap": 568412,
+    "MemAvailable": 1499512,
+    "SwapFree": 4917676
+   }
+  ],
+  [
+   50.814,
+   {
+    "VmRSS": 2708660,
+    "VmSwap": 568412,
+    "MemAvailable": 1497724,
+    "SwapFree": 4926280
+   }
+  ],
+  [
+   50.976,
+   {
+    "VmRSS": 2708660,
+    "VmSwap": 568412,
+    "MemAvailable": 1497856,
+    "SwapFree": 4926280
+   }
+  ],
+  [
+   51.48,
+   {
+    "VmRSS": 2708924,
+    "VmSwap": 568148,
+    "MemAvailable": 1496820,
+    "SwapFree": 4927304
+   }
+  ],
+  [
+   51.483,
+   {
+    "VmRSS": 2708924,
+    "VmSwap": 568148,
+    "MemAvailable": 1496568,
+    "SwapFree": 4927304
+   }
+  ],
+  [
+   51.971,
+   {
+    "VmRSS": 2708924,
+    "VmSwap": 568148,
+    "MemAvailable": 1496496,
+    "SwapFree": 4926024
+   }
+  ],
+  [
+   52.475,
+   {
+    "VmRSS": 393416,
+    "VmSwap": 27316,
+    "MemAvailable": 3810944,
+    "SwapFree": 5469000
+   }
+  ]
+ ]
+}

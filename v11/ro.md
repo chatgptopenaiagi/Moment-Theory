@@ -21,3 +21,5 @@ Inițial lista de dispozitive era goală. Modulul Termux existent în catalog a 
 De la inventariere au trecut aproximativ 359 s până la prima inferență hibridă finalizată și 674 s până la sfârșitul seriei. Intervalul inițial atribuit aproximativ modelării este de 16 s. Efortul uman integral rămâne necunoscut. Nu există o probă tradițională independentă. Avantajele de timp, energie și cost rămân UNKNOWN. Nicio oră economisită nu este demonstrată.
 
 [Date brute](real/raw) · [Metodă și limitări](real/README.md) · [Evoluție](device-history.json) · [Economie](real/timing.json)
+
+În două [probe exploratorii](real/nohost) ulterioare cu --no-host am măsurat 1,24 și 1,45 tokeni/s, cu maxime de swap mai mari decât în seria hibridă primară. Nu am izolat mecanismul fizic al diferenței. Recomandarea CPU rămâne valabilă.

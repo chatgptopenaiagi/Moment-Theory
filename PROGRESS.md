@@ -10,3 +10,7 @@ Verificare finală — 9 teste istorice și 17 teste MIDE trecute. Din 25 de rap
 Am reverificat V10.0 înainte de extindere și am păstrat eticheta v10.0-mide la a0b257e. Primul protocol V11 a fost înregistrat în 4440d1c înainte de inventariere. Registrul păstrează 8 configurații sintetice și 5 revizii ale reprezentării dispozitivului. Verificarea folosește o copie completă a modelului și un control independent al traseului sau al mulțimii închise. Lean a acceptat șase rezultate noi.
 
 MIDE-REAL-001 a confirmat Mali-G57 MC2 și execuția hibridă cu 4/37 straturi. Am conservat eșecul încărcării din Arch și proba CPU întreruptă. Modulul verificat se activează numai la cerere. Seria principală are 3/3 rulări încheiate în fiecare regim. Mediana CPU este 4,46 tokeni/s, iar mediana hibridă 0,40. Textele diferă. Avantajul economic al diagnosticării rămâne necunoscut. [Raport](v11/ro.md) · [Date](v11/real/summary.json).
+
+Două probe exploratorii cu --no-host au atins 1,24 și 1,45 tokeni/s. Maximele observate de swap au crescut. Ipoteza reducerii swap-ului nu este susținută de aceste probe.
+
+Control final — 39 teste Python trecute, 13 certificate sau abțineri reverificate pentru V11.0, calculele pragului controlate în SymPy, PARI/GP, Octave și Maxima. Exemplul de 96/97 cazuri este ipotetic.
