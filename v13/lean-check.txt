@@ -1,0 +1,31 @@
+11-Formal-Proofs/Evidence.lean
+'Evidence.monotone' does not depend on any axioms
+'Evidence.cut' does not depend on any axioms
+'Evidence.upperExcludes' does not depend on any axioms
+'Evidence.gap' does not depend on any axioms
+11-Formal-Proofs/Evolution.lean
+'Evolution.liftPath' does not depend on any axioms
+'Evolution.preserveCut' does not depend on any axioms
+'Evolution.deletion' does not depend on any axioms
+'Evolution.strictGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evolution.must_abstain' does not depend on any axioms
+'Evolution.finiteOpt' depends on axioms: [propext, Quot.sound]
+11-Formal-Proofs/MIDE.lean
+'MIDE.exclude' does not depend on any axioms
+'MIDE.complete' does not depend on any axioms
+11-Formal-Proofs/Moment.lean
+'Moment.preserve' does not depend on any axioms
+'Moment.lost' does not depend on any axioms
+'Moment.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+11-Formal-Proofs/Onset.lean
+'Onset.ordered' does not depend on any axioms
+'Onset.detectionBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Onset.accessImpliesFeasible' does not depend on any axioms
+'Onset.firstNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Onset.openRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Onset.telescope' depends on axioms: [propext, Quot.sound]
+'Onset.temporary' does not depend on any axioms
+'Onset.soleLost' does not depend on any axioms
+'Onset.otherSurvives' does not depend on any axioms
+'Onset.independent' does not depend on any axioms
+'Onset.gain' depends on axioms: [propext, Classical.choice, Quot.sound]

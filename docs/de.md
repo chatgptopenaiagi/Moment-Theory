@@ -14,3 +14,6 @@ Die [Berichte](../mide/RESULTS.md) verwenden einen simulierten Graphen mit 20 Zu
 Ein Pfad im bestätigten Graphen gilt nur unter den dokumentierten Bedingungen. Eine abgeschlossene Menge im oberen Graphen schließt das Ziel im Modell aus. Ist es nur im oberen Graphen erreichbar, lautet das Urteil UNKNOWN. Die Abdeckung der Realität bleibt eine Annahme. Ein- und Ausgangszustände verhindern die Verkettung unvereinbarer Schritte.
 
 Im [Pilotversuch](../v12/RESULTS.md) wurden 30 simulierte Aufgaben mit drei Verfahren in zwei Reihenfolgen getestet. Qwen2.5-0.5B löste 2 Aufgaben ohne Hilfe, 7 mit Checkliste und 5 mit MIDE. Mit MIDE wählte es immer die Reparatur der ersten Bedingung. Alle 90 Entscheidungen wiederholten sich. Ein allgemeiner wirtschaftlicher Vorteil oder eine Verbesserung des neuronalen Modells ist nicht belegt. [Protokoll](../v12/PROTOCOL.md) · [Reproduktion](../v12/README.md)
+
+## V13.0
+[Zeitliche Erreichbarkeit und Wissensrevision](../v13/de.md) · [Wissenschaftlicher Kurzbericht](../v13/brief.pdf)

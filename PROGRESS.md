@@ -17,3 +17,8 @@ Control final — 39 teste Python trecute, 13 certificate sau abțineri reverifi
 
 ## 1 ianuarie 2027 · V12.0
 Checkpoint V11.0 la 26077a3 cu rezultatele Vulkan nemodificate. Graful epistemic distinge confirmarea, presupunerea, necunoașterea și infirmarea. Am verificat 180 de decizii simulate în două ordini. Lista de verificare conduce cu 7/30, urmată de MIDE 5/30 și agentul independent 2/30. În condiția MIDE modelul a repetat aceeași intervenție. Avantajul general nu este demonstrat. Cele patru rezultate Lean au fost verificate. Fondatorul a autorizat publicarea acestui depozit fără a selecta o licență.
+
+## 1 ianuarie 2027 · V13.0 · Recuperare Termux
+La reluare existau două commituri locale și modificări necomise. Am conservat fișierele la c3b444f. git fsck nu a raportat corupție. Am validat 80 de serii simbolice (480 de decizii), 160 de răspunsuri Qwen și scorurile existente fără a relansa inferența. Hash-urile de la reluare permit detectarea schimbărilor ulterioare. Se păstrează toate cele 180 de decizii V12.
+
+Pe aceste scenarii, MIDE a confirmat în pasul apariției 9/9 episoade noi. Jurnalul a ratat 3. Minimax a egalat scorul de 51/60, cu durată mai mică. H1–H4 trec criteriile pilotului numai față de jurnal. H5 ratează filtrul operațional. Eficiența economică integrală rămâne necunoscută. Modelul neuronal a ales prima poziție de 152 de ori din 160. Niciun avantaj neuronal demonstrat. Vezi v13/ro.md, v13/brief.pdf și v13/lean-check.txt.

@@ -9,3 +9,6 @@ Preserved v10.0-mide at a0b257e. Added full-snapshot certificate binding, model 
 
 ## 0.4.0 · Experimental V12.0 · 2027-01-01
 Preserved V11 as v11.0-evidence. Added scoped observations, two graph bounds, independent evidence replay, selector comparisons, 180 controlled decisions and four Lean results. Recorded authorization and publication review. No license selected.
+
+## 0.5.0 · Experimental V13.0 · 2027-01-01
+Preserved v12.0-evidence at 169fc55. Added interval and tick analysis, 11 Lean declarations, evidence revision history, an exploratory 80-trace symbolic comparison and 160 independent-context readouts. Preserved both loss cases and missing measurements. Restored uncommitted files at c3b444f following an unexpected Termux closure. No additional inference was required.

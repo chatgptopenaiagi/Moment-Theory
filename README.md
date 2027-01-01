@@ -31,3 +31,8 @@ An empty diff means the output matches. Lean prints axiom dependencies. Publicat
 [Protocol and reproduction](v12/README.md) · [Benchmark results](v12/RESULTS.md) · [Evidence certificate](v12/certificate.json) · [Publication audit](PUBLICATION.md).
 
 Founder and Concept Originator — Mihai-Bogdan Simion. V9.0 preserves the founder's motivation. V10.0 introduces MIDE. V11.0 tracks model evolution and economics. V12.0 checks evidence in scope. The research does not require any metaphysical assumption. Public visibility does not by itself grant unrestricted reuse.
+
+## V13.0 · Temporal Accessibility, Epistemic Transitions & Knowledge Revision
+[Research note (two-page PDF)](v13/brief.pdf) · [Pilot, evidence registry and reproduction](v13/README.md) · [Română](v13/ro.md) · [Deutsch](v13/de.md) · [Literature](v13/LITERATURE.md).
+
+An opening and the evidence for it can occur at different times. F15–17 distinguish onset, loss, stale evidence and missed episodes. The symbolic MIDE policy tied one-step minimax on correct ticks. The separate neural experiment showed strong response-position bias. No general superiority, new physical law or licensing decision is claimed.

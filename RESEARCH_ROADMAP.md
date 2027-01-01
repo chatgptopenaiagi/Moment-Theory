@@ -15,3 +15,6 @@ Preserve the [Vulkan protocol](v11/real/PROTOCOL.md). Use the [seven prepared pa
 
 ## V12.0 follow-up
 Predeclare counterbalanced labels, multiple models, input-length controls and fresh held-out jobs. Cross probe selection with diagnostic advice. Record actual human setup and maintenance hours prospectively. Test whether mode refinement predicts composition failures on independent traces.
+
+## V13.0 follow-up
+Preregister fresh tasks with explicit sensor delays and errors. Match probe budgets and costs across an expiry-aware journal, general assumption maintenance and planning baselines. Counterbalance every answer permutation and measure semantic actions beyond one-letter readouts. Treat confirmatory physical tests as a separate program. Retain the current frozen traces.

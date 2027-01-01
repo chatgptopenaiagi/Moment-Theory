@@ -14,3 +14,6 @@ Rulați comenzile din [ghid](../README.md). [Rezultatele](../13-Experiments/resu
 Un traseu în graful confirmat primește un certificat limitat la condițiile înregistrate. O mulțime închisă în graful plauzibil exclude obiectivul numai în model. Dacă doar graful superior admite un traseu, verdictul este UNKNOWN. Acoperirea realității de cele două grafuri rămâne o ipoteză. Stările includ modul de intrare și ieșire pentru a evita combinarea unor pași incompatibili.
 
 În [studiul pilot](../v12/RESULTS.md), 30 de sarcini simulate au fost rulate în trei configurații și două ordini. Qwen2.5-0.5B a rezolvat 2 fără ajutor, 7 cu lista de verificare și 5 cu MIDE. În configurația MIDE a ales mereu repararea primei condiții. Toate cele 90 de decizii s-au repetat. Nu există dovada unei economii generale sau a îmbunătățirii capacității neuronale. [Protocol](../v12/PROTOCOL.md) · [Reproducere](../v12/README.md)
+
+## V13.0
+[Raport despre timpul accesului, întârziere și revizuire](../v13/ro.md) · [Sinteză academică](../v13/brief.pdf)

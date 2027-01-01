@@ -22,3 +22,9 @@
 - C14 · Edge s→m ends with an empty battery. A verified m→g starts with a full one. Projecting out battery state yields a fictitious walk. test_noncomposable retains the required mode.
 - C15 · Four hypothetical equally weighted worlds 0,1,2,3. The decision is whether the world is 0. Unit test A asks whether it is below 2, B whether it is 0. Entropy gain for A is 1 bit versus about 0.811 for B. A needs B half the time for mean cost 1.5. B alone always resolves the decision for 1. The prior is stipulated only for this example.
 - C16 · A closed cut in an upper graph with no exit proves no physical exclusion when an actual edge is missing from the vocabulary. Conversely, a false lower confirmation can certify an impossible route. Hash integrity preserves false data as faithfully as true data.
+
+## V13.0
+- C17 · A bounded window (2,5] has infimum 2 without a first hit. A singleton has zero duration yet can be hit.
+- C18 · A certificate arriving at 5 about [2,4) cannot establish current access on [5,7). The first episode was missed. A valid receipt at 6 belongs to the second.
+- C19 · Confirmed-only medians can tie at zero while one policy misses three of nine openings and another misses none. Report censoring, denominators and penalties.
+- C20 · Withdrawal of one support need not retract access. In v13/examples.json the independent backup remains valid until tick 3.

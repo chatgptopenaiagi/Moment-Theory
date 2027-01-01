@@ -12,3 +12,6 @@
 - Q11 Which placements of weights, batches and layer counts improve Mali throughput under fixed output-quality constraints?
 - Q12 How should stale, contradictory or selectively missing evidence change coverage bounds in a drifting environment?
 - Q13 Does the one-task selector advantage persist under hidden, counterbalanced response labels and independent test families?
+- Q14 What evidence narrows delay bounds without assuming a single hidden transition?
+- Q15 Can an expiry-aware journal with identical probes match F at lower cost?
+- Q16 Does a balanced semantic action interface preserve correct use of advice across model families?

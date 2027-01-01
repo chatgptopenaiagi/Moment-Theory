@@ -12,3 +12,6 @@ Mihai-Bogdan Simion — founder and concept originator, three-level research dir
 
 ## V12.0
 Founder and Concept Originator — Mihai-Bogdan Simion. The continuation brief proposes evidence bounds, experiment selection and the three-arm comparison. Codex implemented the scope and mode representation, test fixtures, checks and reports. Qwen3-4B proposed a dependency-version hypothesis. Qwen2.5-0.5B-Instruct generated the scored decisions. Neither model has editorial authority over the reference states.
+
+## V13.0
+Founder and Concept Originator — Mihai-Bogdan Simion. The continuation brief supplied the three properties, three temporal questions, dynamic cost expression and falsifiable H1–H5 research direction. The founder reports prior dialogue with ChatGPT, Claude and Grok. Codex developed episode conventions, task fixtures, restricted policies, proofs, analyses and the research note. Qwen2.5-0.5B-Instruct provided the separate constrained readouts. The English intuition in v13/README.md comes from the V13 brief. The original Romanian V9 essay remains intact.

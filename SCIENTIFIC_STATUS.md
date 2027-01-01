@@ -45,3 +45,12 @@ The JSON field verification records checker outcome, distinct from this evidence
 - IMPLEMENTATION_TESTED · 64 status combinations for three steps, noncomposable states, altered artifacts, budget limits and independent replay.
 - EXPERIMENTAL RESULT · 180 short decisions on 30 synthetic jobs. Checklist 7, MIDE 5, independent 2 correct in each order. Label collapse under C. See v12/RESULTS.md.
 - INCONCLUSIVE · No cross-model, open-ended troubleshooting or full economic superiority result.
+
+## V13.0 · Scope of the recovery checkpoint
+- IMPLEMENTED · F15–17, evidence revision, interval boundaries, observed episodes, cost and support examples, eight restricted policies, independent evidence replay.
+- FORMALLY_VERIFIED · 11 Onset declarations and 15 preserved earlier declarations. See [kernel reports](v13/lean-check.txt). Only the specified propositions are covered.
+- EXPERIMENTALLY_CONFIRMED · Within the designed symbolic jobs, H1–H4 met prespecified criteria relative to B. The tied E result, narrow intervention definition and missing energy measurement limit inference.
+- EXPERIMENTALLY_REJECTED · H5 operational dominance screen failed on these data. The general economic hypothesis is unsettled. A uniform neural gain is inconsistent with the tied pilot counts.
+- HYPOTHETICAL · Generalization beyond synthetic episodes, physical-scale interpretation and original theory contributions.
+- UNKNOWN · Total comparative costs, undisclosed historical timings, population effects and causation of position preference.
+- NOT_EXECUTED · Confirmatory trial, complete general ATMS/POMDP comparisons, multi-model end-to-end temporal agents, physical or quantum validation. V13 is an exploratory milestone.

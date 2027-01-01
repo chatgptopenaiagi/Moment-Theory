@@ -54,3 +54,6 @@ Known results include relation inclusion, accounting identities and cost thresho
 |[Variational Bayesian Optimal Experimental Design](https://arxiv.org/abs/1903.05480)|Expected information gain is an established objective. Small enumerated partitions suffice here. The phone trial has no estimated prior.|
 
 See the earlier entries for Reiter on diagnosis, Göbelbecker et al. on planning changes, reachability and inductive invariants, active learning and value of information. Choosing a test, selecting a repair and proving a negative answer are different decisions. The empirical question is whether an agent can use these distinctions reliably. No claim of mathematical priority.
+
+## V13.0
+See the [comparative review](v13/LITERATURE.md), including original papers on truth maintenance, diagnosis, revision, Event Calculus, online route discovery and the separate novelty classification.
