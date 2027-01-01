@@ -27,4 +27,3 @@ def infer(address,prompt):
     if timings["cache_n"] or reply["content"] not in list("ABC") or timings["predicted_n"]!=1:
         raise ValueError("invalid reset or response")
     return reply["content"],timings
-
