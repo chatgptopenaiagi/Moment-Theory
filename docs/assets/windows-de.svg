@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="214" viewBox="0 0 600 214" role="img" aria-labelledby="title">
+<title id="title">Zugang und Bestätigung</title>
+<rect width="600" height="214" rx="14" fill="#101c38"/><text x="24" y="34" fill="white" font-family="Arial, sans-serif" font-size="23" text-anchor="start">Zugang und Bestätigung</text>
+<path d="M44 112L563 112" stroke="#778dbb" stroke-width="3" stroke-dasharray="none"/><path d="M44 100L44 121" stroke="#8a9ab9" stroke-width="1" stroke-dasharray="none"/><text x="44" y="149" fill="#c1cfea" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">0</text>
+<path d="M106 100L106 121" stroke="#8a9ab9" stroke-width="1" stroke-dasharray="none"/><text x="106" y="149" fill="#c1cfea" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">1</text>
+<path d="M168 100L168 121" stroke="#8a9ab9" stroke-width="1" stroke-dasharray="none"/><text x="168" y="149" fill="#c1cfea" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">2</text>
+<path d="M230 100L230 121" stroke="#8a9ab9" stroke-width="1" stroke-dasharray="none"/><text x="230" y="149" fill="#c1cfea" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">3</text>
+<path d="M292 100L292 121" stroke="#8a9ab9" stroke-width="1" stroke-dasharray="none"/><text x="292" y="149" fill="#c1cfea" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">4</text>
+<path d="M354 100L354 121" stroke="#8a9ab9" stroke-width="1" stroke-dasharray="none"/><text x="354" y="149" fill="#c1cfea" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">5</text>
+<path d="M416 100L416 121" stroke="#8a9ab9" stroke-width="1" stroke-dasharray="none"/><text x="416" y="149" fill="#c1cfea" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">6</text>
+<path d="M478 100L478 121" stroke="#8a9ab9" stroke-width="1" stroke-dasharray="none"/><text x="478" y="149" fill="#c1cfea" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">7</text>
+<path d="M540 100L540 121" stroke="#8a9ab9" stroke-width="1" stroke-dasharray="none"/><text x="540" y="149" fill="#c1cfea" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">8</text>
+<path d="M168 112L292 112" stroke="#70defe" stroke-width="6" stroke-dasharray="none"/><circle cx="168" cy="112" r="6" fill="#70defe" stroke="#70defe" stroke-width="3"/><circle cx="292" cy="112" r="6" fill="#101c38" stroke="#70defe" stroke-width="3"/><text x="230.0" y="79" fill="#70defe" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Verpasst</text>
+<path d="M354 112L478 112" stroke="#70defe" stroke-width="6" stroke-dasharray="none"/><circle cx="354" cy="112" r="6" fill="#70defe" stroke="#70defe" stroke-width="3"/><circle cx="478" cy="112" r="6" fill="#101c38" stroke="#70defe" stroke-width="3"/><text x="416.0" y="79" fill="#70defe" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Bestätigt</text>
+<path d="M540 112L568 112" stroke="#70defe" stroke-width="6" stroke-dasharray="none"/><circle cx="540" cy="112" r="6" fill="#70defe" stroke="#70defe" stroke-width="3"/><text x="566" y="120" fill="#70defe" font-family="Arial, sans-serif" font-size="30" text-anchor="start">›</text>
+<text x="538" y="79" fill="#70defe" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Offen</text>
+<path d="M416 91L416 123" stroke="white" stroke-width="2" stroke-dasharray="none"/><circle cx="416" cy="112" r="4" fill="white" stroke="white" stroke-width="3"/><circle cx="38" cy="185" r="6" fill="#70defe" stroke="#70defe" stroke-width="3"/><text x="55" y="191" fill="white" font-family="Arial, sans-serif" font-size="16" text-anchor="start">Beginn</text>
+<circle cx="185" cy="185" r="6" fill="#101c38" stroke="#70defe" stroke-width="3"/><text x="200" y="191" fill="white" font-family="Arial, sans-serif" font-size="16" text-anchor="start">Ende exkl.</text>
+<circle cx="401" cy="185" r="4" fill="white" stroke="white" stroke-width="3"/><text x="415" y="191" fill="white" font-family="Arial, sans-serif" font-size="16" text-anchor="start">Beleg</text>
+</svg>

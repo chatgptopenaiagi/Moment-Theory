@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="260" viewBox="0 0 600 260" role="img" aria-labelledby="title">
+<title id="title">Cine poate atinge ținta?</title>
+<rect width="600" height="260" rx="14" fill="#101c38"/><text x="24" y="35" fill="white" font-family="Arial, sans-serif" font-size="23" text-anchor="start">Cine poate atinge ținta?</text>
+<text x="26" y="105" fill="#c1cfea" font-family="Arial, sans-serif" font-size="23" text-anchor="start">O</text>
+<path d="M126 98L259 98" stroke="#70defe" stroke-width="3" stroke-dasharray="none"/><path d="M249 92l11 6 -11 6" fill="none" stroke="#70defe" stroke-width="3"/><path d="M302 98L450 98" stroke="#acb4ce" stroke-width="3" stroke-dasharray="6 7"/><circle cx="106" cy="98" r="18" fill="#101c38" stroke="#70defe" stroke-width="3"/><text x="106" y="104" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">s</text>
+<circle cx="282" cy="98" r="18" fill="#101c38" stroke="#70defe" stroke-width="3"/><text x="282" y="104" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">x</text>
+<circle cx="473" cy="98" r="18" fill="#101c38" stroke="#c1cfea" stroke-width="3"/><text x="473" y="104" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">E</text>
+<text x="26" y="183" fill="#c1cfea" font-family="Arial, sans-serif" font-size="23" text-anchor="start">L</text>
+<path d="M126 176L259 176" stroke="#70defe" stroke-width="3" stroke-dasharray="none"/><path d="M249 170l11 6 -11 6" fill="none" stroke="#70defe" stroke-width="3"/><path d="M302 176L450 176" stroke="#70defe" stroke-width="3" stroke-dasharray="none"/><path d="M440 170l11 6 -11 6" fill="none" stroke="#70defe" stroke-width="3"/><circle cx="106" cy="176" r="18" fill="#101c38" stroke="#70defe" stroke-width="3"/><text x="106" y="182" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">s</text>
+<circle cx="282" cy="176" r="18" fill="#101c38" stroke="#70defe" stroke-width="3"/><text x="282" y="182" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">x</text>
+<circle cx="473" cy="176" r="18" fill="#101c38" stroke="#70defe" stroke-width="3"/><text x="473" y="182" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">E</text>
+<path d="M372 66L372 131" stroke="#c5afff" stroke-width="3" stroke-dasharray="none"/><text x="372" y="106" fill="#c5afff" font-family="Arial, sans-serif" font-size="26" text-anchor="middle">×</text>
+<text x="24" y="236" fill="#70defe" font-family="Arial, sans-serif" font-size="17" text-anchor="start">O   observator limitat</text>
+<text x="575" y="236" fill="#c1cfea" font-family="Arial, sans-serif" font-size="17" text-anchor="end">L   model de referință</text>
+</svg>

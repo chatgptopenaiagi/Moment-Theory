@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+<title id="title">Moment Theory</title>
+<defs>
+<linearGradient id="s"><stop stop-color="#5edbff"/><stop offset=".43" stop-color="#c3dfff"/><stop offset=".64" stop-color="#8879ff"/><stop offset="1" stop-color="#dfa6ff"/></linearGradient>
+<radialGradient id="a"><stop stop-color="#124c97" stop-opacity=".66"/><stop offset="1" stop-color="#041124" stop-opacity="0"/></radialGradient>
+<radialGradient id="b"><stop stop-color="#5e2baf" stop-opacity=".69"/><stop offset="1" stop-color="#281851" stop-opacity="0"/></radialGradient>
+<radialGradient id="n"><stop stop-color="white"/><stop offset=".2" stop-color="#a7d3ff" stop-opacity=".9"/><stop offset="1" stop-color="#ab97ff" stop-opacity="0"/></radialGradient>
+</defs><rect x="1" y="1" width="118" height="118" rx="29" fill="#09142e" stroke="#736df2" stroke-width="2"/>
+<g transform="rotate(-10 60 60)" fill="none" stroke="url(#s)" stroke-width="7.5"><path d="M60 60 C36 19 14 34 14 60S36 101 60 60 S106 19 106 60 S84 101 60 60Z"/></g>
+<circle cx="61" cy="60" r="5" fill="white"/></svg>

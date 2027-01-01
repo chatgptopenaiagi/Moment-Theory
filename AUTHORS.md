@@ -15,3 +15,7 @@ Founder and Concept Originator — Mihai-Bogdan Simion. The continuation brief p
 
 ## V13.0
 Founder and Concept Originator — Mihai-Bogdan Simion. The continuation brief supplied the three properties, three temporal questions, dynamic cost expression and falsifiable H1–H5 research direction. The founder reports prior dialogue with ChatGPT, Claude and Grok. Codex developed episode conventions, task fixtures, restricted policies, proofs, analyses and the research note. Qwen2.5-0.5B-Instruct provided the separate constrained readouts. The English intuition in v13/README.md comes from the V13 brief. The original Romanian V9 essay remains intact.
+
+## Mission 002
+
+Founder and Concept Originator — Mihai-Bogdan Simion. Codex implemented the presentation, original vector graphics, translations and validation tooling from the founder’s brief and archived data. Research attribution and evidence remain as recorded for each version.

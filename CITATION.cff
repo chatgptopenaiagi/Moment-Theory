@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "Moment Theory — Temporal Accessibility, Epistemic Transitions & Knowledge Revision"
+version: "13.0"
+message: "Cite the research version and the exact Git commit. Credit the founder and concept originator Mihai-Bogdan Simion. See AUTHORS.md for implementation and AI contributions."
+authors:
+  - given-names: Mihai-Bogdan
+    family-names: Simion
+repository-code: "https://github.com/chatgptopenaiagi/Moment-Theory"

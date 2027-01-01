@@ -22,3 +22,7 @@ Checkpoint V11.0 la 26077a3 cu rezultatele Vulkan nemodificate. Graful epistemic
 La reluare existau două commituri locale și modificări necomise. Am conservat fișierele la c3b444f. git fsck nu a raportat corupție. Am validat 80 de serii simbolice (480 de decizii), 160 de răspunsuri Qwen și scorurile existente fără a relansa inferența. Hash-urile de la reluare permit detectarea schimbărilor ulterioare. Se păstrează toate cele 180 de decizii V12.
 
 Pe aceste scenarii, MIDE a confirmat în pasul apariției 9/9 episoade noi. Jurnalul a ratat 3. Minimax a egalat scorul de 51/60, cu durată mai mică. H1–H4 trec criteriile pilotului numai față de jurnal. H5 ratează filtrul operațional. Eficiența economică integrală rămâne necunoscută. Modelul neuronal a ales prima poziție de 152 de ori din 160. Niciun avantaj neuronal demonstrat. Vezi v13/ro.md, v13/brief.pdf și v13/lean-check.txt.
+
+## Misiunea 002 · Portal V13.0
+
+Checkpoint v13.0-pre-portal la 217eb53. Am verificat cele 67 de teste, sumele de control și raportul Lean cu 26 de declarații. Portalul folosește datele existente, fără apeluri neuronale noi. F și E au 51/60 și 19 citiri fiecare. Timpul agregat diferă, iar costul exclusiv al verificării nu poate fi dedus.

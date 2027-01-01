@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="335" viewBox="0 0 600 335" role="img" aria-labelledby="title">
+<title id="title">Istoria cercetării</title>
+<rect width="600" height="335" rx="14" fill="#101c38"/><text x="24" y="34" fill="white" font-family="Arial, sans-serif" font-size="23" text-anchor="start">Istoria cercetării</text>
+<path d="M65 85L65 298" stroke="#8fa6cd" stroke-width="2" stroke-dasharray="none"/><circle cx="65" cy="85" r="8" fill="#101c38" stroke="#c5afff" stroke-width="3"/><text x="98" y="92" fill="#c1cfea" font-family="Arial, sans-serif" font-size="19" text-anchor="start">V9.0</text>
+<text x="193" y="92" fill="white" font-family="Arial, sans-serif" font-size="20" text-anchor="start">Fundamente</text>
+<circle cx="65" cy="138" r="8" fill="#101c38" stroke="#c5afff" stroke-width="3"/><text x="98" y="145" fill="#c1cfea" font-family="Arial, sans-serif" font-size="19" text-anchor="start">V10.0</text>
+<text x="193" y="145" fill="white" font-family="Arial, sans-serif" font-size="20" text-anchor="start">Diagnosticare</text>
+<circle cx="65" cy="191" r="8" fill="#101c38" stroke="#c5afff" stroke-width="3"/><text x="98" y="198" fill="#c1cfea" font-family="Arial, sans-serif" font-size="19" text-anchor="start">V11.0</text>
+<text x="193" y="198" fill="white" font-family="Arial, sans-serif" font-size="20" text-anchor="start">Evoluția modelului</text>
+<circle cx="65" cy="244" r="8" fill="#101c38" stroke="#c5afff" stroke-width="3"/><text x="98" y="251" fill="#c1cfea" font-family="Arial, sans-serif" font-size="19" text-anchor="start">V12.0</text>
+<text x="193" y="251" fill="white" font-family="Arial, sans-serif" font-size="20" text-anchor="start">Dovezi</text>
+<circle cx="65" cy="297" r="8" fill="#101c38" stroke="#70defe" stroke-width="3"/><text x="98" y="304" fill="#c1cfea" font-family="Arial, sans-serif" font-size="19" text-anchor="start">V13.0</text>
+<text x="193" y="304" fill="white" font-family="Arial, sans-serif" font-size="20" text-anchor="start">Timp și revizuire</text>
+</svg>

@@ -12,3 +12,7 @@ Preserved V11 as v11.0-evidence. Added scoped observations, two graph bounds, in
 
 ## 0.5.0 · Experimental V13.0 · 2027-01-01
 Preserved v12.0-evidence at 169fc55. Added interval and tick analysis, 11 Lean declarations, evidence revision history, an exploratory 80-trace symbolic comparison and 160 independent-context readouts. Preserved both loss cases and missing measurements. Restored uncommitted files at c3b444f following an unexpected Termux closure. No additional inference was required.
+
+## Mission 002 · V13.0 research portal
+
+Trilingual research guides, static Pages site, original vector illustrations, data-driven dashboard, citation metadata and reproduction guide. Recovery tag v13.0-pre-portal. Scientific inputs unchanged.

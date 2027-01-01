@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="454" viewBox="0 0 600 454" role="img" aria-labelledby="title">
+<title id="title">Richtige Entscheidungen</title>
+<rect width="600" height="454" rx="14" fill="#101c38"/><text x="22" y="34" fill="white" font-family="Arial, sans-serif" font-size="23" text-anchor="start">Richtige Entscheidungen</text>
+<text x="576" y="34" fill="#c1cfea" font-family="Arial, sans-serif" font-size="19" text-anchor="end">60 Schritte</text>
+<path d="M240 74L240 438" stroke="#3a4a72" stroke-width="1" stroke-dasharray="none"/><text x="240" y="65" fill="#c1cfea" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">0</text>
+<path d="M340 74L340 438" stroke="#3a4a72" stroke-width="1" stroke-dasharray="none"/><text x="340" y="65" fill="#c1cfea" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">20</text>
+<path d="M440 74L440 438" stroke="#3a4a72" stroke-width="1" stroke-dasharray="none"/><text x="440" y="65" fill="#c1cfea" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">40</text>
+<path d="M540 74L540 438" stroke="#3a4a72" stroke-width="1" stroke-dasharray="none"/><text x="540" y="65" fill="#c1cfea" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">60</text>
+<text x="22" y="102" fill="#94abdb" font-family="Arial, sans-serif" font-size="19" text-anchor="start">A</text>
+<text x="56" y="102" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="start">Nur aktuell</text>
+<rect x="240" y="86" width="60" height="20" rx="3" fill="#94abdb"/><text x="579" y="102" fill="white" font-family="Arial, sans-serif" font-size="19" text-anchor="end">12</text>
+<text x="22" y="148" fill="#94abdb" font-family="Arial, sans-serif" font-size="19" text-anchor="start">B</text>
+<text x="56" y="148" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="start">Journal</text>
+<rect x="240" y="132" width="205" height="20" rx="3" fill="#94abdb"/><text x="579" y="148" fill="white" font-family="Arial, sans-serif" font-size="19" text-anchor="end">41</text>
+<text x="22" y="194" fill="#94abdb" font-family="Arial, sans-serif" font-size="19" text-anchor="start">C</text>
+<text x="56" y="194" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="start">ATMS-artig</text>
+<rect x="240" y="178" width="250" height="20" rx="3" fill="#94abdb"/><text x="579" y="194" fill="white" font-family="Arial, sans-serif" font-size="19" text-anchor="end">50</text>
+<text x="22" y="240" fill="#94abdb" font-family="Arial, sans-serif" font-size="19" text-anchor="start">D</text>
+<text x="56" y="240" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="start">Sequenziell</text>
+<rect x="240" y="224" width="250" height="20" rx="3" fill="#94abdb"/><text x="579" y="240" fill="white" font-family="Arial, sans-serif" font-size="19" text-anchor="end">50</text>
+<text x="22" y="286" fill="#c5afff" font-family="Arial, sans-serif" font-size="19" text-anchor="start">E</text>
+<text x="56" y="286" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="start">Minimax</text>
+<rect x="240" y="270" width="255" height="20" rx="3" fill="#c5afff"/><text x="579" y="286" fill="white" font-family="Arial, sans-serif" font-size="19" text-anchor="end">51</text>
+<text x="22" y="332" fill="#70defe" font-family="Arial, sans-serif" font-size="19" text-anchor="start">F</text>
+<text x="56" y="332" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="start">MIDE</text>
+<rect x="240" y="316" width="255" height="20" rx="3" fill="#70defe"/><text x="579" y="332" fill="white" font-family="Arial, sans-serif" font-size="19" text-anchor="end">51</text>
+<text x="22" y="378" fill="#94abdb" font-family="Arial, sans-serif" font-size="19" text-anchor="start">G</text>
+<text x="56" y="378" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="start">Ohne Ablauf</text>
+<rect x="240" y="362" width="205" height="20" rx="3" fill="#94abdb"/><text x="579" y="378" fill="white" font-family="Arial, sans-serif" font-size="19" text-anchor="end">41</text>
+<text x="22" y="424" fill="#94abdb" font-family="Arial, sans-serif" font-size="19" text-anchor="start">H</text>
+<text x="56" y="424" fill="white" font-family="Arial, sans-serif" font-size="18" text-anchor="start">Ohne Alternative</text>
+<rect x="240" y="408" width="225" height="20" rx="3" fill="#94abdb"/><text x="579" y="424" fill="white" font-family="Arial, sans-serif" font-size="19" text-anchor="end">45</text>
+</svg>

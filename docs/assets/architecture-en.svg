@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="221" viewBox="0 0 600 221" role="img" aria-labelledby="title">
+<title id="title">Two experiments</title>
+<rect width="600" height="221" rx="14" fill="#101c38"/><text x="24" y="35" fill="white" font-family="Arial, sans-serif" font-size="23" text-anchor="start">Two experiments</text>
+<rect x="22" y="64" width="147" height="52" rx="10" fill="none" stroke="#70defe" stroke-width="2"/><text x="95" y="96" fill="#70defe" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">Events</text>
+<text x="197" y="97" fill="white" font-family="Arial, sans-serif" font-size="26" text-anchor="middle">→</text>
+<rect x="226" y="64" width="147" height="52" rx="10" fill="none" stroke="#70defe" stroke-width="2"/><text x="299" y="96" fill="#70defe" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">Policy</text>
+<text x="401" y="97" fill="white" font-family="Arial, sans-serif" font-size="26" text-anchor="middle">→</text>
+<rect x="430" y="64" width="147" height="52" rx="10" fill="none" stroke="#70defe" stroke-width="2"/><text x="503" y="96" fill="#70defe" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">Decision</text>
+<rect x="22" y="144" width="147" height="52" rx="10" fill="none" stroke="#c5afff" stroke-width="2"/><text x="95" y="176" fill="#c5afff" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">Advice</text>
+<text x="197" y="177" fill="white" font-family="Arial, sans-serif" font-size="26" text-anchor="middle">→</text>
+<rect x="226" y="144" width="147" height="52" rx="10" fill="none" stroke="#c5afff" stroke-width="2"/><text x="299" y="176" fill="#c5afff" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">Qwen</text>
+<text x="401" y="177" fill="white" font-family="Arial, sans-serif" font-size="26" text-anchor="middle">→</text>
+<rect x="430" y="144" width="147" height="52" rx="10" fill="none" stroke="#c5afff" stroke-width="2"/><text x="503" y="176" fill="#c5afff" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">Choice</text>
+</svg>

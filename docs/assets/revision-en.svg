@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="208" viewBox="0 0 600 208" role="img" aria-labelledby="title">
+<title id="title">Why the verdict changes</title>
+<rect width="600" height="208" rx="14" fill="#101c38"/><text x="24" y="34" fill="white" font-family="Arial, sans-serif" font-size="23" text-anchor="start">Why the verdict changes</text>
+<path d="M78 95L225 95" stroke="#8fa6cd" stroke-width="2" stroke-dasharray="none"/><circle cx="78" cy="95" r="23" fill="#101c38" stroke="#c5afff" stroke-width="3"/><text x="78" y="102" fill="#c5afff" font-family="Arial, sans-serif" font-size="21" text-anchor="middle">0</text>
+<text x="78" y="149" fill="white" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">No proof</text>
+<text x="78" y="180" fill="#c1cfea" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">t = 0</text>
+<path d="M225 95L372 95" stroke="#8fa6cd" stroke-width="2" stroke-dasharray="none"/><circle cx="225" cy="95" r="23" fill="#101c38" stroke="#70defe" stroke-width="3"/><text x="225" y="102" fill="#70defe" font-family="Arial, sans-serif" font-size="21" text-anchor="middle">2</text>
+<text x="225" y="149" fill="white" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">Two proofs</text>
+<text x="225" y="180" fill="#c1cfea" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">t = 1</text>
+<path d="M372 95L519 95" stroke="#8fa6cd" stroke-width="2" stroke-dasharray="none"/><circle cx="372" cy="95" r="23" fill="#101c38" stroke="#70defe" stroke-width="3"/><text x="372" y="102" fill="#70defe" font-family="Arial, sans-serif" font-size="21" text-anchor="middle">1</text>
+<text x="372" y="149" fill="white" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">Backup only</text>
+<text x="372" y="180" fill="#c1cfea" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">t = 2</text>
+<circle cx="519" cy="95" r="23" fill="#101c38" stroke="#c5afff" stroke-width="3"/><text x="519" y="102" fill="#c5afff" font-family="Arial, sans-serif" font-size="21" text-anchor="middle">0</text>
+<text x="519" y="149" fill="white" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">Expired</text>
+<text x="519" y="180" fill="#c1cfea" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">t = 3</text>
+</svg>
