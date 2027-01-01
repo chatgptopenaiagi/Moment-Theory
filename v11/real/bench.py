@@ -3,11 +3,12 @@ import os, sys, json, subprocess, selectors, time, re
 from pathlib import Path
 from datetime import datetime, timezone
 
-def trial(name, out):
+def trial(name, out, extra=()):
     layers = 0 if name.startswith("cpu") else int(name.split("-")[0][3:])
     cmd = ["llama-completion", "-m", os.environ["MODEL"], "-p", "List the integers from 1 to 20.",
            "-t","4","-c","4096","-n","32","--seed","42","--temp","0","-ngl",str(layers),
            "--no-display-prompt","--no-conversation","--no-warmup","--fit","off","--perf","--no-repack","-b","64","-ub","64","-lv","4"]
+    cmd.extend(extra)
     env = os.environ.copy()
     if layers:
         env["GGML_BACKEND_PATH"] = env["PLUGIN"]

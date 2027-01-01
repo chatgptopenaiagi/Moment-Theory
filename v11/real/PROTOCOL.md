@@ -12,3 +12,6 @@ Gains require equivalent success criteria and measured baselines. Keep times, en
 
 ### Amendment after CPU pilot, before any GPU inference
 Stopped cpu-1 manually after process swap approached 2 GiB and very slow progress. Exclude from paired statistics, preserve as resource failure. A Lean job overlapped part of the pilot. For both arms disable weight repacking, set batch and microbatch 64, enable verbosity 4. Partial GPU target 4 layers to limit memory exposure. Use suffixes 2,3,4. No other intensive work during paired runs. Timeout 240 s per run.
+
+### Exploratory follow-up after the six-run series
+GPU logs assign 1888.83 MiB of model buffers to Vulkan_Host and show more process swap. Hypothesis: bypassing that host buffer may alter memory pressure and decoding rate. Keep GPU layer count and all generation controls, append --no-host in separate output. Use the opt-in copy of the same module. Run twice if the first completes within 90 s, otherwise retain just the first, with original 240 s safety cap. This post hoc probe is outside the primary series and case clock. It cannot isolate the physical cause or replace randomized matched testing.
