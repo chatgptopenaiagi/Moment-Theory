@@ -5,3 +5,9 @@
 - C3 · “A move can never create access under a refreshed step budget.” With a→b→c and a fresh one-step horizon at each query, c is inaccessible at a and accessible at b. Concatenation violates the original budget. Include remaining steps in each vertex.
 - C4 · “A zero reserve always suffices.” With durations 1+1/n, n≥1, remaining time 1 and d relaxed to an infimum, no plan fits. F5 needs attainment at equality.
 - C5 · “Increasing speed guarantees arrival.” If range is energy divided by cost per km and cost grows as speed squared, range 8 at 40 becomes 5.12 at 50. This alternative model removes the independence premise of V9.0. It is no measurement of a battery.
+
+## V10.0 · FALSIFIED generalizations
+- C6 · “S=0 entails no opportunity.” Case 05 starts at exactly 5 with S=0. Case 04 also has S=0 but permits no start.
+- C7 · “D=0 implies current access.” A free installation or a sequence of repairs costing 1/n defeats the converse. See F7.
+- C8 · “Every inaccessible problem has a single individually sufficient blocker.” In 09 disabling only CPU leaves GPU and vice versa. The pair blocks execution.
+- C9 · “The first affordable success proves optimality.” Case 18 bounds the optimum between 2 and 8. Raising the budget admits tile at 2. Exhaustion in case 11 cannot support a negative certificate.

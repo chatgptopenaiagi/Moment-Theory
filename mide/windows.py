@@ -7,13 +7,13 @@ def synchronize(w):
     d, lag = Q(w["duration"]), Q(w["latency"])
     if min(d, lag) < 0:
         raise ValueError("negative duration")
+    raw = {k: tuple(map(Q, w[k])) for k in "LPCRA" if k != "R" or w[k] != []}
+    if any(a > b for a, b in raw.values()):
+        raise ValueError("reversed endpoints")
     if w["R"] == []:
         return dict(interval=[], isolated=False, obstacle="RESOURCE_DEFICIT",
                     empty_gates=["R"], reserve=None,
                     index="0" if Q(w["L"][0]) < Q(w["L"][1]) else None)
-    raw = {k: tuple(map(Q, w[k])) for k in "LPCRA"}
-    if any(a > b for a, b in raw.values()):
-        raise ValueError("reversed endpoints")
     ref, end = raw["L"]
     gates = {"L": (ref, end), "decision": (ref + lag, end)}
     for k in "PCRA":

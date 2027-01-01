@@ -15,3 +15,17 @@
 |OPEN QUESTION|Specified unresolved issue within this project|Q1–Q4|
 
 Proof status applies only to each stated implication. Formal scope is recorded in 11-Formal-Proofs. No independent peer review, physical validation or priority claim. Preserve superseded claims with reasons in Git.
+
+## V10.0 · Evidence axis, independent of claim type
+
+|Status|Admission rule and current examples|
+|---|---|
+|PROVEN_IN_MODEL|Derivation under explicit assumptions or verified witness/invariant. F7 bounds, F9, complete simulated verdicts.|
+|FORMALLY_VERIFIED|Lean kernel accepts the precise declaration. MIDE.exclude and MIDE.complete only for the new certificate theory.|
+|IMPLEMENTATION_TESTED|Executed automated checks, including deliberate corruption. No proof of all Python behavior.|
+|DEVICE_CONFIRMED|Requires recorded device observation and configuration. No Blender scenario has this status.|
+|EXPERIMENTALLY_SUPPORTED|Bounded observation with procedure and data. Fewer expansions in simulated case 06 only.|
+|FALSIFIED|Counterexample defeats the exact universal statement. C6–C9.|
+|INCONCLUSIVE|Insufficient evidence, including UNKNOWN and unfinished cost optimization.|
+
+The JSON field verification records checker outcome, distinct from this evidence axis. See [models](mide/models) and [reports](mide/reports). Philosophical statements in V9.0 enter no guard or Lean premise.

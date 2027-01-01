@@ -41,3 +41,35 @@ ASSUMPTION · A time-independent minimum duration is attained, execution can sta
 $$\lim_{n\to\infty}p_{O_n}^*(E)\overset{?}{=}p_L^*(E).$$
 
 PROVEN THEOREM · For nested nonempty classes inside L the limit equals the supremum over their union. Indeed the values increase and are bounded by 1. Their limit bounds every union value, and the union supremum bounds every term, hence their limit. Equality with L therefore holds exactly when every ε>0 admits a union policy within ε of the reference supremum. For values 1−1/k with k≤n and reference supremum 1 this holds. C2 refutes unconditional equality. Alternating blind and informed classes can even prevent convergence.
+
+## V10.0 experimental extension · MIDE
+
+No prior definitions of W_P, W_C, W_A, W_R or S_O were located through commit a25e16c. The following are operational proposals. V9.0 remains the source for motivation.
+
+### F7 · DEFINITION · Cost of transformation
+
+$$D(E;x)=\inf\{C(\delta):\delta\in A,\ E\text{ reachable from }T_\delta(x)\}.$$
+
+Use nonnegative finite scalar costs and the extended-real convention for the empty set. The null intervention preserves x and costs zero. Thus initial access implies D=0. The converse fails with free repairs or successful costs 1/n for n≥1 with no zero-cost success. In the latter case every positive tolerance is met for n sufficiently large, but the infimum is unattained. In a finite catalog a nonempty set of successful costs has a minimum.
+
+PROVEN THEOREM · Partition bundles into certified successes Y, certified failures N and unresolved U. For nonempty Y∪U the cheapest cost there is a lower bound because N cannot succeed. Any member of Y supplies an upper bound. Equality proves the optimum even if other bundles are unresolved. Only N=A certifies infinity here. If Y is empty and U nonempty, report no upper bound. No unobserved action outside A is excluded.
+
+Separate coordinates are credits, joules, setup seconds, bits, computation operations and material parts. A dominates B if no coordinate is larger and one is smaller. Retain ties and incomparable vectors. Only credits define the reported scalar minimum. For incomplete searches the displayed frontier covers known witnesses only. Counting a permanent grant twice breaks installation semantics. Independent per-use edge costs instead sum over traversals and can be minimized by shortest paths for nonnegative weights. A reusable installation can be encoded with a persistent installed-set component in the state.
+
+### F8 · DEFINITION · Synchronization
+
+Let W_L=[l,h] be the reference start horizon. For each raw availability interval I_j define W_j={t : [t,t+d] ⊆ I_j} for j=P (structural permission), C (usable knowledge), A (execution capability), R (resources). Assume uninterrupted duration d≥0 and decision latency λ≥0 beginning at l. W_O is their intersection with [l+λ,h]. Static guards are tested separately. For measurable sets with 0 < μ(W_L) < ∞ define
+
+$$S_O(E)=\frac{\mu(W_O\cap W_L)}{\mu(W_L)}.$$
+
+Inclusion gives 0≤S≤1. With Lebesgue length on closed intervals, take maximum earliest start a and minimum latest start b. The signed scheduling margin b−a is distinct from F5's travel reserve. If a>b the intersection is empty, if a=b it is a singleton. Both have length zero. With an absent resource interval the margin is undefined. With zero reference length report null even if the point works. For counting measure a singleton counts once. For infinite horizons report finite truncations separately. For W_L=ℝ and W_O=[0,∞), symmetric truncations give 1/2 while [−n,2n] gives 2/3. No canonical quotient follows. The executable model uses exact rational endpoints and finite horizons only. Case 15 uses 365.25 days per year.
+
+### F9 · PROVEN THEOREM · Certificates and explanations
+
+For any directed enabled relation, induction on walk length puts every reachable vertex in any closed set containing the initial vertex. Excluding the goal therefore proves impossibility in that relation. Conversely the reachable set itself is such an invariant when the goal is unreachable. See MIDE.exclude and MIDE.complete. A reachable path can be checked by edge replay.
+
+Fix missing flags B. Relaxing flags can only add edges. A minimal relaxation is an inclusion-minimal R⊆B restoring reachability. A minimal blocker is a minimal K⊆B such that keeping just K disabled still blocks the goal. A set K blocks iff it meets every minimal relaxation. Indeed a disjoint repair suffices with K disabled. Conversely any successful relaxation avoiding K contains a minimal one by finiteness. With no repair even after all flags are granted the unique minimal blocker is the empty set, indicating structural failure. These counterfactual changes need not be purchasable. The deterministic F4 gap compares the same start with all missing guards relaxed versus actual guards, with values 0 or 1 and failure allowed. Thus a permanently trapped observer can have gap zero.
+
+### Complexity · IMPLEMENTATION_TESTED and analytical bounds
+
+For n vertices, e edges of bounded guard arity, k actions and b missing flags, this implementation scans all edges and copies path prefixes, costing O(ne+n²) per search. An adjacency list and predecessor pointers would give O(n+e) search. At most 2^k bundles and 2^b relaxation masks are considered before caching. Pairwise Pareto comparison of q successes costs O(6q²). Minimality checks and transversal enumeration can also grow exponentially. The expansion budget does not bound these outer loops. Caching by disabled set is sound for fixed start, graph and global grants because no other bundle data affect edge enablement. These upper bounds establish no hardness classification.

@@ -135,3 +135,14 @@ class DiagnosticTests(unittest.TestCase):
             m["missing"] = [k for j, k in enumerate(keys) if mask & (1 << j)]
             expected = mask & 3 != 3 and (mask & 20 == 0 or mask & 40 == 0) and mask & 192 == 0
             self.assertEqual(produce(m)["verdict"], YES if expected else NO)
+
+    def test_boolean_edge_spoof(self):
+        m = scenario(1)
+        r = json.loads(json.dumps(produce(m)))
+        r["certificate"]["walk"][0] = False
+        self.assertFalse(verify(m, r))
+
+    def test_invalid_even_without_resources(self):
+        m = scenario(21)
+        m["windows"]["C"] = ["10", "9"]
+        self.assertEqual(produce(m)["verdict"], MAYBE)

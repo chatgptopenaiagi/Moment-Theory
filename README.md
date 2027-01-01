@@ -20,3 +20,6 @@ lean 11-Formal-Proofs/Moment.lean
 ```
 
 An empty diff means the output matches. Lean prints axiom dependencies. Keep all material private pending explicit founder authorization.
+
+## V10.0 · Experimental extension
+[MIDE](mide/README.md) diagnoses conditional impossibility on a simulated 20-state graph. [Reports](mide/RESULTS.md) distinguish witnesses, invariant certificates and abstention. The V9.0 source and prototype remain independent of the extension. Run `python3 -m unittest mide.test_mide` from this directory. No REGENESIS integration or verified Blender deployment is implied.

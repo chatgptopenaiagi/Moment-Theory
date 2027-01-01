@@ -63,6 +63,7 @@ def audit(m, r):
         require(timing["index"] == (str(max(0, right-left)/(deadline-ref))
                                     if deadline > ref else None))
     require(r["initial"] == dict(state=m["start"], windows=w, missing=sorted(missing)))
+    walk_or_cut(m["edges"], m["start"], m["goal"], missing, r["verdict"], r["certificate"])
     catalog = m["actions"]
     require(r["interventions"] == catalog)
     # Independent enumeration by bit masks. Catalog prerequisites form a DAG.
@@ -156,6 +157,13 @@ def audit(m, r):
             require(labels == set(r["obstacles"]))
     else:
         require(r["observer_gap"] is None)
+        if r["verdict"] == "UNKNOWN":
+            cause = "MODEL_INCONSISTENCY" if r["timing"] is None else (
+                "COMPUTATIONAL_LIMIT" if valid else "UNKNOWN_OBSTACLE")
+            require(r["obstacles"] == [cause])
+        else:
+            require(r["verdict"] == "INACCESSIBLE_IN_MODEL" and
+                    r["obstacles"] == ["UNKNOWN_OBSTACLE"])
 
 
 def verify(model, report):
