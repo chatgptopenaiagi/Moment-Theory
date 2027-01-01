@@ -1,0 +1,199 @@
+[
+  {
+    "cost": null,
+    "delta": {},
+    "evidence": "inventory.txt",
+    "level": "EXPLORATION",
+    "parent": null,
+    "previous": null,
+    "verdict": "INACCESSIBLE_IN_MODEL",
+    "version": "V0"
+  },
+  {
+    "cost": null,
+    "delta": {
+      "A": {
+        "added": [
+          "weights->package",
+          "package->registered"
+        ],
+        "removed": []
+      },
+      "C": {
+        "added": [],
+        "removed": []
+      },
+      "R": {
+        "added": [],
+        "removed": []
+      },
+      "T": {
+        "added": [
+          [
+            "weights",
+            "package",
+            []
+          ],
+          [
+            "package",
+            "registered",
+            [
+              "android_path"
+            ]
+          ]
+        ],
+        "removed": []
+      },
+      "X": {
+        "added": [
+          "package",
+          "registered"
+        ],
+        "removed": []
+      },
+      "assumption": [
+        "installed backends only",
+        "package alone might register GPU"
+      ],
+      "validation": [
+        "OBSERVED",
+        "CANDIDATE"
+      ]
+    },
+    "evidence": "dependencies.txt",
+    "level": "MODEL_EXPANSION",
+    "parent": "V0",
+    "previous": "INACCESSIBLE_IN_MODEL",
+    "verdict": "UNKNOWN",
+    "version": "V1"
+  },
+  {
+    "cost": {
+      "download_bytes": 2191828
+    },
+    "delta": {
+      "A": {
+        "added": [],
+        "removed": []
+      },
+      "C": {
+        "added": [
+          "android_path"
+        ],
+        "removed": []
+      },
+      "R": {
+        "added": [
+          "plugin"
+        ],
+        "removed": []
+      },
+      "T": {
+        "added": [],
+        "removed": []
+      },
+      "X": {
+        "added": [],
+        "removed": []
+      },
+      "assumption": [
+        "package alone might register GPU",
+        "Arch /tmp rejected by loader"
+      ],
+      "validation": [
+        "CANDIDATE",
+        "OBSERVED"
+      ]
+    },
+    "evidence": "discovery.txt",
+    "level": "MODEL_EXPANSION",
+    "parent": "V1",
+    "previous": "UNKNOWN",
+    "verdict": "INACCESSIBLE_IN_MODEL",
+    "version": "V2"
+  },
+  {
+    "cost": null,
+    "delta": {
+      "A": {
+        "added": [],
+        "removed": []
+      },
+      "C": {
+        "added": [],
+        "removed": [
+          "android_path"
+        ]
+      },
+      "R": {
+        "added": [
+          "Android-readable path"
+        ],
+        "removed": []
+      },
+      "T": {
+        "added": [],
+        "removed": []
+      },
+      "X": {
+        "added": [],
+        "removed": []
+      },
+      "assumption": [
+        "Arch /tmp rejected by loader",
+        "Termux temporary path permits registration"
+      ]
+    },
+    "evidence": "recovery.txt",
+    "level": "TRANSFORMATION",
+    "parent": "V2",
+    "previous": "INACCESSIBLE_IN_MODEL",
+    "verdict": "INACCESSIBLE_IN_MODEL",
+    "version": "V3"
+  },
+  {
+    "cost": {
+      "trial_seconds": 140.54296985401015
+    },
+    "delta": {
+      "A": {
+        "added": [
+          "registered->gpu_tokens"
+        ],
+        "removed": []
+      },
+      "C": {
+        "added": [],
+        "removed": []
+      },
+      "R": {
+        "added": [],
+        "removed": []
+      },
+      "T": {
+        "added": [
+          [
+            "registered",
+            "gpu_tokens",
+            []
+          ]
+        ],
+        "removed": []
+      },
+      "X": {
+        "added": [],
+        "removed": []
+      },
+      "assumption": [
+        "Termux temporary path permits registration",
+        "four offloaded layers with completed generation"
+      ]
+    },
+    "evidence": "gpu4-2.log",
+    "level": "MODEL_EXPANSION",
+    "parent": "V3",
+    "previous": "INACCESSIBLE_IN_MODEL",
+    "verdict": "ACCESSIBLE",
+    "version": "V4"
+  }
+]

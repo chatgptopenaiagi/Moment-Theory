@@ -1,0 +1,301 @@
+[
+  {
+    "cost": null,
+    "delta": {},
+    "evidence": "fixture",
+    "level": "EXPLORATION",
+    "parent": null,
+    "previous": null,
+    "verdict": "UNKNOWN",
+    "version": "S0"
+  },
+  {
+    "cost": null,
+    "delta": {
+      "A": {
+        "added": [],
+        "removed": []
+      },
+      "C": {
+        "added": [],
+        "removed": []
+      },
+      "R": {
+        "added": [],
+        "removed": []
+      },
+      "T": {
+        "added": [],
+        "removed": []
+      },
+      "X": {
+        "added": [],
+        "removed": []
+      },
+      "budget": [
+        1,
+        100
+      ]
+    },
+    "evidence": "fixture",
+    "level": "EXPLORATION",
+    "parent": "S0",
+    "previous": "UNKNOWN",
+    "verdict": "ACCESSIBLE",
+    "version": "S1"
+  },
+  {
+    "cost": null,
+    "delta": {
+      "A": {
+        "added": [],
+        "removed": []
+      },
+      "C": {
+        "added": [
+          "key"
+        ],
+        "removed": []
+      },
+      "R": {
+        "added": [],
+        "removed": []
+      },
+      "T": {
+        "added": [],
+        "removed": []
+      },
+      "X": {
+        "added": [],
+        "removed": []
+      },
+      "assumption": [
+        "all listed rules are enabled unless blocked",
+        "corrected: key absent"
+      ]
+    },
+    "evidence": "synthetic inventory correction",
+    "level": "MODEL_EXPANSION",
+    "parent": "S1",
+    "previous": "ACCESSIBLE",
+    "verdict": "INACCESSIBLE_IN_MODEL",
+    "version": "S2"
+  },
+  {
+    "cost": {
+      "credits": 3
+    },
+    "delta": {
+      "A": {
+        "added": [],
+        "removed": []
+      },
+      "C": {
+        "added": [],
+        "removed": [
+          "key"
+        ]
+      },
+      "R": {
+        "added": [
+          "key"
+        ],
+        "removed": []
+      },
+      "T": {
+        "added": [],
+        "removed": []
+      },
+      "X": {
+        "added": [],
+        "removed": []
+      },
+      "assumption": [
+        "corrected: key absent",
+        "all listed rules are enabled unless blocked"
+      ]
+    },
+    "evidence": "fixture",
+    "level": "TRANSFORMATION",
+    "parent": "S2",
+    "previous": "INACCESSIBLE_IN_MODEL",
+    "verdict": "ACCESSIBLE",
+    "version": "S3"
+  },
+  {
+    "cost": null,
+    "delta": {
+      "A": {
+        "added": [],
+        "removed": [
+          "middle->goal"
+        ]
+      },
+      "C": {
+        "added": [],
+        "removed": []
+      },
+      "R": {
+        "added": [],
+        "removed": [
+          "key"
+        ]
+      },
+      "T": {
+        "added": [],
+        "removed": [
+          [
+            "middle",
+            "goal",
+            [
+              "key"
+            ]
+          ]
+        ]
+      },
+      "X": {
+        "added": [],
+        "removed": []
+      },
+      "assumption": [
+        "all listed rules are enabled unless blocked",
+        "withdraw invalid edge"
+      ]
+    },
+    "evidence": "fixture",
+    "level": "MODEL_EXPANSION",
+    "parent": "S3",
+    "previous": "ACCESSIBLE",
+    "verdict": "INACCESSIBLE_IN_MODEL",
+    "version": "S4"
+  },
+  {
+    "cost": null,
+    "delta": {
+      "A": {
+        "added": [
+          "start->goal"
+        ],
+        "removed": []
+      },
+      "C": {
+        "added": [],
+        "removed": []
+      },
+      "R": {
+        "added": [],
+        "removed": []
+      },
+      "T": {
+        "added": [
+          [
+            "start",
+            "goal",
+            []
+          ]
+        ],
+        "removed": []
+      },
+      "X": {
+        "added": [],
+        "removed": []
+      },
+      "assumption": [
+        "withdraw invalid edge",
+        "all listed rules are enabled unless blocked"
+      ],
+      "validation": [
+        "SIMULATED",
+        "CANDIDATE"
+      ]
+    },
+    "evidence": "fixture",
+    "level": "MODEL_EXPANSION",
+    "parent": "S4",
+    "previous": "INACCESSIBLE_IN_MODEL",
+    "verdict": "UNKNOWN",
+    "version": "S5"
+  },
+  {
+    "cost": null,
+    "delta": {
+      "A": {
+        "added": [],
+        "removed": [
+          "start->middle",
+          "start->goal"
+        ]
+      },
+      "C": {
+        "added": [],
+        "removed": []
+      },
+      "R": {
+        "added": [],
+        "removed": []
+      },
+      "T": {
+        "added": [],
+        "removed": [
+          [
+            "start",
+            "middle",
+            []
+          ],
+          [
+            "start",
+            "goal",
+            []
+          ]
+        ]
+      },
+      "X": {
+        "added": [],
+        "removed": [
+          "middle"
+        ]
+      },
+      "validation": [
+        "CANDIDATE",
+        "SIMULATED"
+      ]
+    },
+    "evidence": "fixture",
+    "level": "EXPLORATION",
+    "parent": "S5",
+    "previous": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "version": "S6"
+  },
+  {
+    "cost": null,
+    "delta": {
+      "A": {
+        "added": [],
+        "removed": []
+      },
+      "C": {
+        "added": [],
+        "removed": []
+      },
+      "R": {
+        "added": [],
+        "removed": []
+      },
+      "T": {
+        "added": [],
+        "removed": []
+      },
+      "X": {
+        "added": [],
+        "removed": []
+      }
+    },
+    "evidence": "fixture",
+    "level": "EXPLORATION",
+    "parent": "S6",
+    "previous": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "version": "S7"
+  }
+]

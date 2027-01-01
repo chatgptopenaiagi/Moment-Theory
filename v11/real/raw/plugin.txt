@@ -1,0 +1,8 @@
+Fri Jan  1 20:10:33 UTC 2027
+raw/dependencies.txt 2027-01-01 20:10:10.368295679 +0000
+raw/inventory.txt 2027-01-01 20:09:55.764295678 +0000
+raw/model-start.txt 2027-01-01 20:10:26.392295680 +0000
+plan.py 2027-01-01 20:10:26.420295680 +0000
+vk.deb: OK
+./data/data/com.termux/files/usr/lib/libggml-vulkan.so
+Fri Jan  1 20:10:37 UTC 2027

@@ -1,0 +1,100 @@
+{
+  "facts": {
+    "missing_registered_gpu": true,
+    "compute": true,
+    "loader": true,
+    "version": true
+  },
+  "interventions": [
+    [
+      "inspect existing devices",
+      "EXPLORATION",
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      []
+    ],
+    [
+      "represent dynamic plugin",
+      "MODEL_EXPANSION",
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        "package record"
+      ]
+    ],
+    [
+      "temporary matching plugin",
+      "TRANSFORMATION",
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "version",
+        "loader",
+        "compute"
+      ]
+    ],
+    [
+      "source build",
+      "TRANSFORMATION",
+      [
+        3,
+        3,
+        3,
+        2
+      ],
+      [
+        "headers",
+        "compiler",
+        "shaders",
+        "loader"
+      ]
+    ],
+    [
+      "test offload",
+      "EXPLORATION",
+      [
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        "registered GPU",
+        "weights"
+      ]
+    ],
+    [
+      "repeat paired runs",
+      "EXPLORATION",
+      [
+        2,
+        3,
+        2,
+        1
+      ],
+      [
+        "successful offload"
+      ]
+    ]
+  ],
+  "pareto": [
+    "temporary matching plugin"
+  ],
+  "recommendation": [
+    "temporary matching plugin"
+  ],
+  "diagnostic_ns": 3656923,
+  "optimization_ns": 144616
+}

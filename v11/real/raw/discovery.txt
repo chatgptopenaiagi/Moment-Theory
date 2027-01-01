@@ -1,0 +1,12 @@
+Fri Jan  1 20:10:41 UTC 2027
+ 0x0000000000000001 (NEEDED)             Shared library: [libggml-base.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libvulkan.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc++_shared.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so]
+WARNING: linker: library "/tmp/tmp.ZxxuROFfBl/plugin/data/data/com.termux/files/usr/lib/libggml-vulkan.so" ("/tmp/tmp.ZxxuROFfBl/plugin/data/data/com.termux/files/usr/lib/libggml-vulkan.so") needed or dlopened by "/data/data/com.termux/files/usr/lib/libggml.so" is not accessible for the namespace: [name="(default)", ld_library_paths="", default_library_paths="/system/lib64:/system_ext/lib64", permitted_paths="/system/lib64/drm:/system/lib64/extractors:/system/lib64/hw:/system_ext/lib64:/system/framework:/system/app:/system/priv-app:/system/custom/app:/system/custom/priv-app:/system_ext/framework:/system_ext/app:/system_ext/priv-app:/vendor/framework:/vendor/app:/vendor/priv-app:/system/vendor/framework:/system/vendor/app:/system/vendor/priv-app:/odm/framework:/odm/app:/odm/priv-app:/oem/app:/product/framework:/product/app:/product/priv-app:/data:/mnt/expand:/apex/com.android.runtime/lib64/bionic:/system/lib64/bootstrap"]
+0.01.487.905 E load_backend: failed to load /tmp/tmp.ZxxuROFfBl/plugin/data/data/com.termux/files/usr/lib/libggml-vulkan.so: dlopen failed: library "/tmp/tmp.ZxxuROFfBl/plugin/data/data/com.termux/files/usr/lib/libggml-vulkan.so" needed or dlopened by "/data/data/com.termux/files/usr/lib/libggml.so" is not accessible for the namespace "(default)"
+Available devices:
+  (none)
+Fri Jan  1 20:10:43 UTC 2027

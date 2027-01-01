@@ -1,0 +1,250 @@
+[
+  {
+    "A": [
+      "start->weights"
+    ],
+    "C": [],
+    "O": "sees listed graph",
+    "R": [],
+    "T": [
+      [
+        "start",
+        "weights",
+        []
+      ]
+    ],
+    "X": [
+      "gpu_tokens",
+      "start",
+      "weights"
+    ],
+    "assumption": "installed backends only",
+    "budget": 100,
+    "evidence": "inventory.txt",
+    "extension_cost": null,
+    "goal": "gpu_tokens",
+    "issue": "",
+    "level": "EXPLORATION",
+    "metadata": [
+      "MODEL_INCOMPLETE",
+      "INFORMATION_REQUIRED"
+    ],
+    "start": "start",
+    "validation": "OBSERVED",
+    "version": "V0"
+  },
+  {
+    "A": [
+      "start->weights",
+      "weights->package",
+      "package->registered"
+    ],
+    "C": [],
+    "O": "sees listed graph",
+    "R": [],
+    "T": [
+      [
+        "start",
+        "weights",
+        []
+      ],
+      [
+        "weights",
+        "package",
+        []
+      ],
+      [
+        "package",
+        "registered",
+        [
+          "android_path"
+        ]
+      ]
+    ],
+    "X": [
+      "gpu_tokens",
+      "package",
+      "registered",
+      "start",
+      "weights"
+    ],
+    "assumption": "package alone might register GPU",
+    "budget": 100,
+    "evidence": "dependencies.txt",
+    "extension_cost": null,
+    "goal": "gpu_tokens",
+    "issue": "",
+    "level": "MODEL_EXPANSION",
+    "metadata": [
+      "MODEL_EXPANSION_CANDIDATE",
+      "EXPERIMENT_REQUIRED"
+    ],
+    "start": "start",
+    "validation": "CANDIDATE",
+    "version": "V1"
+  },
+  {
+    "A": [
+      "start->weights",
+      "weights->package",
+      "package->registered"
+    ],
+    "C": [
+      "android_path"
+    ],
+    "O": "sees listed graph",
+    "R": [
+      "plugin"
+    ],
+    "T": [
+      [
+        "start",
+        "weights",
+        []
+      ],
+      [
+        "weights",
+        "package",
+        []
+      ],
+      [
+        "package",
+        "registered",
+        [
+          "android_path"
+        ]
+      ]
+    ],
+    "X": [
+      "gpu_tokens",
+      "package",
+      "registered",
+      "start",
+      "weights"
+    ],
+    "assumption": "Arch /tmp rejected by loader",
+    "budget": 100,
+    "evidence": "discovery.txt",
+    "extension_cost": {
+      "download_bytes": 2191828
+    },
+    "goal": "gpu_tokens",
+    "issue": "",
+    "level": "MODEL_EXPANSION",
+    "metadata": [],
+    "start": "start",
+    "validation": "OBSERVED",
+    "version": "V2"
+  },
+  {
+    "A": [
+      "start->weights",
+      "weights->package",
+      "package->registered"
+    ],
+    "C": [],
+    "O": "sees listed graph",
+    "R": [
+      "plugin",
+      "Android-readable path"
+    ],
+    "T": [
+      [
+        "start",
+        "weights",
+        []
+      ],
+      [
+        "weights",
+        "package",
+        []
+      ],
+      [
+        "package",
+        "registered",
+        [
+          "android_path"
+        ]
+      ]
+    ],
+    "X": [
+      "gpu_tokens",
+      "package",
+      "registered",
+      "start",
+      "weights"
+    ],
+    "assumption": "Termux temporary path permits registration",
+    "budget": 100,
+    "evidence": "recovery.txt",
+    "extension_cost": null,
+    "goal": "gpu_tokens",
+    "issue": "",
+    "level": "TRANSFORMATION",
+    "metadata": [
+      "EXPERIMENT_REQUIRED",
+      "MODEL_INCOMPLETE"
+    ],
+    "start": "start",
+    "validation": "OBSERVED",
+    "version": "V3"
+  },
+  {
+    "A": [
+      "start->weights",
+      "weights->package",
+      "package->registered",
+      "registered->gpu_tokens"
+    ],
+    "C": [],
+    "O": "sees listed graph",
+    "R": [
+      "plugin",
+      "Android-readable path"
+    ],
+    "T": [
+      [
+        "start",
+        "weights",
+        []
+      ],
+      [
+        "weights",
+        "package",
+        []
+      ],
+      [
+        "package",
+        "registered",
+        [
+          "android_path"
+        ]
+      ],
+      [
+        "registered",
+        "gpu_tokens",
+        []
+      ]
+    ],
+    "X": [
+      "gpu_tokens",
+      "package",
+      "registered",
+      "start",
+      "weights"
+    ],
+    "assumption": "four offloaded layers with completed generation",
+    "budget": 100,
+    "evidence": "gpu4-2.log",
+    "extension_cost": {
+      "trial_seconds": 140.54296985401015
+    },
+    "goal": "gpu_tokens",
+    "issue": "",
+    "level": "MODEL_EXPANSION",
+    "metadata": [],
+    "start": "start",
+    "validation": "OBSERVED",
+    "version": "V4"
+  }
+]

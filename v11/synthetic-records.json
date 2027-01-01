@@ -1,0 +1,396 @@
+[
+  {
+    "certificate": null,
+    "metadata": [
+      "RESOURCE_LIMIT_REACHED"
+    ],
+    "model": {
+      "A": [
+        "start->middle",
+        "middle->goal"
+      ],
+      "C": [],
+      "O": "sees listed graph",
+      "R": [],
+      "T": [
+        [
+          "start",
+          "middle",
+          []
+        ],
+        [
+          "middle",
+          "goal",
+          [
+            "key"
+          ]
+        ]
+      ],
+      "X": [
+        "goal",
+        "middle",
+        "start"
+      ],
+      "assumption": "all listed rules are enabled unless blocked",
+      "budget": 1,
+      "evidence": "fixture",
+      "extension_cost": null,
+      "goal": "goal",
+      "issue": "",
+      "level": "EXPLORATION",
+      "metadata": [
+        "RESOURCE_LIMIT_REACHED"
+      ],
+      "start": "start",
+      "validation": "SIMULATED",
+      "version": "S0"
+    },
+    "verdict": "UNKNOWN",
+    "version": "S0",
+    "work": {
+      "expanded": 1,
+      "peak_queue": 1
+    }
+  },
+  {
+    "certificate": {
+      "walk": [
+        0,
+        1
+      ]
+    },
+    "metadata": [],
+    "model": {
+      "A": [
+        "start->middle",
+        "middle->goal"
+      ],
+      "C": [],
+      "O": "sees listed graph",
+      "R": [],
+      "T": [
+        [
+          "start",
+          "middle",
+          []
+        ],
+        [
+          "middle",
+          "goal",
+          [
+            "key"
+          ]
+        ]
+      ],
+      "X": [
+        "goal",
+        "middle",
+        "start"
+      ],
+      "assumption": "all listed rules are enabled unless blocked",
+      "budget": 100,
+      "evidence": "fixture",
+      "extension_cost": null,
+      "goal": "goal",
+      "issue": "",
+      "level": "EXPLORATION",
+      "metadata": [],
+      "start": "start",
+      "validation": "SIMULATED",
+      "version": "S1"
+    },
+    "verdict": "ACCESSIBLE",
+    "version": "S1",
+    "work": {
+      "expanded": 3,
+      "peak_queue": 1
+    }
+  },
+  {
+    "certificate": {
+      "closed": [
+        "middle",
+        "start"
+      ]
+    },
+    "metadata": [],
+    "model": {
+      "A": [
+        "start->middle",
+        "middle->goal"
+      ],
+      "C": [
+        "key"
+      ],
+      "O": "sees listed graph",
+      "R": [],
+      "T": [
+        [
+          "start",
+          "middle",
+          []
+        ],
+        [
+          "middle",
+          "goal",
+          [
+            "key"
+          ]
+        ]
+      ],
+      "X": [
+        "goal",
+        "middle",
+        "start"
+      ],
+      "assumption": "corrected: key absent",
+      "budget": 100,
+      "evidence": "synthetic inventory correction",
+      "extension_cost": null,
+      "goal": "goal",
+      "issue": "",
+      "level": "MODEL_EXPANSION",
+      "metadata": [],
+      "start": "start",
+      "validation": "SIMULATED",
+      "version": "S2"
+    },
+    "verdict": "INACCESSIBLE_IN_MODEL",
+    "version": "S2",
+    "work": {
+      "expanded": 2,
+      "peak_queue": 1
+    }
+  },
+  {
+    "certificate": {
+      "walk": [
+        0,
+        1
+      ]
+    },
+    "metadata": [],
+    "model": {
+      "A": [
+        "start->middle",
+        "middle->goal"
+      ],
+      "C": [],
+      "O": "sees listed graph",
+      "R": [
+        "key"
+      ],
+      "T": [
+        [
+          "start",
+          "middle",
+          []
+        ],
+        [
+          "middle",
+          "goal",
+          [
+            "key"
+          ]
+        ]
+      ],
+      "X": [
+        "goal",
+        "middle",
+        "start"
+      ],
+      "assumption": "all listed rules are enabled unless blocked",
+      "budget": 100,
+      "evidence": "fixture",
+      "extension_cost": {
+        "credits": 3
+      },
+      "goal": "goal",
+      "issue": "",
+      "level": "TRANSFORMATION",
+      "metadata": [],
+      "start": "start",
+      "validation": "SIMULATED",
+      "version": "S3"
+    },
+    "verdict": "ACCESSIBLE",
+    "version": "S3",
+    "work": {
+      "expanded": 3,
+      "peak_queue": 1
+    }
+  },
+  {
+    "certificate": {
+      "closed": [
+        "middle",
+        "start"
+      ]
+    },
+    "metadata": [],
+    "model": {
+      "A": [
+        "start->middle"
+      ],
+      "C": [],
+      "O": "sees listed graph",
+      "R": [],
+      "T": [
+        [
+          "start",
+          "middle",
+          []
+        ]
+      ],
+      "X": [
+        "goal",
+        "middle",
+        "start"
+      ],
+      "assumption": "withdraw invalid edge",
+      "budget": 100,
+      "evidence": "fixture",
+      "extension_cost": null,
+      "goal": "goal",
+      "issue": "",
+      "level": "MODEL_EXPANSION",
+      "metadata": [],
+      "start": "start",
+      "validation": "SIMULATED",
+      "version": "S4"
+    },
+    "verdict": "INACCESSIBLE_IN_MODEL",
+    "version": "S4",
+    "work": {
+      "expanded": 2,
+      "peak_queue": 1
+    }
+  },
+  {
+    "certificate": null,
+    "metadata": [
+      "MODEL_EXPANSION_CANDIDATE",
+      "EXPERIMENT_REQUIRED"
+    ],
+    "model": {
+      "A": [
+        "start->middle",
+        "start->goal"
+      ],
+      "C": [],
+      "O": "sees listed graph",
+      "R": [],
+      "T": [
+        [
+          "start",
+          "middle",
+          []
+        ],
+        [
+          "start",
+          "goal",
+          []
+        ]
+      ],
+      "X": [
+        "goal",
+        "middle",
+        "start"
+      ],
+      "assumption": "all listed rules are enabled unless blocked",
+      "budget": 100,
+      "evidence": "fixture",
+      "extension_cost": null,
+      "goal": "goal",
+      "issue": "",
+      "level": "MODEL_EXPANSION",
+      "metadata": [
+        "MODEL_EXPANSION_CANDIDATE",
+        "EXPERIMENT_REQUIRED"
+      ],
+      "start": "start",
+      "validation": "CANDIDATE",
+      "version": "S5"
+    },
+    "verdict": "UNKNOWN",
+    "version": "S5",
+    "work": {
+      "expanded": 0,
+      "peak_queue": 1
+    }
+  },
+  {
+    "certificate": null,
+    "metadata": [
+      "MODEL_INCONSISTENT"
+    ],
+    "model": {
+      "A": [],
+      "C": [],
+      "O": "sees listed graph",
+      "R": [],
+      "T": [],
+      "X": [
+        "goal",
+        "start"
+      ],
+      "assumption": "all listed rules are enabled unless blocked",
+      "budget": 100,
+      "evidence": "fixture",
+      "extension_cost": null,
+      "goal": "goal",
+      "issue": "contradiction",
+      "level": "EXPLORATION",
+      "metadata": [
+        "MODEL_INCONSISTENT"
+      ],
+      "start": "start",
+      "validation": "SIMULATED",
+      "version": "S6"
+    },
+    "verdict": "UNKNOWN",
+    "version": "S6",
+    "work": {
+      "expanded": 0,
+      "peak_queue": 1
+    }
+  },
+  {
+    "certificate": null,
+    "metadata": [
+      "MODEL_INCOMPLETE",
+      "INFORMATION_REQUIRED"
+    ],
+    "model": {
+      "A": [],
+      "C": [],
+      "O": "sees listed graph",
+      "R": [],
+      "T": [],
+      "X": [
+        "goal",
+        "start"
+      ],
+      "assumption": "all listed rules are enabled unless blocked",
+      "budget": 100,
+      "evidence": "fixture",
+      "extension_cost": null,
+      "goal": "goal",
+      "issue": "missing observation",
+      "level": "EXPLORATION",
+      "metadata": [
+        "MODEL_INCOMPLETE",
+        "INFORMATION_REQUIRED"
+      ],
+      "start": "start",
+      "validation": "SIMULATED",
+      "version": "S7"
+    },
+    "verdict": "UNKNOWN",
+    "version": "S7",
+    "work": {
+      "expanded": 0,
+      "peak_queue": 1
+    }
+  }
+]

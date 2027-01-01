@@ -1,0 +1,5 @@
+Fri Jan  1 20:10:48 UTC 2027
+ggml_vulkan: WARNING: Instance extension VK_EXT_debug_utils not found.
+Available devices:
+  Vulkan0: Mali-G57 MC2 (7603 MiB, 7603 MiB free)
+Fri Jan  1 20:10:49 UTC 2027
