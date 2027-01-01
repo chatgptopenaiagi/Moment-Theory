@@ -1,0 +1,6 @@
+# From V13 to V14
+Founder and Concept Originator — Mihai-Bogdan Simion. External critique attributed to Claude by the founder. Audit, design, code and analysis by Codex.
+
+Local main matched remote 2b224aacddf4188a7549f6096ea15237c14a146e. Git fsck passed. The three live Pages editions matched local bytes. V13 recovery digests, independent validator, 9 + 6 + 52 Python tests and fresh Lean 4.14 output (26 declaration dependency reports matching the archive) passed before the recovery tag v14.0-pre-adversarial. See [commands](../REPRODUCIBILITY.md).
+
+Recounting signed assertions against hidden truth and non-null queries gives the following pairs (correct of 60, reads). A (12,19), B (41,3), C (50,19), D (50,19), E (51,19), F (51,19), G (41,3), H (45,19). Thus the minimax tie and one-decision gap hold for these restricted implementations. Identical opportunities produced unequal consumption. Neither B nor G isolates expiry under a simple journal with matched use. Position A accounts for 152 of 160 constrained outputs. Letter and position were confounded. Originality and general superiority remain unestablished. No repository license was found. These observations motivate controls, not a verdict on the entire theory.
