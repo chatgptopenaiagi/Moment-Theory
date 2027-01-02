@@ -22,3 +22,6 @@ Founder and Concept Originator — Mihai-Bogdan Simion. Codex implemented the pr
 
 ## V14.0
 Mihai-Bogdan Simion — Founder and Concept Originator. Founder-supplied brief and critique attributed to Claude. Codex designed and implemented the protocol, analysis, formal proofs, translations and portal extensions. Local Qwen3-4B was the readout subject. No external peer review is represented.
+
+## Mission 004
+Mihai-Bogdan Simion — Founder and Concept Originator. Economic framing and research mission by the founder. Codex implemented models, study design, controls, formalization, documents and interface. Qwen3-4B provided constrained test labels. No institutional affiliation, external validation or commercial endorsement is implied.

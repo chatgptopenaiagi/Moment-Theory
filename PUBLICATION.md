@@ -16,3 +16,6 @@ The portal adds original generated SVG artwork, a PNG rasterization, static HTML
 
 ## Mission 003
 New artifacts are original program text, generated Boolean records, semantic test prompts and outputs, vector diagrams, a rasterized banner and a generated PDF. The local Qwen3 file is identified by digest only. No model weights or third-party packages are included. The license decision remains pending.
+
+## Economic series
+The published lab uses synthetic balances, independent of founder finances. UI fields are volatile. No banking API or order execution. No hosted inference endpoint, model weights, private socket logs, browser profiles, tokens or deployment credentials are part of this release. Model prompts contain synthetic integers. The academic summary uses invariant PDF metadata. Original third-party research and tools are referenced only. The local protocol history provides ordering, not third-party registration. Stage tags mark validated commits retrospectively. Licensing remains undecided.

@@ -1,6 +1,6 @@
 ![Moment Theory](docs/assets/banner.svg)
 
-# MOMENT THEORY · V14.0
+# MOMENT THEORY · V15.0
 
 Founder and Concept Originator — Mihai-Bogdan Simion
 
@@ -9,6 +9,12 @@ Founder and Concept Originator — Mihai-Bogdan Simion
 Studiem cum timpul, resursele și cunoașterea deschid sau închid căile către un obiectiv. MIDE este laboratorul experimental al Teoriei Momentului.
 
 [English](README.md) · [Română](README.ro.md) · [Deutsch](README.de.md) · [Site](https://chatgptopenaiagi.github.io/Moment-Theory/ro.html) · [PDF](v14/brief.pdf) · [V14.0](v14/README.md)
+
+## V15 · Accesibilitate economică
+
+Un jurnal simplu cu expirare a egalat MIDE în toate cele 360 de decizii și a folosit aceleași 85 de citiri opționale. Jurnalul a fost mai rapid la informație egală. Explorați local traiectorii ipotetice, lichiditate și incertitudine. Fără recomandări financiare.
+
+[Laborator economic](https://chatgptopenaiagi.github.io/Moment-Theory/lab/index.html?lang=ro) · [V15 · PDF](v15/brief.pdf) · [V15](v15/ro.md) · [MICRO · NO-GO](micro/README.md) · [V14 · Audit](gate14/README.md)
 
 ## V14 · Ce buget contează?
 
@@ -119,7 +125,7 @@ Rezultat neuronal · Toate strategiile au obținut 5/20. Prima literă a apărut
 
 V9 este prima sursă păstrată aici. V10 introduce motorul de diagnosticare a imposibilității (MIDE). V11 urmărește reviziile modelului și costurile. V12 separă traseele confirmate de cele plauzibile. V13 asociază dovezile cu episoade.
 
-[V9](01-Origins/V9.0.ro.txt) · [V10](mide/RESULTS.md) · [V11](v11/README.md) · [V12](v12/RESULTS.md) · [V13](v13/README.md) · [V14](v14/README.md) · [Git](CHANGELOG.md)
+[V9](01-Origins/V9.0.ro.txt) · [V10](mide/RESULTS.md) · [V11](v11/README.md) · [V12](v12/RESULTS.md) · [V13](v13/README.md) · [V14](v14/README.md) · [V15](v15/README.md) · [Git](CHANGELOG.md)
 
 ![V9 → V13](docs/assets/history-ro.svg)
 
@@ -138,6 +144,6 @@ python3 -IS v13/validate.py
 
 ## Publicații și contribuții
 
-Citați Mihai-Bogdan Simion, Moment Theory V14.0, adresa depozitului și commitul exact. Trimiteți un contraexemplu minimal cu ipoteze și pași reproductibili. Nu a fost aleasă o licență.
+Citați Mihai-Bogdan Simion, Moment Theory V15.0, adresa depozitului și commitul exact. Trimiteți un contraexemplu minimal cu ipoteze și pași reproductibili. Nu a fost aleasă o licență.
 
 [PDF · V13](v13/brief.pdf) · [CITATION.cff](CITATION.cff) · [Contribute](CONTRIBUTING.md) · [Literature](v13/LITERATURE.md) · [Bibliography](BIBLIOGRAPHY.md)

@@ -76,12 +76,12 @@ def art():
     for name,w,h in [('banner',1400,430),('social',1280,640)]:
         b=canvas(w,h,w*.742,h*.5,w/1330)
         b+=f'<path d="M68 {h/2-102}h56" stroke="#68d5ff" stroke-width="3"/>'
-        b+=text(141,h/2-95,'RESEARCH    /    V14.0',22,'#aadfff','letter-spacing="4"')
+        b+=text(141,h/2-95,'RESEARCH    /    V15.0',22,'#aadfff','letter-spacing="4"')
         b+=text(64,h/2+7,'MOMENT THEORY',w*.049,'white','font-weight="bold" letter-spacing="1"')
         b+=text(69,h/2+73,'Accessibility, time and knowledge',w*.022,'#c5cfee')
         if name=='social':
             b+=text(69,h/2+166,'Mihai-Bogdan Simion',25,'#c5cfee')
-        svg(name,w,h,'Moment Theory · V14.0 · Accessibility, time and knowledge',b)
+        svg(name,w,h,'Moment Theory · V15.0 · Accessibility, time and knowledge',b)
 
 
 if __name__=='__main__':

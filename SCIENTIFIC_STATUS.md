@@ -57,3 +57,6 @@ The JSON field verification records checker outcome, distinct from this evidence
 
 ## V14.0
 IMPLEMENTED — [benchmark](v14/METHOD.md). FORMALLY VERIFIED — [bounded claims and conditional order](v14/MATH.md). EXPERIMENTALLY SUPPORTED under the registered rules — H14.1, H14.2, H14.5 (three-case pilot), H14.6 (synthetic units). H14.4 is a fixture check. INCONCLUSIVE — H14.3. The time-cap comparison contradicts any claim that full MIDE always matches Lite. UNKNOWN — general superiority, human savings and novelty. NOT EXECUTED — external replication. [Detailed results](v14/RESULTS.md).
+
+## V15 experimental economic laboratory
+[Formal inventory and controlled results](v15/README.md). H15.1–2 are synthetic existence cases. H15.3 and H15.6 have restricted experimental support. H15.4 was rejected in the matched observation screen. H15.5 is inconclusive. Human trials NOT EXECUTED. Actual economic utility UNKNOWN. [MICRO NO-GO](micro/README.md) preserved.

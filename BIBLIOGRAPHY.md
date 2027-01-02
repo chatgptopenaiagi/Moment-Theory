@@ -59,3 +59,5 @@ See the earlier entries for Reiter on diagnosis, Göbelbecker et al. on planning
 See the [comparative review](v13/LITERATURE.md), including original papers on truth maintenance, diagnosis, revision, Event Calculus, online route discovery and the separate novelty classification.
 
 ## V14 · [Comparative matrix](v14/PRIOR.md)
+
+## V15 · [Economic literature and comparison matrix](v15/PRIOR.md)

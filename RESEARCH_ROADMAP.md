@@ -21,3 +21,5 @@ Preregister fresh tasks with explicit sensor delays and errors. Match probe budg
 
 ## V15
 [Price sensitivity, matched advisers and external replication](v14/RESULTS.md#v15).
+
+## V15 · [Matched controls and future research](v15/README.md#next-research)

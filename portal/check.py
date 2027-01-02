@@ -16,7 +16,7 @@ def check(src, link):
     if link.startswith(REPO):
         dst = ROOT/link[len(REPO):]
     elif link.startswith(SITE):
-        dst = ROOT/'docs'/link[len(SITE):]
+        dst = ROOT/'docs'/urlsplit(link[len(SITE):]).path
     elif urlsplit(link).scheme or link.startswith('#'):
         return
     else:

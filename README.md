@@ -1,6 +1,6 @@
 ![Moment Theory](docs/assets/banner.svg)
 
-# MOMENT THEORY · V14.0
+# MOMENT THEORY · V15.0
 
 Founder and Concept Originator — Mihai-Bogdan Simion
 
@@ -9,6 +9,12 @@ Founder and Concept Originator — Mihai-Bogdan Simion
 We study how time, resources and knowledge open or close paths to a goal. MIDE is the experimental laboratory of Moment Theory.
 
 [English](README.md) · [Română](README.ro.md) · [Deutsch](README.de.md) · [Website](https://chatgptopenaiagi.github.io/Moment-Theory/index.html) · [PDF](v14/brief.pdf) · [V14.0](v14/README.md)
+
+## V15 · Economic accessibility
+
+A simple expiry journal matched MIDE on all 360 gate decisions and used the same 85 optional reads. The journal was faster with matched evidence. Explore hypothetical wealth trajectories, liquidity constraints and uncertainty offline. No financial advice.
+
+[Economic Accessibility Lab](https://chatgptopenaiagi.github.io/Moment-Theory/lab/index.html?lang=en) · [V15 · PDF](v15/brief.pdf) · [V15](v15/README.md) · [MICRO · NO-GO](micro/README.md) · [V14 · Audit](gate14/README.md)
 
 ## V14 · Which budget matters?
 
@@ -119,7 +125,7 @@ Neural result · Every arm scored 5/20. The first letter appeared 152/160 times.
 
 V9 is the earliest source preserved here. V10 introduced the Mathematical Impossibility Diagnostic Engine (MIDE). V11 tracks model revisions and costs. V12 separates confirmed and plausible paths. V13 ties evidence to episodes.
 
-[V9](01-Origins/V9.0.ro.txt) · [V10](mide/RESULTS.md) · [V11](v11/README.md) · [V12](v12/RESULTS.md) · [V13](v13/README.md) · [V14](v14/README.md) · [Git](CHANGELOG.md)
+[V9](01-Origins/V9.0.ro.txt) · [V10](mide/RESULTS.md) · [V11](v11/README.md) · [V12](v12/RESULTS.md) · [V13](v13/README.md) · [V14](v14/README.md) · [V15](v15/README.md) · [Git](CHANGELOG.md)
 
 ![V9 → V13](docs/assets/history-en.svg)
 
@@ -138,6 +144,6 @@ python3 -IS v13/validate.py
 
 ## Publications and contributions
 
-Cite Mihai-Bogdan Simion, Moment Theory V14.0, repository URL and exact commit. Submit a minimal counterexample with assumptions and reproducible steps. No license has been selected.
+Cite Mihai-Bogdan Simion, Moment Theory V15.0, repository URL and exact commit. Submit a minimal counterexample with assumptions and reproducible steps. No license has been selected.
 
 [PDF · V13](v13/brief.pdf) · [CITATION.cff](CITATION.cff) · [Contribute](CONTRIBUTING.md) · [Literature](v13/LITERATURE.md) · [Bibliography](BIBLIOGRAPHY.md)

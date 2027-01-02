@@ -22,3 +22,8 @@ Recovery tag v14.0-pre-adversarial. Local protocol 907b103. Five dynamic familie
 
 ## V14 validation gate and V15.0-MICRO
 Retrospective matched-read audit and one preregistered synthetic skill experiment. No economic expansion or changes to archived benchmarks or portal.
+
+## Mission 004 · V15.0 research series
+- V15.1 economic states and Lean checks, V15.2 offline scenario simulation, V15.3 restricted trajectory search and V15.4 evidence diagnostics.
+- V15.5 machine-only proxy and V15.6 adversarial controls. Local protocol d899525. Human comparisons unexecuted.
+- V15.7 trilingual interactive Pages lab, academic note and replication instructions. The MICRO adoption decision remains NO-GO.

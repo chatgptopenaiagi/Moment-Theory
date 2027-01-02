@@ -48,9 +48,14 @@ def render(i, lang):
     intro=tr('We study how time, resources and knowledge open or close paths to a goal. MIDE is the experimental laboratory of Moment Theory.|Studiem cum timpul, resursele și cunoașterea deschid sau închid căile către un obiectiv. MIDE este laboratorul experimental al Teoriei Momentului.|Wir untersuchen, wie Zeit, Ressourcen und Wissen Wege zu einem Ziel öffnen oder schließen. MIDE ist das Versuchslabor der Moment Theory.')
     html=[]
     toc=[]
-    md=['![Moment Theory](docs/assets/banner.svg)', '# MOMENT THEORY · V14.0',FOUNDER, '**'+goal+'**',intro]
+    md=['![Moment Theory](docs/assets/banner.svg)', '# MOMENT THEORY · V15.0',FOUNDER, '**'+goal+'**',intro]
     links(*zip(LANGUAGE,BOOKS),(tr('Website|Site|Website'),SITE+PAGES[i]),('PDF','v14/brief.pdf'),('V14.0','v14/README.md'))
     summary=tr('67/67 tests · 26 Lean declarations · 480 symbolic decisions · 160 neural responses|67/67 teste · 26 declarații Lean · 480 de decizii simbolice · 160 de răspunsuri neuronale|67/67 Tests · 26 Lean-Deklarationen · 480 symbolische Entscheidungen · 160 neuronale Antworten')
+    lab='lab/index.html?lang='+lang
+    labname=tr('Economic Accessibility Lab|Laborator economic|Wirtschaftslabor')
+    section('economic','V15 · Economic accessibility|V15 · Accesibilitate economică|V15 · Wirtschaftliche Erreichbarkeit')
+    para('A simple expiry journal matched MIDE on all 360 gate decisions and used the same 85 optional reads. The journal was faster with matched evidence. Explore hypothetical wealth trajectories, liquidity constraints and uncertainty offline. No financial advice.|Un jurnal simplu cu expirare a egalat MIDE în toate cele 360 de decizii și a folosit aceleași 85 de citiri opționale. Jurnalul a fost mai rapid la informație egală. Explorați local traiectorii ipotetice, lichiditate și incertitudine. Fără recomandări financiare.|Ein einfaches Journal mit Ablaufprüfung erreichte wie MIDE 360 richtige Entscheidungen bei 85 optionalen Abfragen. Bei gleicher Evidenz war das Journal schneller. Hypothetische Vermögenspfade, Liquidität und Unsicherheit lokal untersuchen. Keine Finanzberatung.')
+    links((labname,SITE+lab),('V15 · PDF','v15/brief.pdf'),('V15',['v15/README.md','v15/ro.md','v15/de.md'][i]),('MICRO · NO-GO','micro/README.md'),('V14 · Audit','gate14/README.md'))
     add(lang,tr,section,para,links,figure)
     section('origins','Origins|Origini|Ursprung')
     md.append('> '+QUOTE)
@@ -102,7 +107,7 @@ def render(i, lang):
     links(('Lean 4','11-Formal-Proofs/README.md'),('Lean · log','v13/lean-check.txt'),('Registry','SCIENTIFIC_STATUS.md'),('Counterexamples','COUNTEREXAMPLES.md'))
     section('history','Research history|Istoria cercetării|Forschungsgeschichte')
     para('V9 is the earliest source preserved here. V10 introduced the Mathematical Impossibility Diagnostic Engine (MIDE). V11 tracks model revisions and costs. V12 separates confirmed and plausible paths. V13 ties evidence to episodes.|V9 este prima sursă păstrată aici. V10 introduce motorul de diagnosticare a imposibilității (MIDE). V11 urmărește reviziile modelului și costurile. V12 separă traseele confirmate de cele plauzibile. V13 asociază dovezile cu episoade.|V9 ist die früheste hier erhaltene Quelle. V10 führte das Diagnosesystem MIDE ein. V11 erfasst Modellrevisionen und Kosten. V12 trennt bestätigte von plausiblen Pfaden. V13 ordnet Belege einzelnen Episoden zu.')
-    links(('V9','01-Origins/V9.0.ro.txt'),('V10','mide/RESULTS.md'),('V11','v11/README.md'),('V12','v12/RESULTS.md'),('V13','v13/README.md'),('V14','v14/README.md'),('Git','CHANGELOG.md'))
+    links(('V9','01-Origins/V9.0.ro.txt'),('V10','mide/RESULTS.md'),('V11','v11/README.md'),('V12','v12/RESULTS.md'),('V13','v13/README.md'),('V14','v14/README.md'),('V15','v15/README.md'),('Git','CHANGELOG.md'))
     figure('history','V9 → V13')
     section('verify','Reproduce and challenge|Reproducere și critică|Reproduktion und Kritik')
     para('Run from the repository root with Python 3.11+. The validator checks stored results offline. See the guide for all 67 tests and Lean 4.14.0 with Mathlib. Next, test stronger comparators and measure the cost of maintaining evidence.|Rulați din rădăcina depozitului cu Python 3.11+. Validatorul verifică local rezultatele păstrate. Ghidul acoperă cele 67 de teste și Lean 4.14.0 cu Mathlib. Urmează comparații mai exigente și măsurarea costului întreținerii dovezilor.|Im Projektverzeichnis mit Python 3.11+ ausführen. Die Validierung prüft gespeicherte Ergebnisse offline. Der Leitfaden umfasst 67 Tests und Lean 4.14.0 mit Mathlib. Als Nächstes sind stärkere Vergleichsmethoden und Kosten der Evidenzpflege zu untersuchen.')
@@ -112,21 +117,22 @@ def render(i, lang):
     html.append('<pre>'+cmd+'</pre>')
     links(('Reproduction','REPRODUCIBILITY.md'),('Roadmap','RESEARCH_ROADMAP.md'),('Questions','OPEN_QUESTIONS.md'))
     section('cite','Publications and contributions|Publicații și contribuții|Publikationen und Beiträge')
-    para('Cite Mihai-Bogdan Simion, Moment Theory V14.0, repository URL and exact commit. Submit a minimal counterexample with assumptions and reproducible steps. No license has been selected.|Citați Mihai-Bogdan Simion, Moment Theory V14.0, adresa depozitului și commitul exact. Trimiteți un contraexemplu minimal cu ipoteze și pași reproductibili. Nu a fost aleasă o licență.|Zitieren Sie Mihai-Bogdan Simion, Moment Theory V14.0, Repository-URL und genauen Commit. Reichen Sie ein minimales Gegenbeispiel mit Annahmen und reproduzierbaren Schritten ein. Keine Lizenz gewählt.')
+    para('Cite Mihai-Bogdan Simion, Moment Theory V15.0, repository URL and exact commit. Submit a minimal counterexample with assumptions and reproducible steps. No license has been selected.|Citați Mihai-Bogdan Simion, Moment Theory V15.0, adresa depozitului și commitul exact. Trimiteți un contraexemplu minimal cu ipoteze și pași reproductibili. Nu a fost aleasă o licență.|Zitieren Sie Mihai-Bogdan Simion, Moment Theory V15.0, Repository-URL und genauen Commit. Reichen Sie ein minimales Gegenbeispiel mit Annahmen und reproduzierbaren Schritten ein. Keine Lizenz gewählt.')
     links(('PDF · V13','v13/brief.pdf'),('CITATION.cff','CITATION.cff'),('Contribute','CONTRIBUTING.md'),('Literature','v13/LITERATURE.md'),('Bibliography','BIBLIOGRAPHY.md'))
     nav=' '.join(anchor(page,label) for page,label in zip(PAGES,LANGUAGE))
     summary=tr('198/720 MIDE · 147/720 Expiry journal · 334/720 Lite (5 ms) · 279/720 MIDE (5 ms)|198/720 MIDE · 147/720 Jurnal cu expirare · 334/720 Lite (5 ms) · 279/720 MIDE (5 ms)|198/720 MIDE · 147/720 Ablaufjournal · 334/720 Lite (5 ms) · 279/720 MIDE (5 ms)').replace('198/720 MIDE','198/720 MIDE (10)').replace('147/720 ','147/720 (10) ')
+    summary=tr('317 months · 360/360 Journal · 360/360 MIDE · 85 optional reads each|317 luni · 360/360 Jurnal · 360/360 MIDE · 85 citiri opționale fiecare|317 Monate · 360/360 Journal · 360/360 MIDE · 85 optionale Abfragen je Arm')
     stats=''.join('<div><b>'+x.split(' ',1)[0]+'</b>'+x.split(' ',1)[1]+'</div>' for x in summary.split(' · '))
     page=f'''<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Moment Theory · V14.0 — {goal}</title>
+<title>Moment Theory · V15.0 — {goal}</title>
 <meta name="description" content="{intro}"><meta property="og:image" content="{SITE}assets/social.png">
-<meta property="og:title" content="Moment Theory · V14.0"><meta property="og:description" content="{intro}">
+<meta property="og:title" content="Moment Theory · V15.0"><meta property="og:description" content="{intro}">
 <link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="style.css"></head>
 <body><header><nav><a href="{REPO}"><img src="assets/logo.svg" width="38" height="38" alt=""> GitHub ↗</a><div>{nav}</div></nav>
-<div class="hero"><div><small>V14.0 &nbsp; / &nbsp; {LANGUAGE[i]}</small><h1>Moment Theory</h1>
+<div class="hero"><div><small>V15.0 &nbsp; / &nbsp; {LANGUAGE[i]}</small><h1>Moment Theory</h1>
 <h2>{goal}</h2><p>{intro}</p><p class="by">{FOUNDER}</p>
-<a class="cta" href="#adversarial">{tr('Explore results|Vezi rezultatele|Ergebnisse ansehen')} ↓</a></div>
+<a class="cta" href="{lab}">{labname} →</a></div>
 <img src="assets/orbit.svg" alt=""></div></header>
 <main><div class="stats">{stats}</div><aside>{' '.join(toc)}</aside>
 {''.join(html)}</div></section></main><footer>{FOUNDER} · {anchor(REPO,'GitHub ↗')}</footer></body></html>'''

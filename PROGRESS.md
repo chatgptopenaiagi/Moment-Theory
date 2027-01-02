@@ -32,3 +32,6 @@ Am verificat V13 la 2b224aa. Protocolul 907b103 precedă implementarea și rulă
 
 ## Validare V14 și V15.0-MICRO
 Raportul [V14](gate14/README.md) verifică jurnalul B la consum egal. [MICRO](micro/README.md) reproduce cele patru durate. Verdict NO-GO la egalitate decizională. Arhitectura economică integrală rămâne amânată.
+
+## Mission 004 · V15.1–V15.7
+Am reluat V14 și MICRO la 0a1dbdf. NO-GO rămâne verdictul experimentului MICRO. Noua misiune a autorizat un laborator experimental separat în același proiect. [Rezultate](v15/ro.md) și [laborator](docs/lab/index.html). H15.4 respinsă în proba cu informații egale. H15.5 neconcludentă. Nu s-au măsurat performanțe umane sau vânzări. La reluare se verifică mai întâi manifestele și comenzile din v15/README.md. Nu se reiau automat apelurile neuronale.
