@@ -1,0 +1,380 @@
+{
+  "1/1": {
+    "B": {
+      "correct": 160,
+      "abstain": 0,
+      "wrong": 0,
+      "reads": 38,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "I": {
+      "correct": 160,
+      "abstain": 0,
+      "wrong": 0,
+      "reads": 38,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "H": {
+      "correct": 160,
+      "abstain": 0,
+      "wrong": 0,
+      "reads": 38,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "fixed": {
+      "correct": 160,
+      "abstain": 0,
+      "wrong": 0,
+      "reads": 38,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "DP": {
+      "correct": 160,
+      "abstain": 0,
+      "wrong": 0,
+      "reads": 38,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    }
+  },
+  "2/1": {
+    "B": {
+      "correct": 228,
+      "abstain": 92,
+      "wrong": 0,
+      "reads": 152,
+      "wins_vs_H": 0,
+      "losses_vs_H": 48
+    },
+    "I": {
+      "correct": 276,
+      "abstain": 44,
+      "wrong": 0,
+      "reads": 152,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "H": {
+      "correct": 276,
+      "abstain": 44,
+      "wrong": 0,
+      "reads": 152,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "fixed": {
+      "correct": 276,
+      "abstain": 44,
+      "wrong": 0,
+      "reads": 152,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "DP": {
+      "correct": 276,
+      "abstain": 44,
+      "wrong": 0,
+      "reads": 152,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    }
+  },
+  "2/2": {
+    "B": {
+      "correct": 320,
+      "abstain": 0,
+      "wrong": 0,
+      "reads": 244,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "I": {
+      "correct": 320,
+      "abstain": 0,
+      "wrong": 0,
+      "reads": 196,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "H": {
+      "correct": 320,
+      "abstain": 0,
+      "wrong": 0,
+      "reads": 196,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "fixed": {
+      "correct": 320,
+      "abstain": 0,
+      "wrong": 0,
+      "reads": 196,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "DP": {
+      "correct": 320,
+      "abstain": 0,
+      "wrong": 0,
+      "reads": 196,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    }
+  },
+  "3/1": {
+    "B": {
+      "correct": 152,
+      "abstain": 168,
+      "wrong": 0,
+      "reads": 224,
+      "wins_vs_H": 0,
+      "losses_vs_H": 64
+    },
+    "I": {
+      "correct": 208,
+      "abstain": 112,
+      "wrong": 0,
+      "reads": 224,
+      "wins_vs_H": 0,
+      "losses_vs_H": 8
+    },
+    "H": {
+      "correct": 216,
+      "abstain": 104,
+      "wrong": 0,
+      "reads": 224,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "fixed": {
+      "correct": 216,
+      "abstain": 104,
+      "wrong": 0,
+      "reads": 224,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "DP": {
+      "correct": 216,
+      "abstain": 104,
+      "wrong": 0,
+      "reads": 224,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    }
+  },
+  "3/2": {
+    "B": {
+      "correct": 212,
+      "abstain": 108,
+      "wrong": 0,
+      "reads": 392,
+      "wins_vs_H": 6,
+      "losses_vs_H": 86
+    },
+    "I": {
+      "correct": 292,
+      "abstain": 28,
+      "wrong": 0,
+      "reads": 336,
+      "wins_vs_H": 2,
+      "losses_vs_H": 2
+    },
+    "H": {
+      "correct": 292,
+      "abstain": 28,
+      "wrong": 0,
+      "reads": 328,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "fixed": {
+      "correct": 292,
+      "abstain": 28,
+      "wrong": 0,
+      "reads": 328,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "DP": {
+      "correct": 292,
+      "abstain": 28,
+      "wrong": 0,
+      "reads": 328,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    }
+  },
+  "4/1": {
+    "B": {
+      "correct": 32,
+      "abstain": 128,
+      "wrong": 0,
+      "reads": 144,
+      "wins_vs_H": 0,
+      "losses_vs_H": 48
+    },
+    "I": {
+      "correct": 80,
+      "abstain": 80,
+      "wrong": 0,
+      "reads": 144,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "H": {
+      "correct": 80,
+      "abstain": 80,
+      "wrong": 0,
+      "reads": 144,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "fixed": {
+      "correct": 80,
+      "abstain": 80,
+      "wrong": 0,
+      "reads": 144,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "DP": {
+      "correct": 80,
+      "abstain": 80,
+      "wrong": 0,
+      "reads": 144,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    }
+  },
+  "4/2": {
+    "B": {
+      "correct": 68,
+      "abstain": 92,
+      "wrong": 0,
+      "reads": 272,
+      "wins_vs_H": 4,
+      "losses_vs_H": 56
+    },
+    "I": {
+      "correct": 112,
+      "abstain": 48,
+      "wrong": 0,
+      "reads": 224,
+      "wins_vs_H": 0,
+      "losses_vs_H": 8
+    },
+    "H": {
+      "correct": 120,
+      "abstain": 40,
+      "wrong": 0,
+      "reads": 224,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "fixed": {
+      "correct": 116,
+      "abstain": 44,
+      "wrong": 0,
+      "reads": 224,
+      "wins_vs_H": 0,
+      "losses_vs_H": 4
+    },
+    "DP": {
+      "correct": 120,
+      "abstain": 40,
+      "wrong": 0,
+      "reads": 224,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    }
+  },
+  "5/1": {
+    "B": {
+      "correct": 0,
+      "abstain": 32,
+      "wrong": 0,
+      "reads": 32,
+      "wins_vs_H": 0,
+      "losses_vs_H": 16
+    },
+    "I": {
+      "correct": 16,
+      "abstain": 16,
+      "wrong": 0,
+      "reads": 32,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "H": {
+      "correct": 16,
+      "abstain": 16,
+      "wrong": 0,
+      "reads": 32,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "fixed": {
+      "correct": 16,
+      "abstain": 16,
+      "wrong": 0,
+      "reads": 32,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "DP": {
+      "correct": 16,
+      "abstain": 16,
+      "wrong": 0,
+      "reads": 32,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    }
+  },
+  "5/2": {
+    "B": {
+      "correct": 0,
+      "abstain": 32,
+      "wrong": 0,
+      "reads": 64,
+      "wins_vs_H": 0,
+      "losses_vs_H": 16
+    },
+    "I": {
+      "correct": 16,
+      "abstain": 16,
+      "wrong": 0,
+      "reads": 48,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "H": {
+      "correct": 16,
+      "abstain": 16,
+      "wrong": 0,
+      "reads": 48,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "fixed": {
+      "correct": 16,
+      "abstain": 16,
+      "wrong": 0,
+      "reads": 48,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    },
+    "DP": {
+      "correct": 16,
+      "abstain": 16,
+      "wrong": 0,
+      "reads": 48,
+      "wins_vs_H": 0,
+      "losses_vs_H": 0
+    }
+  }
+}

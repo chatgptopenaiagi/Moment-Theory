@@ -1,0 +1,4 @@
+'Adapt.single_unknown' does not depend on any axioms
+'Adapt.adaptive' depends on axioms: [propext]
+'Adapt.fixed' does not depend on any axioms
+'Adapt.optimal' does not depend on any axioms
