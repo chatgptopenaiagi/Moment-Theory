@@ -84,7 +84,8 @@ const Finance = (() => {
     const rows=[]
     for(let i=0;i<n;i++) {
       const rand=rng((seed+Math.imul(i,2654435761))>>>0)
-      const draw=plan.map(a=>({...a,success:rand()<a.prob}))
+      const outcomes=rng((seed^0xdeadbeef)+Math.imul(i,2246822519))
+      const draw=plan.map(a=>({...a,success:outcomes()<a.prob}))
       const r=simulate(input,'base',rand,draw)
       rows.push({hit:r.hit,failed:r.failed,value:r.end.value,last:r.end.t})
     }
