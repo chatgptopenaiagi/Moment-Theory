@@ -19,3 +19,6 @@ Trilingual research guides, static Pages site, original vector illustrations, da
 
 ## V14.0 · Mission 003 · 2027-01-02
 Recovery tag v14.0-pre-adversarial. Local protocol 907b103. Five dynamic families, controlled read/time/cost trials, balanced Qwen3 semantic controls, Lean cuts and counterexamples, paired analysis and new portal panels. Raw records preserved in v14. No change to earlier research data or licensing.
+
+## V14 validation gate and V15.0-MICRO
+Retrospective matched-read audit and one preregistered synthetic skill experiment. No economic expansion or changes to archived benchmarks or portal.

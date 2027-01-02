@@ -29,3 +29,6 @@ Checkpoint v13.0-pre-portal la 217eb53. Am verificat cele 67 de teste, sumele de
 
 ## V14.0 · Misiunea 003
 Am verificat V13 la 2b224aa. Protocolul 907b103 precedă implementarea și rulările. La zece citiri impuse H a obținut 198/720 față de 147 pentru B. La 5 ms Lite a depășit H cu 334 față de 279. H14.3 rămâne neconcludentă. H14.5 este un pilot cu numai trei cazuri semantice. H14.6 folosește prețuri simulate. Pentru reluare verificați v14/README.md, sumele de control și analiza offline. Nu relansați cele 36 de apeluri finalizate.
+
+## Validare V14 și V15.0-MICRO
+Raportul [V14](gate14/README.md) verifică jurnalul B la consum egal. [MICRO](micro/README.md) reproduce cele patru durate. Verdict NO-GO la egalitate decizională. Arhitectura economică integrală rămâne amânată.

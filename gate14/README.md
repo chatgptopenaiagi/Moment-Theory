@@ -1,8 +1,8 @@
 # V14 · Raport de trecere / Validation gate / Validierungsprüfung
 Mihai-Bogdan Simion — Founder and Concept Originator. Codex, audit retrospectiv, 2027-01-02. Baza a94543e. [Protocol](../v14/PROTOCOL.md) · [Comparație completă](results.csv) · [Jurnale](../v14/jobs.jsonl)
 
-**Decizie** — V14 permite un comparator minimal. Costul complexității MIDE nu este justificat în general. Nicio autorizare a extinderii integrale.  
-**English** — Reproducible V14 analysis. Matched journal B trails H on hits. Lite beats H under the time cap. Only a minimal comparison is warranted.  
+**Decizie** — V14 permite un comparator minimal. Costul complexității MIDE nu este justificat în general. Nicio autorizare a extinderii integrale.
+**English** — Reproducible V14 analysis. Matched journal B trails H on hits. Lite beats H under the time cap. Only a minimal comparison is warranted.
 **Deutsch** — Die V14-Auswertung ist reproduzierbar. Bei gleicher Abfragezahl liegt B hinter H. Unter dem Zeitlimit schlägt Lite H. Nur ein kleiner Vergleich ist gerechtfertigt.
 
 1. Finalizare. Cele 2970 de combinații și cele 36 de răspunsuri sunt arhivate. J este adevărul de referință, exclus din clasament.
