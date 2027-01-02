@@ -1,0 +1,6 @@
+'Economic.change' depends on axioms: [propext, Quot.sound]
+'Economic.reaches' depends on axioms: [propext, Quot.sound]
+'Economic.closed' does not depend on any axioms
+'Economic.illiquid' does not depend on any axioms
+'Economic.relax' does not depend on any axioms
+'Economic.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
