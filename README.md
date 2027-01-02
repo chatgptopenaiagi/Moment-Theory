@@ -14,7 +14,9 @@ We study how time, resources and knowledge open or close paths to a goal. MIDE i
 
 A simple expiry journal matched MIDE on all 360 gate decisions and used the same 85 optional reads. The journal was faster with matched evidence. Explore hypothetical wealth trajectories, liquidity constraints and uncertainty offline. No financial advice.
 
-[Economic Accessibility Lab](https://chatgptopenaiagi.github.io/Moment-Theory/lab/index.html?lang=en) · [V15 · PDF](v15/brief.pdf) · [V15](v15/README.md) · [MICRO · NO-GO](micro/README.md) · [V14 · Audit](gate14/README.md)
+Follow-up with incomplete information. MIDE and dynamic programming each certified 1496 of 1824 cases with 1386 reads. Open docs/lab/index.html in a downloaded copy.
+
+[Economic Accessibility Lab](docs/lab/index.html) · [V15 · 1824](v15/frontier/README.md) · [V15 · PDF](v15/brief.pdf) · [V15](v15/README.md) · [MICRO · NO-GO](micro/README.md) · [V14 · Audit](gate14/README.md)
 
 ## V14 · Which budget matters?
 

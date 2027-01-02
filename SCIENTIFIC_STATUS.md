@@ -60,3 +60,6 @@ IMPLEMENTED — [benchmark](v14/METHOD.md). FORMALLY VERIFIED — [bounded claim
 
 ## V15 experimental economic laboratory
 [Formal inventory and controlled results](v15/README.md). H15.1–2 are synthetic existence cases. H15.3 and H15.6 have restricted experimental support. H15.4 was rejected in the matched observation screen. H15.5 is inconclusive. Human trials NOT EXECUTED. Actual economic utility UNKNOWN. [MICRO NO-GO](micro/README.md) preserved.
+
+## V15.7 finite follow-up
+[Evidence and scope](v15/frontier/README.md). Four additional Lean statements concern deterministic Boolean observations. The adaptive witness beats every fixed pair on one permission slice. Conventional DP matches H on the full enumeration. This result leaves the V15.6 timing conclusion unchanged.

@@ -14,7 +14,9 @@ Studiem cum timpul, resursele și cunoașterea deschid sau închid căile către
 
 Un jurnal simplu cu expirare a egalat MIDE în toate cele 360 de decizii și a folosit aceleași 85 de citiri opționale. Jurnalul a fost mai rapid la informație egală. Explorați local traiectorii ipotetice, lichiditate și incertitudine. Fără recomandări financiare.
 
-[Laborator economic](https://chatgptopenaiagi.github.io/Moment-Theory/lab/index.html?lang=ro) · [V15 · PDF](v15/brief.pdf) · [V15](v15/ro.md) · [MICRO · NO-GO](micro/README.md) · [V14 · Audit](gate14/README.md)
+Studiu cu informații incomplete. MIDE și programarea dinamică au certificat fiecare 1496 din 1824 de cazuri cu 1386 de citiri. Deschideți docs/lab/index.html în copia descărcată.
+
+[Laborator economic](docs/lab/index.html) · [V15 · 1824](v15/frontier/README.md) · [V15 · PDF](v15/brief.pdf) · [V15](v15/ro.md) · [MICRO · NO-GO](micro/README.md) · [V14 · Audit](gate14/README.md)
 
 ## V14 · Ce buget contează?
 

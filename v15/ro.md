@@ -11,3 +11,6 @@ Mihai-Bogdan Simion — Founder and Concept Originator
 
 ## Constatări
 La informație egală, toate strategiile au 360/360. Jurnalul B și MIDE H au folosit câte 85 de citiri opționale, cu mediane în controlul egal de 167,5 și 247,1 µs pe sarcină. H15.4 respinsă. H15.3 a redus repetările eronate cu 0,267 [0,133–0,433] pe sarcină. H15.6 a adus 2,4 [2–2,833] reușite peste indexul fix. B a egalat H. H15.1–2 sunt exemple sintetice, educația reușită atinge pragul la 290 de luni, dar profilul cu patru ore nu poate începe. H15.5 neconcludentă. Calculul, modelul și hibridul au 8/8, 4/8 și 8/8. Nu există participanți umani. În 360 luni au reușit 615/1000 simulări [58,45%–64,47%]. Modelul nu este calibrat. Pentru reproducere, rulați comenzile din README în rădăcina depozitului. Păstrați separat orice măsurătoare nouă.
+
+## Ce schimbă a doua citire?
+În [studiul separat](frontier/README.md), când permisiunea este confirmată, o pereche fixă decide cel mult 4 din 16 configurații. Alegând a doua condiție după răspunsul la prima, putem decide 8. Lean verifică ambele limite. În cele nouă grupuri, MIDE complet și programarea dinamică au certificat fiecare 1496 din 1824 de cazuri cu 1386 de citiri. Restul de 328 sunt abțineri. Nu am măsurat viteza aici. Verdictul MICRO rămâne NO-GO. [Reluare și verificări](RECOVERY.md).

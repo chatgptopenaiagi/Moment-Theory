@@ -14,7 +14,9 @@ Wir untersuchen, wie Zeit, Ressourcen und Wissen Wege zu einem Ziel öffnen oder
 
 Ein einfaches Journal mit Ablaufprüfung erreichte wie MIDE 360 richtige Entscheidungen bei 85 optionalen Abfragen. Bei gleicher Evidenz war das Journal schneller. Hypothetische Vermögenspfade, Liquidität und Unsicherheit lokal untersuchen. Keine Finanzberatung.
 
-[Wirtschaftslabor](https://chatgptopenaiagi.github.io/Moment-Theory/lab/index.html?lang=de) · [V15 · PDF](v15/brief.pdf) · [V15](v15/de.md) · [MICRO · NO-GO](micro/README.md) · [V14 · Audit](gate14/README.md)
+Folgestudie mit unvollständiger Information. MIDE und dynamische Programmierung bestätigten jeweils 1496 von 1824 Fällen mit 1386 Abfragen. In der heruntergeladenen Kopie docs/lab/index.html öffnen.
+
+[Wirtschaftslabor](docs/lab/index.html) · [V15 · 1824](v15/frontier/README.md) · [V15 · PDF](v15/brief.pdf) · [V15](v15/de.md) · [MICRO · NO-GO](micro/README.md) · [V14 · Audit](gate14/README.md)
 
 ## V14 · Welches Budget zählt?
 

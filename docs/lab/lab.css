@@ -44,3 +44,5 @@ svg text{font:15px system-ui;fill:var(--soft)}
 .panel{min-width:0}
 footer{padding:1rem 0 3rem}
 @media(max-width:800px){.grid{display:block}nav{gap:.7rem}.row{gap:.5rem}svg text{font-size:19px}header{gap:.5rem}header a{gap:.35rem}}
+meter{width:7rem;vertical-align:middle;accent-color:var(--blue)}
+#s4 h3{margin-top:1.75rem}

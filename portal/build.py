@@ -24,7 +24,14 @@ def render(i, lang):
 
     def links(*pairs):
         md.append(' · '.join(f'[{tr(k)}]({v})' for k,v in pairs))
-        html.append('<p class="links">'+' '.join(anchor(v if v.startswith('https:') else REPO+'/blob/main/'+v,tr(k)) for k,v in pairs)+'</p>')
+        def destination(v):
+            if v.startswith('https:'):
+                return v
+            if v == 'docs/lab/index.html':
+                return lab
+            branch = 'research/v15-recovery' if v.startswith(('v15/', 'gate14/', 'micro/')) else 'main'
+            return REPO+'/blob/'+branch+'/'+v
+        html.append('<p class="links">'+' '.join(anchor(destination(v),tr(k)) for k,v in pairs)+'</p>')
 
     def para(line):
         md.append(tr(line))
@@ -55,7 +62,8 @@ def render(i, lang):
     labname=tr('Economic Accessibility Lab|Laborator economic|Wirtschaftslabor')
     section('economic','V15 · Economic accessibility|V15 · Accesibilitate economică|V15 · Wirtschaftliche Erreichbarkeit')
     para('A simple expiry journal matched MIDE on all 360 gate decisions and used the same 85 optional reads. The journal was faster with matched evidence. Explore hypothetical wealth trajectories, liquidity constraints and uncertainty offline. No financial advice.|Un jurnal simplu cu expirare a egalat MIDE în toate cele 360 de decizii și a folosit aceleași 85 de citiri opționale. Jurnalul a fost mai rapid la informație egală. Explorați local traiectorii ipotetice, lichiditate și incertitudine. Fără recomandări financiare.|Ein einfaches Journal mit Ablaufprüfung erreichte wie MIDE 360 richtige Entscheidungen bei 85 optionalen Abfragen. Bei gleicher Evidenz war das Journal schneller. Hypothetische Vermögenspfade, Liquidität und Unsicherheit lokal untersuchen. Keine Finanzberatung.')
-    links((labname,SITE+lab),('V15 · PDF','v15/brief.pdf'),('V15',['v15/README.md','v15/ro.md','v15/de.md'][i]),('MICRO · NO-GO','micro/README.md'),('V14 · Audit','gate14/README.md'))
+    para('Follow-up with incomplete information. MIDE and dynamic programming each certified 1496 of 1824 cases with 1386 reads. Open docs/lab/index.html in a downloaded copy.|Studiu cu informații incomplete. MIDE și programarea dinamică au certificat fiecare 1496 din 1824 de cazuri cu 1386 de citiri. Deschideți docs/lab/index.html în copia descărcată.|Folgestudie mit unvollständiger Information. MIDE und dynamische Programmierung bestätigten jeweils 1496 von 1824 Fällen mit 1386 Abfragen. In der heruntergeladenen Kopie docs/lab/index.html öffnen.')
+    links((labname,'docs/lab/index.html'),('V15 · 1824','v15/frontier/README.md'),('V15 · PDF','v15/brief.pdf'),('V15',['v15/README.md','v15/ro.md','v15/de.md'][i]),('MICRO · NO-GO','micro/README.md'),('V14 · Audit','gate14/README.md'))
     add(lang,tr,section,para,links,figure)
     section('origins','Origins|Origini|Ursprung')
     md.append('> '+QUOTE)

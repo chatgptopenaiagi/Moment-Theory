@@ -35,3 +35,6 @@ Raportul [V14](gate14/README.md) verifică jurnalul B la consum egal. [MICRO](mi
 
 ## Mission 004 · V15.1–V15.7
 Am reluat V14 și MICRO la 0a1dbdf. NO-GO rămâne verdictul experimentului MICRO. Noua misiune a autorizat un laborator experimental separat în același proiect. [Rezultate](v15/ro.md) și [laborator](docs/lab/index.html). H15.4 respinsă în proba cu informații egale. H15.5 neconcludentă. Nu s-au măsurat performanțe umane sau vânzări. La reluare se verifică mai întâi manifestele și comenzile din v15/README.md. Nu se reiau automat apelurile neuronale.
+
+## Reluare V15.7 • 2027-01-02
+Am recuperat [planul și punctele de control](v15/RECOVERY.md). Am verificat arhiva și am publicat istoricul lipsă pe research/v15-recovery. Protocolul 73ee885 și rezultatele 8750699 adaugă o comparație separată cu informație incompletă. MIDE și programarea dinamică sunt la egalitate. MICRO rămâne NO-GO. H15.5 cere participanți și măsurători viitoare. Nu relansa inferența pentru verificarea arhivei.

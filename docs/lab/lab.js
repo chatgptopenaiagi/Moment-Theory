@@ -20,7 +20,7 @@ const table=(headers,rows)=>'<div class="scroll" tabindex="0"><table><thead><tr>
 const h=(n,s)=>'<small>0'+n+' / V15</small><h2>'+tr(s)+'</h2>'
 const p=s=>'<p>'+tr(s)+'</p>'
 const keys=Object.keys(labels)
-const repo='https://github.com/chatgptopenaiagi/Moment-Theory/blob/main/v15/'
+const repo='https://github.com/chatgptopenaiagi/Moment-Theory/blob/research/v15-recovery/v15/'
 $('app').innerHTML='<div class="hero"><div class="eyebrow">V15.0 · '+tr('Offline simulator|Simulator local|Lokale Simulation')+'</div><h1>'+title+'</h1>'+
  p('When can net worth cross a threshold? All inputs are hypothetical. Data stay in this page. No transactions or advice.|Când poate averea netă să depășească un prag? Datele ipotetice rămân în pagină. Fără tranzacții sau recomandări.|Wann erreicht das Nettovermögen einen Schwellenwert? Hypothetische Daten bleiben auf dieser Seite. Keine Transaktionen oder Beratung.')+
  '<nav>'+['Capital','Risk|Risc|Risiko','Routes|Trasee|Pfade','Evidence|Dovezi|Evidenz','Reports|Rapoarte|Berichte'].map((label,j)=>'<a href="#s'+j+'">'+tr(label)+'</a>').join('')+'</nav></div>'+
@@ -41,7 +41,22 @@ $('app').innerHTML='<div class="hero"><div class="eyebrow">V15.0 · '+tr('Offlin
  '<section id="s4">'+h(5,'AI productivity · Reports|Productivitate IA · Rapoarte|KI-Produktivität · Berichte')+
  p('Eight synthetic checks. Direct arithmetic 8/8, local Qwen3 4/8, checked model 8/8. Human labor and sales unmeasured.|Opt verificări sintetice. Calcul direct 8/8, Qwen3 local 4/8, model verificat 8/8. Munca umană și vânzările nu au fost măsurate.|Acht synthetische Prüfungen. Direkt 8/8, Qwen3 lokal 4/8, geprüft 8/8. Keine Messung von menschlicher Arbeit oder Umsatz.')+
  p('With equal evidence all policies tied. Full MIDE took longer than the expiry journal.|Cu dovezi identice toate strategiile au fost la egalitate. MIDE complet a durat mai mult decât jurnalul cu expirare.|Bei gleicher Evidenz Gleichstand. MIDE war langsamer als das Ablaufjournal.')+
- '<nav>'+[['Report|Raport|Bericht',['README','ro','de'][i]+'.md'],['PDF','brief.pdf'],['Protocol','TRIALS.md'],['JSON','summary.json']].map(([l,u])=>'<a href="'+repo+u+'">'+tr(l)+'</a>').join('')+'</nav></section></div></div>'
+ '<h3>'+tr('What can two readings establish?|Ce putem stabili din două citiri?|Was ergeben zwei Abfragen?')+'</h3>'+
+ p('Separate finite study. Choose the hidden conditions and read limit. Every unresolved case is an abstention. No wrong verdicts.|Studiu finit separat. Alege numărul de condiții ascunse și limita de citiri. Fiecare caz nerezolvat este o abținere. Niciun verdict greșit.|Separate endliche Studie. Anzahl unbekannter Bedingungen und Abfragelimit wählen. Offene Fälle sind Enthaltungen. Keine Fehlurteile.')+
+ select('slice','Hidden conditions / read limit|Condiții ascunse / limită de citiri|Unbekannte Bedingungen / Abfragelimit',Object.keys(comparisons),Object.keys(comparisons).indexOf('4/2'))+
+ '<div id="coverage" aria-live="polite"></div>'+
+ p('Full MIDE and dynamic programming tied on every slice. No speed comparison in this study.|MIDE complet și programarea dinamică au fost la egalitate în fiecare grup. Acest studiu nu compară viteza.|Vollständiges MIDE und dynamische Programmierung lagen in jeder Gruppe gleichauf. Kein Laufzeitvergleich in dieser Studie.')+
+ '<nav>'+[['Study|Studiu|Studie','frontier/README.md'],['Report|Raport|Bericht',['README','ro','de'][i]+'.md'],['PDF','brief.pdf'],['Protocol','TRIALS.md'],['JSON','summary.json']].map(([l,u])=>'<a href="'+repo+u+'">'+tr(l)+'</a>').join('')+'</nav></section></div></div>'
+function coverage(){
+  const data=comparisons[$('slice').value]
+  const labels={B:'Journal|Jurnal|Journal',I:'MIDE Lite',H:'MIDE',
+    fixed:'Fixed order|Ordine fixă|Feste Folge',DP:'Dynamic programming|Programare dinamică|Dynamische Programmierung'}
+  $('coverage').innerHTML=table(['Method|Metodă|Verfahren','Certified|Certificate|Bestätigt','Open|Deschise|Offen','Reads|Citiri|Abfragen'],
+    Object.entries(data).map(([arm,[ok,open,reads]])=>[
+      tr(labels[arm]),'<meter min="0" max="'+(ok+open)+'" value="'+ok+'"></meter> '+ok+' / '+(ok+open),open,reads]))
+}
+$('slice').onchange=coverage
+coverage()
 const colors=['var(--blue)','var(--purple)','var(--soft)','var(--warn)','var(--ink)']
 const hit='First hit · month|Prima atingere · luna|Erster Treffer · Monat'
 const miss='Shortfall|Deficit|Liquiditätslücke'
@@ -78,6 +93,7 @@ function capital(){
     table(['Sensitivity|Sensibilitate|Sensitivität',hit],variants.map((v,k)=>[tr(k?'Return +2 pp|Randament +2 pp|Rendite +2 Pp.':'Saving cap +500 €|Plafon +500 €|Spargrenze +500 €'),Finance.simulate({...current,...v}).hit??'—']))
 }
 function risk(){
+  if(!current) return
   const n=Number($('samples').value),r=Finance.monte(current,n,15002)
   const bins=Array(10).fill(0)
   for(const a of r.rows) if(a.hit!=null) bins[Math.max(0,Math.ceil(a.hit/current.months*10)-1)]++
@@ -90,6 +106,7 @@ function risk(){
     stats(r.quantiles.map((v,j)=>[['P10','P50','P90'][j],v===null?'—':eur(v)]))
 }
 function evidence(){
+  if(!current) return
   const o=Routes.catalog[$('offer').selectedIndex],t=Number($('month').value)
   const d=Evidence.diagnose(o,current,t,['fixture','missing','conflict','illegal'][$('source').selectedIndex])
   $('tick').textContent=t
@@ -103,6 +120,7 @@ function evidence(){
       p('¹ Undiscounted lifetime surplus under hypothetical terms. Failure keeps expenses. No sale or transfer.|¹ Surplus ipotetic pe durata beneficiului, neactualizat. Costurile continuă la eșec. Fără vânzări sau transferuri.|¹ Hypothetischer Überschuss ohne Abzinsung. Kosten bleiben bei Misserfolg. Keine Verkäufe oder Überweisungen.')
 }
 function explore(){
+  if(!current) return
   const axes=[undefined,['time','miss'],['hours','risk'],['time','miss','hours','risk','cost','complexity','irreversible','work','burden','unstable']][$('axes').selectedIndex]
   const rows=Routes.explore(current,40,15003,axes).sort((a,b)=>Number(a.dominated)-Number(b.dominated))
   const name=a=>a.path.map(x=>names[Routes.catalog.findIndex(o=>o.id===x.id)]).join(' → ')||scenarioNames[0]
@@ -129,6 +147,7 @@ function run(scroll=true){
     capital();risk();evidence()
     if(scroll) $('s0').scrollIntoView({block:'nearest'})
   } catch(err) {
+    current=null
     $('error').textContent=tr('Check ranges|Verifică limitele|Eingaben prüfen')
     for(const k of ['paths','capital','risk','evidence']) $(k).replaceChildren()
   }
@@ -137,6 +156,11 @@ $('profile').onchange=()=>{
   const d={...Finance.defaults,...Object.values(Routes.profiles)[$('profile').selectedIndex]}
   for(const k of keys) $(k).value=d[k]
   run()
+}
+for(const id of [...keys,'real']) $(id).oninput=()=>{
+  current=null
+  $('error').textContent=tr('Recalculate after editing|Recalculează după modificări|Nach Änderungen neu berechnen')
+  for(const k of ['paths','capital','risk','evidence']) $(k).replaceChildren()
 }
 $('run').onclick=run
 $('month').oninput=$('offer').onchange=$('source').onchange=evidence

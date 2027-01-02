@@ -54,3 +54,6 @@ For a fresh CPU trial use python3 -m v15.bench redirected to a new file. Pass it
 
 ## Next research
 Use held-out multi-bit tasks with genuinely stochastic completions, competing equal-information adaptive baselines, calibrated correlated shocks and replicated devices. Seek consent before any human time trial. Price implementation and maintenance before reconsidering adoption. No autonomous transactions or integration with other projects.
+
+## Recovery and incomplete information
+[Stage ledger and browser replay](RECOVERY.md) · [Finite experiment](frontier/README.md). With permission known true, adapting the second observation doubles the maximum certified outcomes from four to eight of sixteen. A conventional decision tree matches full MIDE across all nine slices. The original timing comparison stands.

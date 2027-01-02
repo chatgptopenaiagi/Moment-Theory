@@ -27,3 +27,7 @@ Retrospective matched-read audit and one preregistered synthetic skill experimen
 - V15.1 economic states and Lean checks, V15.2 offline scenario simulation, V15.3 restricted trajectory search and V15.4 evidence diagnostics.
 - V15.5 machine-only proxy and V15.6 adversarial controls. Local protocol d899525. Human comparisons unexecuted.
 - V15.7 trilingual interactive Pages lab, academic note and replication instructions. The MICRO adoption decision remains NO-GO.
+
+## V15.7 recovery
+- Preserved the original trials and added an [exhaustive follow-up](v15/frontier/README.md) with two-read bounds in Lean.
+- Added trilingual comparison controls, invalidation of stale outputs after editing, a Firefox replay and a [recovery ledger](v15/RECOVERY.md).

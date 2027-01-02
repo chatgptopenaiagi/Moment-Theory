@@ -13,7 +13,10 @@ scores = json.loads((ROOT/'v13/scores.json').read_text())['arms']
 
 
 def check(src, link):
-    if link.startswith(REPO):
+    branch = REPO.removesuffix('main/') + 'research/v15-recovery/'
+    if link.startswith(branch):
+        dst = ROOT/link[len(branch):]
+    elif link.startswith(REPO):
         dst = ROOT/link[len(REPO):]
     elif link.startswith(SITE):
         dst = ROOT/'docs'/urlsplit(link[len(SITE):]).path
