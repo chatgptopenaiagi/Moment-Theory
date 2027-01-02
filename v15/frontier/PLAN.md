@@ -1,0 +1,11 @@
+# Mission 004 • follow-up to V15.6
+Mihai-Bogdan Simion — Founder and Concept Originator. Protocol and implementation by Codex.
+Local recovery at 249a793 included V15.1–7. The [registered V15.6 conclusions](../README.md) and MICRO NO-GO stand. This separate finite experiment investigates the one-unknown ceiling. Freeze before scoring. No new population, market, latency or originality claim.
+
+## Exact design
+Reuse the V15.6 two routes and 12-month zero-return target. Eligibility adds 500 per month against a 3000 gap. For each of 32 assignments of the five gates and each nonempty hidden subset (31), use a fresh episode. Each complete assignment has equal mass conditional on a mask. Reveal the complement. One or two distinct optional reads at unit cost, never beyond the hidden count. No carry between cases. No timing competition. No sample splitting or training because the complete finite domain is scored, including trivial states.
+
+Compare the V14 selectors and projections B (expiry journal), I (Lite), H (full), with fresh consistent evidence. Reapply the same selector after a read. Compare to exact conventional decision trees (DP) and the best fixed ordered list chosen after public disclosure but before any query. Both maximize number of completions with certified verdicts, then minimize total reads, then prefer lower indices lexicographically. Early stop once known. All arms may report only if every consistent completion agrees, otherwise abstain. A signed error invalidates the run. Include a matched-information check of B/I/H on the same terminal transcripts. Keep all outcomes including abstentions.
+
+## Criteria
+Report resolutions, wrong signs and reads by hidden count and cap. Count paired wins and losses vs H. A strict resolution gain for DP over fixed at a given cap demonstrates a value of adaptation there. A tie means no gain on that slice. H below DP rules out optimal coverage there. Equal coverage with more reads rules out read efficiency among maximizers. Ties cannot show superiority. Compare cap one with one hidden bit against the expected ceiling. Counts are exact with overlapping assignments, no confidence intervals. Check the DP against independent enumeration of depth-two trees. Separate the mathematical sufficiency of complete evidence from the behavior of implementations.
