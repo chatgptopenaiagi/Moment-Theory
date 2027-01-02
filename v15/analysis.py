@@ -9,7 +9,7 @@ def summarize(rows):
     cells={}
     for key,record in zip(schedule(),rows,strict=True):
         assert tuple(record[k] for k in ('seed','arm','forced'))==key
-        expected=trial(*key)['rows']
+        expected=json.loads(json.dumps(trial(*key)['rows']))
         job=record['rows']
         for a,b in zip(job,expected,strict=True):
             assert all(a[k]==v for k,v in b.items() if not k.endswith('_ns'))

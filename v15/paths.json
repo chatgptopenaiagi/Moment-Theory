@@ -1,0 +1,10882 @@
+{
+ "profiles": {
+  "zero": {
+   "windows": [
+    [
+     "education",
+     null
+    ],
+    [
+     "ai",
+     null
+    ],
+    [
+     "venture",
+     null
+    ],
+    [
+     "automation",
+     null
+    ],
+    [
+     "ip",
+     null
+    ],
+    [
+     "investment",
+     null
+    ],
+    [
+     "research",
+     null
+    ],
+    [
+     "service",
+     null
+    ],
+    [
+     "cooperate",
+     null
+    ],
+    [
+     "software",
+     null
+    ],
+    [
+     "mobile",
+     null
+    ],
+    [
+     "digital",
+     null
+    ],
+    [
+     "engineering",
+     null
+    ],
+    [
+     "production",
+     null
+    ],
+    [
+     "trade",
+     null
+    ],
+    [
+     "saving",
+     [
+      1,
+      16
+     ]
+    ]
+   ],
+   "paths": [
+    {
+     "name": "base",
+     "cost": 0,
+     "hours": 0,
+     "miss": 0.65,
+     "risk": 0.050000000000000044,
+     "time": 264,
+     "complexity": 0,
+     "irreversible": 0,
+     "work": 11411,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "saving",
+     "cost": 0,
+     "hours": 2,
+     "miss": 0.65,
+     "risk": 0.025000000000000022,
+     "time": 263.92857142857144,
+     "complexity": 1,
+     "irreversible": 0,
+     "work": 11701,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": false,
+     "hit": null
+    }
+   ]
+  },
+  "low": {
+   "windows": [
+    [
+     "education",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "ai",
+     null
+    ],
+    [
+     "venture",
+     null
+    ],
+    [
+     "automation",
+     null
+    ],
+    [
+     "ip",
+     null
+    ],
+    [
+     "investment",
+     [
+      3,
+      18
+     ]
+    ],
+    [
+     "research",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "service",
+     null
+    ],
+    [
+     "cooperate",
+     [
+      3,
+      15
+     ]
+    ],
+    [
+     "software",
+     null
+    ],
+    [
+     "mobile",
+     null
+    ],
+    [
+     "digital",
+     null
+    ],
+    [
+     "engineering",
+     null
+    ],
+    [
+     "production",
+     null
+    ],
+    [
+     "trade",
+     null
+    ],
+    [
+     "saving",
+     [
+      1,
+      16
+     ]
+    ]
+   ],
+   "paths": [
+    {
+     "name": "base",
+     "cost": 0,
+     "hours": 0,
+     "miss": 1,
+     "risk": 0,
+     "time": 301,
+     "complexity": 0,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "education",
+     "cost": 2400,
+     "hours": 120,
+     "miss": 1,
+     "risk": 0.17500000000000004,
+     "time": 301,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 10467,
+     "burden": 100,
+     "unstable": 81900,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment",
+     "cost": 500,
+     "hours": 4,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 11903,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research",
+     "cost": 100,
+     "hours": 20,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 11903,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate",
+     "cost": 200,
+     "hours": 12,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 11903,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving",
+     "cost": 0,
+     "hours": 2,
+     "miss": 1,
+     "risk": 0,
+     "time": 301,
+     "complexity": 1,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → research",
+     "cost": 600,
+     "hours": 24,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 11903,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → cooperate",
+     "cost": 700,
+     "hours": 16,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 11903,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → saving",
+     "cost": 500,
+     "hours": 6,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 11903,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → investment",
+     "cost": 600,
+     "hours": 24,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 11903,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → cooperate",
+     "cost": 300,
+     "hours": 32,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 11903,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → saving",
+     "cost": 100,
+     "hours": 22,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 11903,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → ai",
+     "cost": 380,
+     "hours": 28,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 11902,
+     "burden": 60,
+     "unstable": 5568.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → investment",
+     "cost": 700,
+     "hours": 16,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 11902,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → research",
+     "cost": 300,
+     "hours": 32,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 11903,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → saving",
+     "cost": 200,
+     "hours": 14,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 11903,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → investment",
+     "cost": 500,
+     "hours": 6,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 11903,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → research",
+     "cost": 100,
+     "hours": 22,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 11903,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → cooperate",
+     "cost": 200,
+     "hours": 14,
+     "miss": 1,
+     "risk": 0.025000000000000022,
+     "time": 301,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 11903,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": true,
+     "hit": null
+    }
+   ]
+  },
+  "stable": {
+   "windows": [
+    [
+     "education",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "ai",
+     null
+    ],
+    [
+     "venture",
+     null
+    ],
+    [
+     "automation",
+     null
+    ],
+    [
+     "ip",
+     null
+    ],
+    [
+     "investment",
+     [
+      3,
+      18
+     ]
+    ],
+    [
+     "research",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "service",
+     null
+    ],
+    [
+     "cooperate",
+     [
+      3,
+      15
+     ]
+    ],
+    [
+     "software",
+     null
+    ],
+    [
+     "mobile",
+     null
+    ],
+    [
+     "digital",
+     null
+    ],
+    [
+     "engineering",
+     null
+    ],
+    [
+     "production",
+     null
+    ],
+    [
+     "trade",
+     null
+    ],
+    [
+     "saving",
+     [
+      1,
+      16
+     ]
+    ]
+   ],
+   "paths": [
+    {
+     "name": "base",
+     "cost": 0,
+     "hours": 0,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 0,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "education",
+     "cost": 2400,
+     "hours": 120,
+     "miss": 0.525,
+     "risk": 0,
+     "time": 263.5263157894737,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 100,
+     "unstable": 81900,
+     "dominated": false,
+     "hit": 290
+    },
+    {
+     "name": "investment",
+     "cost": 500,
+     "hours": 4,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research",
+     "cost": 100,
+     "hours": 20,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate",
+     "cost": 200,
+     "hours": 12,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving",
+     "cost": 0,
+     "hours": 2,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 1,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "investment → research",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → cooperate",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → saving",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.42857142857144,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → investment",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → cooperate",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → saving",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → ai",
+     "cost": 380,
+     "hours": 28,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 60,
+     "unstable": 5568.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → investment",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → research",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → saving",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → investment",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → research",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → cooperate",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": false,
+     "hit": null
+    }
+   ]
+  },
+  "debt": {
+   "windows": [
+    [
+     "education",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "ai",
+     null
+    ],
+    [
+     "venture",
+     null
+    ],
+    [
+     "automation",
+     null
+    ],
+    [
+     "ip",
+     null
+    ],
+    [
+     "investment",
+     [
+      3,
+      18
+     ]
+    ],
+    [
+     "research",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "service",
+     null
+    ],
+    [
+     "cooperate",
+     [
+      3,
+      15
+     ]
+    ],
+    [
+     "software",
+     null
+    ],
+    [
+     "mobile",
+     null
+    ],
+    [
+     "digital",
+     null
+    ],
+    [
+     "engineering",
+     null
+    ],
+    [
+     "production",
+     null
+    ],
+    [
+     "trade",
+     null
+    ],
+    [
+     "saving",
+     [
+      1,
+      16
+     ]
+    ]
+   ],
+   "paths": [
+    {
+     "name": "base",
+     "cost": 0,
+     "hours": 0,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.3636363636364,
+     "complexity": 0,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "education",
+     "cost": 2400,
+     "hours": 120,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 269.8181818181818,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 100,
+     "unstable": 81900,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment",
+     "cost": 500,
+     "hours": 4,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.3636363636364,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research",
+     "cost": 100,
+     "hours": 20,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.3636363636364,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate",
+     "cost": 200,
+     "hours": 12,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.27272727272725,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving",
+     "cost": 0,
+     "hours": 2,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.1818181818182,
+     "complexity": 1,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "investment → research",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.3636363636364,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → cooperate",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.3636363636364,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → saving",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.3636363636364,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → investment",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.54545454545456,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → cooperate",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.54545454545456,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → saving",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.27272727272725,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → ai",
+     "cost": 380,
+     "hours": 28,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.3636363636364,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 60,
+     "unstable": 5568.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → investment",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.27272727272725,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → research",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.27272727272725,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → saving",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.27272727272725,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → investment",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.3636363636364,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → research",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 260.1818181818182,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → cooperate",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.725,
+     "risk": 0,
+     "time": 259.90909090909093,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": false,
+     "hit": null
+    }
+   ]
+  },
+  "technical": {
+   "windows": [
+    [
+     "education",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "ai",
+     null
+    ],
+    [
+     "venture",
+     null
+    ],
+    [
+     "automation",
+     [
+      1,
+      16
+     ]
+    ],
+    [
+     "ip",
+     null
+    ],
+    [
+     "investment",
+     [
+      3,
+      18
+     ]
+    ],
+    [
+     "research",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "service",
+     null
+    ],
+    [
+     "cooperate",
+     [
+      3,
+      15
+     ]
+    ],
+    [
+     "software",
+     [
+      1,
+      16
+     ]
+    ],
+    [
+     "mobile",
+     null
+    ],
+    [
+     "digital",
+     null
+    ],
+    [
+     "engineering",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "production",
+     null
+    ],
+    [
+     "trade",
+     null
+    ],
+    [
+     "saving",
+     [
+      1,
+      16
+     ]
+    ]
+   ],
+   "paths": [
+    {
+     "name": "base",
+     "cost": 0,
+     "hours": 0,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 0,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "education",
+     "cost": 2400,
+     "hours": 120,
+     "miss": 0.525,
+     "risk": 0,
+     "time": 263.5263157894737,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 100,
+     "unstable": 81900,
+     "dominated": false,
+     "hit": 290
+    },
+    {
+     "name": "automation",
+     "cost": 400,
+     "hours": 32,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 20,
+     "unstable": 2700,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "investment",
+     "cost": 500,
+     "hours": 4,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research",
+     "cost": 100,
+     "hours": 20,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate",
+     "cost": 200,
+     "hours": 12,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software",
+     "cost": 650,
+     "hours": 64,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 90,
+     "unstable": 43659.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering",
+     "cost": 700,
+     "hours": 40,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 80,
+     "unstable": 30318.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving",
+     "cost": 0,
+     "hours": 2,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 1,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "automation → investment",
+     "cost": 900,
+     "hours": 36,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 21,
+     "unstable": 2756.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation → research",
+     "cost": 500,
+     "hours": 52,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 20,
+     "unstable": 2700,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation → cooperate",
+     "cost": 600,
+     "hours": 44,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 45,
+     "unstable": 4704.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation → software",
+     "cost": 1050,
+     "hours": 96,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 110,
+     "unstable": 46359.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation → engineering",
+     "cost": 1100,
+     "hours": 72,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 100,
+     "unstable": 33018.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation → saving",
+     "cost": 400,
+     "hours": 34,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 20,
+     "unstable": 3024,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → automation",
+     "cost": 900,
+     "hours": 36,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 21,
+     "unstable": 2756.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → research",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → cooperate",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → software",
+     "cost": 1150,
+     "hours": 68,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261.35714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 91,
+     "unstable": 43715.25000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → engineering",
+     "cost": 1200,
+     "hours": 44,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 81,
+     "unstable": 30375,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → saving",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.42857142857144,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → automation",
+     "cost": 500,
+     "hours": 52,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 20,
+     "unstable": 2700,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → investment",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → cooperate",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → software",
+     "cost": 750,
+     "hours": 84,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261.35714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 90,
+     "unstable": 43659.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → engineering",
+     "cost": 800,
+     "hours": 60,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.57142857142856,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 80,
+     "unstable": 30318.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → saving",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → ai",
+     "cost": 380,
+     "hours": 28,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 60,
+     "unstable": 5568.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → automation",
+     "cost": 600,
+     "hours": 44,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 45,
+     "unstable": 4704.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → investment",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → research",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → software",
+     "cost": 850,
+     "hours": 76,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261.07142857142856,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 115,
+     "unstable": 45663.75000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → engineering",
+     "cost": 900,
+     "hours": 52,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 105,
+     "unstable": 32323.5,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → saving",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → automation",
+     "cost": 1050,
+     "hours": 96,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 110,
+     "unstable": 46359.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → investment",
+     "cost": 1150,
+     "hours": 68,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.92857142857144,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 91,
+     "unstable": 43715.25000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → research",
+     "cost": 750,
+     "hours": 84,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 90,
+     "unstable": 43659.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → cooperate",
+     "cost": 850,
+     "hours": 76,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 115,
+     "unstable": 45663.75000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → mobile",
+     "cost": 1000,
+     "hours": 94,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261.07142857142856,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 155,
+     "unstable": 55275.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → engineering",
+     "cost": 1350,
+     "hours": 104,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 170,
+     "unstable": 73977.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → saving",
+     "cost": 650,
+     "hours": 66,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.5,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 90,
+     "unstable": 43983.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → automation",
+     "cost": 1100,
+     "hours": 72,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 100,
+     "unstable": 33018.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → ip",
+     "cost": 1500,
+     "hours": 100,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 130,
+     "unstable": 47193.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → investment",
+     "cost": 1200,
+     "hours": 44,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.92857142857144,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 81,
+     "unstable": 30375,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → research",
+     "cost": 800,
+     "hours": 60,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.92857142857144,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 80,
+     "unstable": 30318.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → service",
+     "cost": 1200,
+     "hours": 80,
+     "miss": 0.625,
+     "risk": 0,
+     "time": 261.6,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 140,
+     "unstable": 78918.75,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "engineering → cooperate",
+     "cost": 900,
+     "hours": 52,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 105,
+     "unstable": 32323.5,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → software",
+     "cost": 1350,
+     "hours": 104,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261.14285714285717,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 170,
+     "unstable": 73977.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → saving",
+     "cost": 700,
+     "hours": 42,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 80,
+     "unstable": 30642.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → automation",
+     "cost": 400,
+     "hours": 34,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 20,
+     "unstable": 3024,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → investment",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → research",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → cooperate",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "saving → software",
+     "cost": 650,
+     "hours": 66,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 90,
+     "unstable": 43983.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → engineering",
+     "cost": 700,
+     "hours": 42,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 80,
+     "unstable": 30642.75,
+     "dominated": true,
+     "hit": null
+    }
+   ]
+  },
+  "compute": {
+   "windows": [
+    [
+     "education",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "ai",
+     [
+      2,
+      14
+     ]
+    ],
+    [
+     "venture",
+     null
+    ],
+    [
+     "automation",
+     null
+    ],
+    [
+     "ip",
+     null
+    ],
+    [
+     "investment",
+     [
+      3,
+      18
+     ]
+    ],
+    [
+     "research",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "service",
+     null
+    ],
+    [
+     "cooperate",
+     [
+      3,
+      15
+     ]
+    ],
+    [
+     "software",
+     null
+    ],
+    [
+     "mobile",
+     null
+    ],
+    [
+     "digital",
+     null
+    ],
+    [
+     "engineering",
+     null
+    ],
+    [
+     "production",
+     null
+    ],
+    [
+     "trade",
+     null
+    ],
+    [
+     "saving",
+     [
+      1,
+      16
+     ]
+    ]
+   ],
+   "paths": [
+    {
+     "name": "base",
+     "cost": 0,
+     "hours": 0,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 0,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "education",
+     "cost": 2400,
+     "hours": 120,
+     "miss": 0.525,
+     "risk": 0,
+     "time": 263.5263157894737,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 100,
+     "unstable": 81900,
+     "dominated": false,
+     "hit": 290
+    },
+    {
+     "name": "ai",
+     "cost": 180,
+     "hours": 16,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 35,
+     "unstable": 3564.0000000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment",
+     "cost": 500,
+     "hours": 4,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research",
+     "cost": 100,
+     "hours": 20,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate",
+     "cost": 200,
+     "hours": 12,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving",
+     "cost": 0,
+     "hours": 2,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 1,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "ai → investment",
+     "cost": 680,
+     "hours": 20,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 36,
+     "unstable": 3620.2500000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "ai → research",
+     "cost": 280,
+     "hours": 36,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 35,
+     "unstable": 3564.0000000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "ai → cooperate",
+     "cost": 380,
+     "hours": 28,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.42857142857144,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 60,
+     "unstable": 5568.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "ai → saving",
+     "cost": 180,
+     "hours": 18,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 35,
+     "unstable": 3888.0000000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → ai",
+     "cost": 680,
+     "hours": 20,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 36,
+     "unstable": 3620.2500000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → research",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → cooperate",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → saving",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.42857142857144,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → ai",
+     "cost": 280,
+     "hours": 36,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 35,
+     "unstable": 3564.0000000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → investment",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → cooperate",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → saving",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → ai",
+     "cost": 380,
+     "hours": 28,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 60,
+     "unstable": 5568.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → investment",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → research",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → saving",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → ai",
+     "cost": 180,
+     "hours": 18,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 35,
+     "unstable": 3888.0000000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → investment",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → research",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → cooperate",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": false,
+     "hit": null
+    }
+   ]
+  },
+  "business": {
+   "windows": [
+    [
+     "education",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "ai",
+     null
+    ],
+    [
+     "venture",
+     [
+      3,
+      15
+     ]
+    ],
+    [
+     "automation",
+     null
+    ],
+    [
+     "ip",
+     null
+    ],
+    [
+     "investment",
+     [
+      3,
+      18
+     ]
+    ],
+    [
+     "research",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "service",
+     null
+    ],
+    [
+     "cooperate",
+     [
+      3,
+      15
+     ]
+    ],
+    [
+     "software",
+     null
+    ],
+    [
+     "mobile",
+     null
+    ],
+    [
+     "digital",
+     null
+    ],
+    [
+     "engineering",
+     null
+    ],
+    [
+     "production",
+     null
+    ],
+    [
+     "trade",
+     null
+    ],
+    [
+     "saving",
+     [
+      1,
+      16
+     ]
+    ]
+   ],
+   "paths": [
+    {
+     "name": "base",
+     "cost": 0,
+     "hours": 0,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 0,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "education",
+     "cost": 2400,
+     "hours": 120,
+     "miss": 0.525,
+     "risk": 0,
+     "time": 263.5263157894737,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 100,
+     "unstable": 81900,
+     "dominated": false,
+     "hit": 290
+    },
+    {
+     "name": "venture",
+     "cost": 3500,
+     "hours": 100,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 262.2142857142857,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 300,
+     "unstable": 184274.99999999997,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment",
+     "cost": 500,
+     "hours": 4,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research",
+     "cost": 100,
+     "hours": 20,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate",
+     "cost": 200,
+     "hours": 12,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving",
+     "cost": 0,
+     "hours": 2,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 1,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "venture → investment",
+     "cost": 4000,
+     "hours": 104,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 262.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 301,
+     "unstable": 184331.24999999997,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "venture → research",
+     "cost": 3600,
+     "hours": 120,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 262.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 300,
+     "unstable": 184274.99999999997,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "venture → cooperate",
+     "cost": 3700,
+     "hours": 112,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 262.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 325,
+     "unstable": 186279.74999999997,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "venture → saving",
+     "cost": 3500,
+     "hours": 102,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 262.2142857142857,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 300,
+     "unstable": 184598.99999999997,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → venture",
+     "cost": 4000,
+     "hours": 104,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 263.5,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 301,
+     "unstable": 184331.24999999997,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → research",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → cooperate",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → saving",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.42857142857144,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → venture",
+     "cost": 3600,
+     "hours": 120,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 263.5,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 300,
+     "unstable": 184274.99999999997,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → investment",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → cooperate",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → saving",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → ai",
+     "cost": 380,
+     "hours": 28,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 60,
+     "unstable": 5568.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → venture",
+     "cost": 3700,
+     "hours": 112,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 263.5,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 325,
+     "unstable": 186279.74999999997,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → investment",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → research",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → saving",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → venture",
+     "cost": 3500,
+     "hours": 102,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 263.5,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 300,
+     "unstable": 184598.99999999997,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → investment",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → research",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → cooperate",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": false,
+     "hit": null
+    }
+   ]
+  },
+  "capital": {
+   "windows": [
+    [
+     "education",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "ai",
+     null
+    ],
+    [
+     "venture",
+     null
+    ],
+    [
+     "automation",
+     null
+    ],
+    [
+     "ip",
+     null
+    ],
+    [
+     "investment",
+     [
+      3,
+      18
+     ]
+    ],
+    [
+     "research",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "service",
+     null
+    ],
+    [
+     "cooperate",
+     [
+      3,
+      15
+     ]
+    ],
+    [
+     "software",
+     null
+    ],
+    [
+     "mobile",
+     null
+    ],
+    [
+     "digital",
+     null
+    ],
+    [
+     "engineering",
+     null
+    ],
+    [
+     "production",
+     null
+    ],
+    [
+     "trade",
+     null
+    ],
+    [
+     "saving",
+     [
+      1,
+      16
+     ]
+    ]
+   ],
+   "paths": [
+    {
+     "name": "base",
+     "cost": 0,
+     "hours": 0,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.84,
+     "complexity": 0,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": false,
+     "hit": 264
+    },
+    {
+     "name": "education",
+     "cost": 2400,
+     "hours": 120,
+     "miss": 0.32499999999999996,
+     "risk": 0,
+     "time": 243.62962962962962,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 100,
+     "unstable": 81900,
+     "dominated": false,
+     "hit": 242
+    },
+    {
+     "name": "investment",
+     "cost": 500,
+     "hours": 4,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.92,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "research",
+     "cost": 100,
+     "hours": 20,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.84,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "cooperate",
+     "cost": 200,
+     "hours": 12,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.68,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": false,
+     "hit": 264
+    },
+    {
+     "name": "saving",
+     "cost": 0,
+     "hours": 2,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.84,
+     "complexity": 1,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "investment → research",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.92,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "investment → cooperate",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.84,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "investment → saving",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.84,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "research → investment",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.84,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "research → cooperate",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.84,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "research → saving",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.84,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "cooperate → ai",
+     "cost": 380,
+     "hours": 28,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.92,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 60,
+     "unstable": 5568.75,
+     "dominated": true,
+     "hit": 263
+    },
+    {
+     "name": "cooperate → investment",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.92,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "cooperate → research",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.68,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "cooperate → saving",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.6,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "saving → investment",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.84,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "saving → research",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 251.84,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": 264
+    },
+    {
+     "name": "saving → cooperate",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.375,
+     "risk": 0,
+     "time": 250.2,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": false,
+     "hit": 264
+    }
+   ]
+  },
+  "limited": {
+   "windows": [
+    [
+     "education",
+     null
+    ],
+    [
+     "ai",
+     null
+    ],
+    [
+     "venture",
+     null
+    ],
+    [
+     "automation",
+     null
+    ],
+    [
+     "ip",
+     null
+    ],
+    [
+     "investment",
+     [
+      3,
+      18
+     ]
+    ],
+    [
+     "research",
+     null
+    ],
+    [
+     "service",
+     null
+    ],
+    [
+     "cooperate",
+     null
+    ],
+    [
+     "software",
+     null
+    ],
+    [
+     "mobile",
+     null
+    ],
+    [
+     "digital",
+     null
+    ],
+    [
+     "engineering",
+     null
+    ],
+    [
+     "production",
+     null
+    ],
+    [
+     "trade",
+     null
+    ],
+    [
+     "saving",
+     [
+      1,
+      16
+     ]
+    ]
+   ],
+   "paths": [
+    {
+     "name": "base",
+     "cost": 0,
+     "hours": 0,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 0,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "investment",
+     "cost": 500,
+     "hours": 4,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving",
+     "cost": 0,
+     "hours": 2,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 1,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": false,
+     "hit": null
+    }
+   ]
+  },
+  "ai": {
+   "windows": [
+    [
+     "education",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "ai",
+     [
+      2,
+      14
+     ]
+    ],
+    [
+     "venture",
+     null
+    ],
+    [
+     "automation",
+     [
+      1,
+      16
+     ]
+    ],
+    [
+     "ip",
+     null
+    ],
+    [
+     "investment",
+     [
+      3,
+      18
+     ]
+    ],
+    [
+     "research",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "service",
+     null
+    ],
+    [
+     "cooperate",
+     [
+      3,
+      15
+     ]
+    ],
+    [
+     "software",
+     [
+      1,
+      16
+     ]
+    ],
+    [
+     "mobile",
+     null
+    ],
+    [
+     "digital",
+     null
+    ],
+    [
+     "engineering",
+     [
+      1,
+      13
+     ]
+    ],
+    [
+     "production",
+     null
+    ],
+    [
+     "trade",
+     null
+    ],
+    [
+     "saving",
+     [
+      1,
+      16
+     ]
+    ]
+   ],
+   "paths": [
+    {
+     "name": "base",
+     "cost": 0,
+     "hours": 0,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 0,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "education",
+     "cost": 2400,
+     "hours": 120,
+     "miss": 0.525,
+     "risk": 0,
+     "time": 263.5263157894737,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 100,
+     "unstable": 81900,
+     "dominated": false,
+     "hit": 290
+    },
+    {
+     "name": "ai",
+     "cost": 180,
+     "hours": 16,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 35,
+     "unstable": 3564.0000000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation",
+     "cost": 400,
+     "hours": 32,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 20,
+     "unstable": 2700,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "investment",
+     "cost": 500,
+     "hours": 4,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research",
+     "cost": 100,
+     "hours": 20,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 0,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate",
+     "cost": 200,
+     "hours": 12,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software",
+     "cost": 650,
+     "hours": 64,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 90,
+     "unstable": 43659.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering",
+     "cost": 700,
+     "hours": 40,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 1,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 80,
+     "unstable": 30318.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving",
+     "cost": 0,
+     "hours": 2,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 1,
+     "irreversible": 0,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "ai → automation",
+     "cost": 580,
+     "hours": 48,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 55,
+     "unstable": 6264,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "ai → investment",
+     "cost": 680,
+     "hours": 20,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 36,
+     "unstable": 3620.2500000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "ai → research",
+     "cost": 280,
+     "hours": 36,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 35,
+     "unstable": 3564.0000000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "ai → cooperate",
+     "cost": 380,
+     "hours": 28,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.42857142857144,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 60,
+     "unstable": 5568.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "ai → software",
+     "cost": 830,
+     "hours": 80,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261.07142857142856,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 125,
+     "unstable": 47223.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "ai → engineering",
+     "cost": 880,
+     "hours": 56,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 115,
+     "unstable": 33882.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "ai → saving",
+     "cost": 180,
+     "hours": 18,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 35,
+     "unstable": 3888.0000000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation → ai",
+     "cost": 580,
+     "hours": 48,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 55,
+     "unstable": 6264,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation → investment",
+     "cost": 900,
+     "hours": 36,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 21,
+     "unstable": 2756.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation → research",
+     "cost": 500,
+     "hours": 52,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 20,
+     "unstable": 2700,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation → cooperate",
+     "cost": 600,
+     "hours": 44,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 45,
+     "unstable": 4704.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation → software",
+     "cost": 1050,
+     "hours": 96,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 110,
+     "unstable": 46359.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation → engineering",
+     "cost": 1100,
+     "hours": 72,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 100,
+     "unstable": 33018.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "automation → saving",
+     "cost": 400,
+     "hours": 34,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 20,
+     "unstable": 3024,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → ai",
+     "cost": 680,
+     "hours": 20,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 36,
+     "unstable": 3620.2500000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → automation",
+     "cost": 900,
+     "hours": 36,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 21,
+     "unstable": 2756.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → research",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → cooperate",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → software",
+     "cost": 1150,
+     "hours": 68,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261.35714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 91,
+     "unstable": 43715.25000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → engineering",
+     "cost": 1200,
+     "hours": 44,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 81,
+     "unstable": 30375,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "investment → saving",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.42857142857144,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → ai",
+     "cost": 280,
+     "hours": 36,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 35,
+     "unstable": 3564.0000000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → automation",
+     "cost": 500,
+     "hours": 52,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 20,
+     "unstable": 2700,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → investment",
+     "cost": 600,
+     "hours": 24,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.5,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 56.25,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → cooperate",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → software",
+     "cost": 750,
+     "hours": 84,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261.35714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 90,
+     "unstable": 43659.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → engineering",
+     "cost": 800,
+     "hours": 60,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.57142857142856,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 80,
+     "unstable": 30318.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "research → saving",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → ai",
+     "cost": 380,
+     "hours": 28,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 60,
+     "unstable": 5568.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → automation",
+     "cost": 600,
+     "hours": 44,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 45,
+     "unstable": 4704.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → investment",
+     "cost": 700,
+     "hours": 16,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 26,
+     "unstable": 2061,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → research",
+     "cost": 300,
+     "hours": 32,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2004.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → software",
+     "cost": 850,
+     "hours": 76,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261.07142857142856,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 115,
+     "unstable": 45663.75000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → engineering",
+     "cost": 900,
+     "hours": 52,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 105,
+     "unstable": 32323.5,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "cooperate → saving",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → ai",
+     "cost": 830,
+     "hours": 80,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 125,
+     "unstable": 47223.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → automation",
+     "cost": 1050,
+     "hours": 96,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 110,
+     "unstable": 46359.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → investment",
+     "cost": 1150,
+     "hours": 68,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.92857142857144,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 91,
+     "unstable": 43715.25000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → research",
+     "cost": 750,
+     "hours": 84,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 90,
+     "unstable": 43659.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → cooperate",
+     "cost": 850,
+     "hours": 76,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 115,
+     "unstable": 45663.75000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → mobile",
+     "cost": 1000,
+     "hours": 94,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261.07142857142856,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 155,
+     "unstable": 55275.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → engineering",
+     "cost": 1350,
+     "hours": 104,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 170,
+     "unstable": 73977.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "software → saving",
+     "cost": 650,
+     "hours": 66,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.5,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 90,
+     "unstable": 43983.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → ai",
+     "cost": 880,
+     "hours": 56,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 115,
+     "unstable": 33882.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → automation",
+     "cost": 1100,
+     "hours": 72,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 100,
+     "unstable": 33018.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → ip",
+     "cost": 1500,
+     "hours": 100,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 130,
+     "unstable": 47193.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → investment",
+     "cost": 1200,
+     "hours": 44,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.92857142857144,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 81,
+     "unstable": 30375,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → research",
+     "cost": 800,
+     "hours": 60,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.92857142857144,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 80,
+     "unstable": 30318.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → service",
+     "cost": 1200,
+     "hours": 80,
+     "miss": 0.625,
+     "risk": 0,
+     "time": 261.6,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 140,
+     "unstable": 78918.75,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "engineering → cooperate",
+     "cost": 900,
+     "hours": 52,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 105,
+     "unstable": 32323.5,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → software",
+     "cost": 1350,
+     "hours": 104,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 261.14285714285717,
+     "complexity": 2,
+     "irreversible": 2,
+     "work": 12000,
+     "burden": 170,
+     "unstable": 73977.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "engineering → saving",
+     "cost": 700,
+     "hours": 42,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.7142857142857,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 80,
+     "unstable": 30642.75,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → ai",
+     "cost": 180,
+     "hours": 18,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.64285714285717,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 35,
+     "unstable": 3888.0000000000005,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → automation",
+     "cost": 400,
+     "hours": 34,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 20,
+     "unstable": 3024,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → investment",
+     "cost": 500,
+     "hours": 6,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 1,
+     "unstable": 380.24999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → research",
+     "cost": 100,
+     "hours": 22,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 0,
+     "unstable": 323.99999999999994,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → cooperate",
+     "cost": 200,
+     "hours": 14,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.2857142857143,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 25,
+     "unstable": 2328.75,
+     "dominated": false,
+     "hit": null
+    },
+    {
+     "name": "saving → software",
+     "cost": 650,
+     "hours": 66,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 260.85714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 90,
+     "unstable": 43983.00000000001,
+     "dominated": true,
+     "hit": null
+    },
+    {
+     "name": "saving → engineering",
+     "cost": 700,
+     "hours": 42,
+     "miss": 0.65,
+     "risk": 0,
+     "time": 259.35714285714283,
+     "complexity": 2,
+     "irreversible": 1,
+     "work": 12000,
+     "burden": 80,
+     "unstable": 30642.75,
+     "dominated": true,
+     "hit": null
+    }
+   ]
+  }
+ },
+ "scenario": {
+  "base": {
+   "hit": 317,
+   "failed": null,
+   "deposit": 540000,
+   "gains": 716283.2841882374,
+   "fees": 0,
+   "taxes": 0,
+   "spent": 0,
+   "service": 0,
+   "earnings": 1080000,
+   "own": 550000,
+   "end": {
+    "t": 360,
+    "cash": 1266283.284188237,
+    "debt": 0,
+    "wealth": 1266283.284188237,
+    "value": 1266283.284188237,
+    "real": 1266283.284188237,
+    "index": 1
+   }
+  },
+  "favorable": {
+   "hit": 271,
+   "failed": null,
+   "deposit": 540000,
+   "gains": 1280301.4553565234,
+   "fees": 0,
+   "taxes": 0,
+   "spent": 0,
+   "service": 0,
+   "earnings": 1257985.2907917656,
+   "own": 550000,
+   "end": {
+    "t": 360,
+    "cash": 1830301.455356523,
+    "debt": 0,
+    "wealth": 1830301.455356523,
+    "value": 1830301.455356523,
+    "real": 1830301.455356523,
+    "index": 1
+   }
+  },
+  "moderate": {
+   "hit": 348,
+   "failed": null,
+   "deposit": 540000,
+   "gains": 510339.82251649315,
+   "fees": 0,
+   "taxes": 0,
+   "spent": 0,
+   "service": 0,
+   "earnings": 1080000,
+   "own": 550000,
+   "end": {
+    "t": 360,
+    "cash": 1060339.822516493,
+    "debt": 0,
+    "wealth": 1060339.822516493,
+    "value": 1060339.822516493,
+    "real": 786690.4149673391,
+    "index": 1.3478489153328694
+   }
+  },
+  "adverse": {
+   "hit": null,
+   "failed": null,
+   "deposit": 531000,
+   "gains": 89470.55184819315,
+   "fees": 0,
+   "taxes": 0,
+   "spent": 0,
+   "service": 0,
+   "earnings": 1071000,
+   "own": 541000,
+   "end": {
+    "t": 360,
+    "cash": 630470.5518481933,
+    "debt": 0,
+    "wealth": 630470.5518481933,
+    "value": 630470.5518481933,
+    "real": 348064.438034482,
+    "index": 1.8113615841033834
+   }
+  },
+  "crisis": {
+   "hit": null,
+   "failed": null,
+   "deposit": 508000,
+   "gains": -213074.78293039254,
+   "fees": 0,
+   "taxes": 0,
+   "spent": 0,
+   "service": 0,
+   "earnings": 1053000,
+   "own": 518000,
+   "end": {
+    "t": 360,
+    "cash": 304925.21706960764,
+    "debt": 0,
+    "wealth": 304925.21706960764,
+    "value": 304925.21706960764,
+    "real": 94014.136758406,
+    "index": 3.243397510027593
+   }
+  }
+ },
+ "monte": {
+  "p": 0.615,
+  "ci": [
+   0.5844549636309254,
+   0.6446648496942048
+  ],
+  "risk": 0,
+  "quantiles": [
+   518107.90647159127,
+   1001190.243542588,
+   2050996.696994074
+  ],
+  "rows": [
+   {
+    "hit": 310,
+    "failed": null,
+    "value": 1519185.075316492,
+    "last": 360
+   },
+   {
+    "hit": 311,
+    "failed": null,
+    "value": 1672681.9846958881,
+    "last": 360
+   },
+   {
+    "hit": 309,
+    "failed": null,
+    "value": 983743.898325258,
+    "last": 360
+   },
+   {
+    "hit": 285,
+    "failed": null,
+    "value": 1636160.1977445357,
+    "last": 360
+   },
+   {
+    "hit": 264,
+    "failed": null,
+    "value": 2282839.7645558706,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 868398.1505440477,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 625101.1965849762,
+    "last": 360
+   },
+   {
+    "hit": 343,
+    "failed": null,
+    "value": 971711.9194602871,
+    "last": 360
+   },
+   {
+    "hit": 309,
+    "failed": null,
+    "value": 1366840.471044374,
+    "last": 360
+   },
+   {
+    "hit": 287,
+    "failed": null,
+    "value": 1278354.1502438947,
+    "last": 360
+   },
+   {
+    "hit": 278,
+    "failed": null,
+    "value": 2015324.3670732793,
+    "last": 360
+   },
+   {
+    "hit": 299,
+    "failed": null,
+    "value": 935284.9010090042,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 457268.12218043726,
+    "last": 360
+   },
+   {
+    "hit": 325,
+    "failed": null,
+    "value": 1226859.2370040214,
+    "last": 360
+   },
+   {
+    "hit": 286,
+    "failed": null,
+    "value": 2984982.70023081,
+    "last": 360
+   },
+   {
+    "hit": 235,
+    "failed": null,
+    "value": 1799573.7716573374,
+    "last": 360
+   },
+   {
+    "hit": 286,
+    "failed": null,
+    "value": 1214533.7698793858,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 887042.4527057116,
+    "last": 360
+   },
+   {
+    "hit": 332,
+    "failed": null,
+    "value": 1066218.96983427,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 957548.7386193005,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 691535.287126919,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 664797.7424558044,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 682917.9088562346,
+    "last": 360
+   },
+   {
+    "hit": 186,
+    "failed": null,
+    "value": 2249984.213901595,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 782158.3052501036,
+    "last": 360
+   },
+   {
+    "hit": 315,
+    "failed": null,
+    "value": 1052661.7382204223,
+    "last": 360
+   },
+   {
+    "hit": 267,
+    "failed": null,
+    "value": 983208.3580716103,
+    "last": 360
+   },
+   {
+    "hit": 311,
+    "failed": null,
+    "value": 2605869.460460676,
+    "last": 360
+   },
+   {
+    "hit": 219,
+    "failed": null,
+    "value": 1008915.424963601,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 401560.28918172995,
+    "last": 360
+   },
+   {
+    "hit": 237,
+    "failed": null,
+    "value": 1996803.7799413367,
+    "last": 360
+   },
+   {
+    "hit": 220,
+    "failed": null,
+    "value": 2259301.694648649,
+    "last": 360
+   },
+   {
+    "hit": 252,
+    "failed": null,
+    "value": 2387937.3759416123,
+    "last": 360
+   },
+   {
+    "hit": 348,
+    "failed": null,
+    "value": 751985.7886356032,
+    "last": 360
+   },
+   {
+    "hit": 239,
+    "failed": null,
+    "value": 1151980.382669086,
+    "last": 360
+   },
+   {
+    "hit": 265,
+    "failed": null,
+    "value": 1866423.9856966522,
+    "last": 360
+   },
+   {
+    "hit": 339,
+    "failed": null,
+    "value": 1376079.4756602452,
+    "last": 360
+   },
+   {
+    "hit": 238,
+    "failed": null,
+    "value": 1118841.2113028138,
+    "last": 360
+   },
+   {
+    "hit": 203,
+    "failed": null,
+    "value": 2044801.8013520394,
+    "last": 360
+   },
+   {
+    "hit": 242,
+    "failed": null,
+    "value": 1044972.6082526563,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 298199.28959993855,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 774217.0637002687,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 722649.8172325031,
+    "last": 360
+   },
+   {
+    "hit": 339,
+    "failed": null,
+    "value": 1124638.1321724944,
+    "last": 360
+   },
+   {
+    "hit": 350,
+    "failed": null,
+    "value": 1002150.0207692313,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 490615.37210497784,
+    "last": 360
+   },
+   {
+    "hit": 341,
+    "failed": null,
+    "value": 908965.0135277406,
+    "last": 360
+   },
+   {
+    "hit": 358,
+    "failed": null,
+    "value": 1012022.3808553121,
+    "last": 360
+   },
+   {
+    "hit": 341,
+    "failed": null,
+    "value": 890186.5617775297,
+    "last": 360
+   },
+   {
+    "hit": 349,
+    "failed": null,
+    "value": 1086271.696747599,
+    "last": 360
+   },
+   {
+    "hit": 247,
+    "failed": null,
+    "value": 1423451.272942863,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 326500.9860989498,
+    "last": 360
+   },
+   {
+    "hit": 244,
+    "failed": null,
+    "value": 2762160.7438390553,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 568653.9838506018,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 692160.9427396575,
+    "last": 360
+   },
+   {
+    "hit": 330,
+    "failed": null,
+    "value": 1942959.3682458512,
+    "last": 360
+   },
+   {
+    "hit": 325,
+    "failed": null,
+    "value": 1314156.043630161,
+    "last": 360
+   },
+   {
+    "hit": 245,
+    "failed": null,
+    "value": 1791216.7060210428,
+    "last": 360
+   },
+   {
+    "hit": 337,
+    "failed": null,
+    "value": 1245426.4014257772,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 839002.6705270373,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 461232.2545644533,
+    "last": 360
+   },
+   {
+    "hit": 268,
+    "failed": null,
+    "value": 1240243.1001577761,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 456099.70101739385,
+    "last": 360
+   },
+   {
+    "hit": 351,
+    "failed": null,
+    "value": 1002204.7225777856,
+    "last": 360
+   },
+   {
+    "hit": 282,
+    "failed": null,
+    "value": 1399250.550621331,
+    "last": 360
+   },
+   {
+    "hit": 286,
+    "failed": null,
+    "value": 1075106.253488832,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 376120.4062467089,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 550493.4589561267,
+    "last": 360
+   },
+   {
+    "hit": 229,
+    "failed": null,
+    "value": 647917.9147081283,
+    "last": 360
+   },
+   {
+    "hit": 244,
+    "failed": null,
+    "value": 1658742.8407623337,
+    "last": 360
+   },
+   {
+    "hit": 354,
+    "failed": null,
+    "value": 991491.8070424091,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 563354.8940756188,
+    "last": 360
+   },
+   {
+    "hit": 260,
+    "failed": null,
+    "value": 1266774.137921046,
+    "last": 360
+   },
+   {
+    "hit": 335,
+    "failed": null,
+    "value": 1272660.981739851,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 896496.8637978521,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 697872.578615288,
+    "last": 360
+   },
+   {
+    "hit": 310,
+    "failed": null,
+    "value": 1099831.643037863,
+    "last": 360
+   },
+   {
+    "hit": 263,
+    "failed": null,
+    "value": 1370602.1985232742,
+    "last": 360
+   },
+   {
+    "hit": 342,
+    "failed": null,
+    "value": 911027.2216383799,
+    "last": 360
+   },
+   {
+    "hit": 335,
+    "failed": null,
+    "value": 1621019.7897121068,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 498698.90220740705,
+    "last": 360
+   },
+   {
+    "hit": 304,
+    "failed": null,
+    "value": 1108752.595512262,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 793989.7981886343,
+    "last": 360
+   },
+   {
+    "hit": 301,
+    "failed": null,
+    "value": 923075.2141119607,
+    "last": 360
+   },
+   {
+    "hit": 350,
+    "failed": null,
+    "value": 1207419.8910432947,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 664871.7623903094,
+    "last": 360
+   },
+   {
+    "hit": 306,
+    "failed": null,
+    "value": 1419606.9810749677,
+    "last": 360
+   },
+   {
+    "hit": 274,
+    "failed": null,
+    "value": 2070529.6918488583,
+    "last": 360
+   },
+   {
+    "hit": 251,
+    "failed": null,
+    "value": 712265.3822415737,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 913667.8075158542,
+    "last": 360
+   },
+   {
+    "hit": 343,
+    "failed": null,
+    "value": 1151848.0693195635,
+    "last": 360
+   },
+   {
+    "hit": 284,
+    "failed": null,
+    "value": 1134953.0580313967,
+    "last": 360
+   },
+   {
+    "hit": 320,
+    "failed": null,
+    "value": 1069148.0262123034,
+    "last": 360
+   },
+   {
+    "hit": 331,
+    "failed": null,
+    "value": 1109581.212437797,
+    "last": 360
+   },
+   {
+    "hit": 339,
+    "failed": null,
+    "value": 1094123.6316849801,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 457049.08549560246,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 740737.4125093303,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 464722.1384855842,
+    "last": 360
+   },
+   {
+    "hit": 307,
+    "failed": null,
+    "value": 695383.0926403903,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 486605.98209659534,
+    "last": 360
+   },
+   {
+    "hit": 298,
+    "failed": null,
+    "value": 2388159.8619713862,
+    "last": 360
+   },
+   {
+    "hit": 316,
+    "failed": null,
+    "value": 1710892.8523206469,
+    "last": 360
+   },
+   {
+    "hit": 254,
+    "failed": null,
+    "value": 3012704.282796548,
+    "last": 360
+   },
+   {
+    "hit": 272,
+    "failed": null,
+    "value": 1450450.0162377292,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 488078.1119450804,
+    "last": 360
+   },
+   {
+    "hit": 216,
+    "failed": null,
+    "value": 2707505.3434898998,
+    "last": 360
+   },
+   {
+    "hit": 245,
+    "failed": null,
+    "value": 707469.9418831016,
+    "last": 360
+   },
+   {
+    "hit": 314,
+    "failed": null,
+    "value": 1187846.1914516678,
+    "last": 360
+   },
+   {
+    "hit": 283,
+    "failed": null,
+    "value": 782119.9162598848,
+    "last": 360
+   },
+   {
+    "hit": 276,
+    "failed": null,
+    "value": 1600198.7572323524,
+    "last": 360
+   },
+   {
+    "hit": 218,
+    "failed": null,
+    "value": 1862565.7149305907,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 850589.478109797,
+    "last": 360
+   },
+   {
+    "hit": 354,
+    "failed": null,
+    "value": 825057.4245196899,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 390580.1691112461,
+    "last": 360
+   },
+   {
+    "hit": 328,
+    "failed": null,
+    "value": 1560806.9904061372,
+    "last": 360
+   },
+   {
+    "hit": 212,
+    "failed": null,
+    "value": 1978321.1296510005,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 973515.0899825154,
+    "last": 360
+   },
+   {
+    "hit": 213,
+    "failed": null,
+    "value": 1176049.5912964586,
+    "last": 360
+   },
+   {
+    "hit": 283,
+    "failed": null,
+    "value": 2375434.187099057,
+    "last": 360
+   },
+   {
+    "hit": 346,
+    "failed": null,
+    "value": 1056322.1425564638,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 575588.3812412638,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 672492.0628349478,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 641874.7849986838,
+    "last": 360
+   },
+   {
+    "hit": 249,
+    "failed": null,
+    "value": 1744041.743931078,
+    "last": 360
+   },
+   {
+    "hit": 234,
+    "failed": null,
+    "value": 1501680.7227438095,
+    "last": 360
+   },
+   {
+    "hit": 246,
+    "failed": null,
+    "value": 1565783.5903226687,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 743376.2186617617,
+    "last": 360
+   },
+   {
+    "hit": 289,
+    "failed": null,
+    "value": 1962759.1448916118,
+    "last": 360
+   },
+   {
+    "hit": 224,
+    "failed": null,
+    "value": 1702118.2012141335,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 661599.5806526934,
+    "last": 360
+   },
+   {
+    "hit": 290,
+    "failed": null,
+    "value": 2085718.3506791391,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 846047.9005633296,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 625582.5102411859,
+    "last": 360
+   },
+   {
+    "hit": 292,
+    "failed": null,
+    "value": 1359876.1003914734,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 966785.348974592,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 820713.4952447308,
+    "last": 360
+   },
+   {
+    "hit": 323,
+    "failed": null,
+    "value": 766369.2572366714,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 684508.2545269335,
+    "last": 360
+   },
+   {
+    "hit": 328,
+    "failed": null,
+    "value": 1299216.1437952535,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 479304.2328184139,
+    "last": 360
+   },
+   {
+    "hit": 286,
+    "failed": null,
+    "value": 1360449.7111910023,
+    "last": 360
+   },
+   {
+    "hit": 314,
+    "failed": null,
+    "value": 1758222.9252683623,
+    "last": 360
+   },
+   {
+    "hit": 299,
+    "failed": null,
+    "value": 1323117.9175156276,
+    "last": 360
+   },
+   {
+    "hit": 268,
+    "failed": null,
+    "value": 1024167.0420148583,
+    "last": 360
+   },
+   {
+    "hit": 291,
+    "failed": null,
+    "value": 1361696.8914463567,
+    "last": 360
+   },
+   {
+    "hit": 270,
+    "failed": null,
+    "value": 2435284.1400957336,
+    "last": 360
+   },
+   {
+    "hit": 238,
+    "failed": null,
+    "value": 1697872.6148216946,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 546718.0175135413,
+    "last": 360
+   },
+   {
+    "hit": 340,
+    "failed": null,
+    "value": 728888.7782227213,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 708870.149567699,
+    "last": 360
+   },
+   {
+    "hit": 305,
+    "failed": null,
+    "value": 1085010.6449358312,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 435467.5446507793,
+    "last": 360
+   },
+   {
+    "hit": 222,
+    "failed": null,
+    "value": 1429481.328228587,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 400286.3238869508,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 838808.2696253386,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 515486.1697687536,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 609359.6153184787,
+    "last": 360
+   },
+   {
+    "hit": 337,
+    "failed": null,
+    "value": 1291829.9981526965,
+    "last": 360
+   },
+   {
+    "hit": 355,
+    "failed": null,
+    "value": 1056888.1787884345,
+    "last": 360
+   },
+   {
+    "hit": 291,
+    "failed": null,
+    "value": 2014769.967389454,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 456312.44117884815,
+    "last": 360
+   },
+   {
+    "hit": 304,
+    "failed": null,
+    "value": 1815772.187695008,
+    "last": 360
+   },
+   {
+    "hit": 281,
+    "failed": null,
+    "value": 1604632.3899984683,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 909648.5000503152,
+    "last": 360
+   },
+   {
+    "hit": 336,
+    "failed": null,
+    "value": 1630697.862054073,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 520241.3161943247,
+    "last": 360
+   },
+   {
+    "hit": 357,
+    "failed": null,
+    "value": 1008000.2610914562,
+    "last": 360
+   },
+   {
+    "hit": 255,
+    "failed": null,
+    "value": 970622.2405735824,
+    "last": 360
+   },
+   {
+    "hit": 322,
+    "failed": null,
+    "value": 887775.3813265112,
+    "last": 360
+   },
+   {
+    "hit": 223,
+    "failed": null,
+    "value": 3713252.7525213663,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 512983.729612226,
+    "last": 360
+   },
+   {
+    "hit": 347,
+    "failed": null,
+    "value": 1100874.352109884,
+    "last": 360
+   },
+   {
+    "hit": 238,
+    "failed": null,
+    "value": 1963619.455093623,
+    "last": 360
+   },
+   {
+    "hit": 291,
+    "failed": null,
+    "value": 762143.9339633697,
+    "last": 360
+   },
+   {
+    "hit": 281,
+    "failed": null,
+    "value": 861845.4158292569,
+    "last": 360
+   },
+   {
+    "hit": 235,
+    "failed": null,
+    "value": 1602452.7539354907,
+    "last": 360
+   },
+   {
+    "hit": 341,
+    "failed": null,
+    "value": 1009863.3532922164,
+    "last": 360
+   },
+   {
+    "hit": 345,
+    "failed": null,
+    "value": 1333215.493304959,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 477925.68915616133,
+    "last": 360
+   },
+   {
+    "hit": 309,
+    "failed": null,
+    "value": 1917123.7490162752,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 588535.4409316613,
+    "last": 360
+   },
+   {
+    "hit": 241,
+    "failed": null,
+    "value": 1579687.4247877882,
+    "last": 360
+   },
+   {
+    "hit": 316,
+    "failed": null,
+    "value": 1053643.8806401677,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 541521.6073887536,
+    "last": 360
+   },
+   {
+    "hit": 236,
+    "failed": null,
+    "value": 1986747.9084164898,
+    "last": 360
+   },
+   {
+    "hit": 321,
+    "failed": null,
+    "value": 1172676.6751130575,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 626880.2200047196,
+    "last": 360
+   },
+   {
+    "hit": 299,
+    "failed": null,
+    "value": 1181503.3817609479,
+    "last": 360
+   },
+   {
+    "hit": 281,
+    "failed": null,
+    "value": 1279833.3925081114,
+    "last": 360
+   },
+   {
+    "hit": 258,
+    "failed": null,
+    "value": 724462.8880811429,
+    "last": 360
+   },
+   {
+    "hit": 283,
+    "failed": null,
+    "value": 2645385.221311446,
+    "last": 360
+   },
+   {
+    "hit": 216,
+    "failed": null,
+    "value": 1199389.051332774,
+    "last": 360
+   },
+   {
+    "hit": 257,
+    "failed": null,
+    "value": 2067164.6239379374,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 456410.00038484944,
+    "last": 360
+   },
+   {
+    "hit": 234,
+    "failed": null,
+    "value": 1151314.478088029,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 631819.0668312185,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 600061.7081515022,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 789717.0429567385,
+    "last": 360
+   },
+   {
+    "hit": 290,
+    "failed": null,
+    "value": 1292005.4275636033,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 792759.0759520086,
+    "last": 360
+   },
+   {
+    "hit": 311,
+    "failed": null,
+    "value": 1342778.3520406762,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 519303.9687467321,
+    "last": 360
+   },
+   {
+    "hit": 281,
+    "failed": null,
+    "value": 2155708.767701365,
+    "last": 360
+   },
+   {
+    "hit": 308,
+    "failed": null,
+    "value": 1773202.415698486,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 577667.0246138398,
+    "last": 360
+   },
+   {
+    "hit": 308,
+    "failed": null,
+    "value": 1024713.6168445545,
+    "last": 360
+   },
+   {
+    "hit": 277,
+    "failed": null,
+    "value": 1192504.9638522384,
+    "last": 360
+   },
+   {
+    "hit": 224,
+    "failed": null,
+    "value": 2613062.988994744,
+    "last": 360
+   },
+   {
+    "hit": 274,
+    "failed": null,
+    "value": 1995805.3220024584,
+    "last": 360
+   },
+   {
+    "hit": 354,
+    "failed": null,
+    "value": 943570.5212947633,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 734231.5079646125,
+    "last": 360
+   },
+   {
+    "hit": 319,
+    "failed": null,
+    "value": 908970.5398242751,
+    "last": 360
+   },
+   {
+    "hit": 358,
+    "failed": null,
+    "value": 1064596.3122183539,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 270277.1536869892,
+    "last": 360
+   },
+   {
+    "hit": 193,
+    "failed": null,
+    "value": 3180027.2067364193,
+    "last": 360
+   },
+   {
+    "hit": 175,
+    "failed": null,
+    "value": 1866823.5704279346,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 996098.6664055495,
+    "last": 360
+   },
+   {
+    "hit": 290,
+    "failed": null,
+    "value": 2082652.3335005003,
+    "last": 360
+   },
+   {
+    "hit": 343,
+    "failed": null,
+    "value": 837638.0803722824,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 624081.3343431294,
+    "last": 360
+   },
+   {
+    "hit": 302,
+    "failed": null,
+    "value": 1177897.9221869046,
+    "last": 360
+   },
+   {
+    "hit": 350,
+    "failed": null,
+    "value": 934129.4674612473,
+    "last": 360
+   },
+   {
+    "hit": 269,
+    "failed": null,
+    "value": 2019368.5995527648,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 647695.8281077129,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 721902.9368821179,
+    "last": 360
+   },
+   {
+    "hit": 335,
+    "failed": null,
+    "value": 1020497.746404982,
+    "last": 360
+   },
+   {
+    "hit": 358,
+    "failed": null,
+    "value": 976939.6095425029,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 518107.90647159127,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 520124.5289710455,
+    "last": 360
+   },
+   {
+    "hit": 299,
+    "failed": null,
+    "value": 1982328.1017895536,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 536471.8970795865,
+    "last": 360
+   },
+   {
+    "hit": 294,
+    "failed": null,
+    "value": 1604673.5923513514,
+    "last": 360
+   },
+   {
+    "hit": 234,
+    "failed": null,
+    "value": 2828443.065391814,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 452730.9613161435,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 672861.0374753271,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 814869.3181579406,
+    "last": 360
+   },
+   {
+    "hit": 320,
+    "failed": null,
+    "value": 993909.9798970167,
+    "last": 360
+   },
+   {
+    "hit": 288,
+    "failed": null,
+    "value": 1327965.0502923133,
+    "last": 360
+   },
+   {
+    "hit": 325,
+    "failed": null,
+    "value": 1191276.503814287,
+    "last": 360
+   },
+   {
+    "hit": 328,
+    "failed": null,
+    "value": 1077067.8950883423,
+    "last": 360
+   },
+   {
+    "hit": 197,
+    "failed": null,
+    "value": 1303401.700256284,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 709775.1537352148,
+    "last": 360
+   },
+   {
+    "hit": 320,
+    "failed": null,
+    "value": 962025.6198120248,
+    "last": 360
+   },
+   {
+    "hit": 279,
+    "failed": null,
+    "value": 1193309.8259735345,
+    "last": 360
+   },
+   {
+    "hit": 236,
+    "failed": null,
+    "value": 1278164.1559894576,
+    "last": 360
+   },
+   {
+    "hit": 285,
+    "failed": null,
+    "value": 1115348.534553936,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 623993.3753098506,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 813330.2693149163,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 737099.092293213,
+    "last": 360
+   },
+   {
+    "hit": 301,
+    "failed": null,
+    "value": 1314920.7739377758,
+    "last": 360
+   },
+   {
+    "hit": 241,
+    "failed": null,
+    "value": 730103.688861908,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 365998.4875666903,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 638731.1469173295,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 812628.3536425295,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 848238.2555868867,
+    "last": 360
+   },
+   {
+    "hit": 294,
+    "failed": null,
+    "value": 2119682.6323206984,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 829749.885522277,
+    "last": 360
+   },
+   {
+    "hit": 315,
+    "failed": null,
+    "value": 1852023.7401043237,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 765321.446211198,
+    "last": 360
+   },
+   {
+    "hit": 211,
+    "failed": null,
+    "value": 2308858.49963473,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 644991.3375538689,
+    "last": 360
+   },
+   {
+    "hit": 321,
+    "failed": null,
+    "value": 2476658.454456369,
+    "last": 360
+   },
+   {
+    "hit": 274,
+    "failed": null,
+    "value": 817756.9129350354,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 740277.1051893048,
+    "last": 360
+   },
+   {
+    "hit": 331,
+    "failed": null,
+    "value": 925985.302078558,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 696238.0927369697,
+    "last": 360
+   },
+   {
+    "hit": 303,
+    "failed": null,
+    "value": 1306986.6025647812,
+    "last": 360
+   },
+   {
+    "hit": 262,
+    "failed": null,
+    "value": 860516.2530419679,
+    "last": 360
+   },
+   {
+    "hit": 267,
+    "failed": null,
+    "value": 2006047.928413272,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 777993.1789846908,
+    "last": 360
+   },
+   {
+    "hit": 328,
+    "failed": null,
+    "value": 1361112.41825845,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 696293.6756093997,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 780008.5868152131,
+    "last": 360
+   },
+   {
+    "hit": 341,
+    "failed": null,
+    "value": 1113330.4346899658,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 814555.9014084237,
+    "last": 360
+   },
+   {
+    "hit": 340,
+    "failed": null,
+    "value": 1214767.3359884878,
+    "last": 360
+   },
+   {
+    "hit": 305,
+    "failed": null,
+    "value": 1229603.4715556896,
+    "last": 360
+   },
+   {
+    "hit": 214,
+    "failed": null,
+    "value": 1807957.5273446161,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 488022.68665306905,
+    "last": 360
+   },
+   {
+    "hit": 310,
+    "failed": null,
+    "value": 2136006.243871475,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 828069.0865825701,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 406160.46179409954,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 793615.2362329075,
+    "last": 360
+   },
+   {
+    "hit": 327,
+    "failed": null,
+    "value": 928142.3339987228,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 670226.1994624345,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 791981.2221481479,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 417719.2004279438,
+    "last": 360
+   },
+   {
+    "hit": 340,
+    "failed": null,
+    "value": 1458743.3461080934,
+    "last": 360
+   },
+   {
+    "hit": 305,
+    "failed": null,
+    "value": 1716931.4884832466,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 788614.7284483913,
+    "last": 360
+   },
+   {
+    "hit": 286,
+    "failed": null,
+    "value": 862716.153160528,
+    "last": 360
+   },
+   {
+    "hit": 350,
+    "failed": null,
+    "value": 1003082.5698106509,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 567339.375630571,
+    "last": 360
+   },
+   {
+    "hit": 303,
+    "failed": null,
+    "value": 1017922.3934686016,
+    "last": 360
+   },
+   {
+    "hit": 260,
+    "failed": null,
+    "value": 1292507.2584412969,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 507954.9481877617,
+    "last": 360
+   },
+   {
+    "hit": 269,
+    "failed": null,
+    "value": 2244406.518277884,
+    "last": 360
+   },
+   {
+    "hit": 310,
+    "failed": null,
+    "value": 852506.7465502188,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 606417.5933584505,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 572745.2827343938,
+    "last": 360
+   },
+   {
+    "hit": 343,
+    "failed": null,
+    "value": 1311766.6809134886,
+    "last": 360
+   },
+   {
+    "hit": 336,
+    "failed": null,
+    "value": 1460194.4362335696,
+    "last": 360
+   },
+   {
+    "hit": 343,
+    "failed": null,
+    "value": 798441.8620141798,
+    "last": 360
+   },
+   {
+    "hit": 346,
+    "failed": null,
+    "value": 1379650.8821037149,
+    "last": 360
+   },
+   {
+    "hit": 183,
+    "failed": null,
+    "value": 8583351.923948223,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 999851.4057590261,
+    "last": 360
+   },
+   {
+    "hit": 336,
+    "failed": null,
+    "value": 1438612.9594078315,
+    "last": 360
+   },
+   {
+    "hit": 266,
+    "failed": null,
+    "value": 1883523.3643626734,
+    "last": 360
+   },
+   {
+    "hit": 333,
+    "failed": null,
+    "value": 1421752.9968872182,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 894808.9173490697,
+    "last": 360
+   },
+   {
+    "hit": 238,
+    "failed": null,
+    "value": 1065457.835130563,
+    "last": 360
+   },
+   {
+    "hit": 332,
+    "failed": null,
+    "value": 1008325.4653431877,
+    "last": 360
+   },
+   {
+    "hit": 171,
+    "failed": null,
+    "value": 1782304.7762317623,
+    "last": 360
+   },
+   {
+    "hit": 237,
+    "failed": null,
+    "value": 1811698.171969212,
+    "last": 360
+   },
+   {
+    "hit": 307,
+    "failed": null,
+    "value": 1434791.9923749885,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 445553.19024826505,
+    "last": 360
+   },
+   {
+    "hit": 250,
+    "failed": null,
+    "value": 2536204.7509673596,
+    "last": 360
+   },
+   {
+    "hit": 273,
+    "failed": null,
+    "value": 825568.8994663812,
+    "last": 360
+   },
+   {
+    "hit": 300,
+    "failed": null,
+    "value": 1104181.1288463653,
+    "last": 360
+   },
+   {
+    "hit": 150,
+    "failed": null,
+    "value": 4321558.390594751,
+    "last": 360
+   },
+   {
+    "hit": 312,
+    "failed": null,
+    "value": 1579045.514638288,
+    "last": 360
+   },
+   {
+    "hit": 315,
+    "failed": null,
+    "value": 1403982.6847688989,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 460981.20882076793,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 512437.1587070928,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 892911.4384071557,
+    "last": 360
+   },
+   {
+    "hit": 296,
+    "failed": null,
+    "value": 1414269.4090946582,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 847747.9482901911,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 712633.6992296067,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 578672.1753322581,
+    "last": 360
+   },
+   {
+    "hit": 250,
+    "failed": null,
+    "value": 2844050.3602915257,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 464050.79546445014,
+    "last": 360
+   },
+   {
+    "hit": 295,
+    "failed": null,
+    "value": 1050481.0334740512,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 371251.05195506767,
+    "last": 360
+   },
+   {
+    "hit": 316,
+    "failed": null,
+    "value": 1322670.4871926005,
+    "last": 360
+   },
+   {
+    "hit": 282,
+    "failed": null,
+    "value": 844906.1991762271,
+    "last": 360
+   },
+   {
+    "hit": 210,
+    "failed": null,
+    "value": 882186.6146190406,
+    "last": 360
+   },
+   {
+    "hit": 343,
+    "failed": null,
+    "value": 981193.6051227916,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 444927.66946260835,
+    "last": 360
+   },
+   {
+    "hit": 309,
+    "failed": null,
+    "value": 1661421.3376276833,
+    "last": 360
+   },
+   {
+    "hit": 272,
+    "failed": null,
+    "value": 1905615.9256174574,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 288338.71680012974,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 310069.34493740345,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 644269.4300259799,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 607483.5767694429,
+    "last": 360
+   },
+   {
+    "hit": 327,
+    "failed": null,
+    "value": 1184812.229202443,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 493325.9024237397,
+    "last": 360
+   },
+   {
+    "hit": 219,
+    "failed": null,
+    "value": 2062865.0794907773,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 803924.0170523941,
+    "last": 360
+   },
+   {
+    "hit": 289,
+    "failed": null,
+    "value": 1413723.203522355,
+    "last": 360
+   },
+   {
+    "hit": 280,
+    "failed": null,
+    "value": 798074.8593429266,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 662264.5560422579,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 367396.13135758886,
+    "last": 360
+   },
+   {
+    "hit": 319,
+    "failed": null,
+    "value": 927127.1664291343,
+    "last": 360
+   },
+   {
+    "hit": 293,
+    "failed": null,
+    "value": 1594737.9867511953,
+    "last": 360
+   },
+   {
+    "hit": 280,
+    "failed": null,
+    "value": 1324642.1783842687,
+    "last": 360
+   },
+   {
+    "hit": 242,
+    "failed": null,
+    "value": 1765773.6937503293,
+    "last": 360
+   },
+   {
+    "hit": 348,
+    "failed": null,
+    "value": 1156221.4103866178,
+    "last": 360
+   },
+   {
+    "hit": 304,
+    "failed": null,
+    "value": 902313.7134102089,
+    "last": 360
+   },
+   {
+    "hit": 357,
+    "failed": null,
+    "value": 1020313.2282861072,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 806359.557101834,
+    "last": 360
+   },
+   {
+    "hit": 273,
+    "failed": null,
+    "value": 1554702.0261922188,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 780118.5994089325,
+    "last": 360
+   },
+   {
+    "hit": 304,
+    "failed": null,
+    "value": 1459500.943759969,
+    "last": 360
+   },
+   {
+    "hit": 259,
+    "failed": null,
+    "value": 1653984.952560709,
+    "last": 360
+   },
+   {
+    "hit": 358,
+    "failed": null,
+    "value": 1038291.9618014488,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 689316.1363146971,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 661460.4407039125,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 745446.8930155748,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 741799.3082854176,
+    "last": 360
+   },
+   {
+    "hit": 342,
+    "failed": null,
+    "value": 1020014.7652239726,
+    "last": 360
+   },
+   {
+    "hit": 312,
+    "failed": null,
+    "value": 1339332.2591685161,
+    "last": 360
+   },
+   {
+    "hit": 292,
+    "failed": null,
+    "value": 1412182.9172438818,
+    "last": 360
+   },
+   {
+    "hit": 249,
+    "failed": null,
+    "value": 1405935.4307575603,
+    "last": 360
+   },
+   {
+    "hit": 294,
+    "failed": null,
+    "value": 1441047.1708945318,
+    "last": 360
+   },
+   {
+    "hit": 242,
+    "failed": null,
+    "value": 1611480.0175716197,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 615087.8488451871,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 561397.6994679123,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 522338.77732679073,
+    "last": 360
+   },
+   {
+    "hit": 268,
+    "failed": null,
+    "value": 1521391.588688576,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 557260.5450258643,
+    "last": 360
+   },
+   {
+    "hit": 290,
+    "failed": null,
+    "value": 949642.9514695957,
+    "last": 360
+   },
+   {
+    "hit": 244,
+    "failed": null,
+    "value": 929611.9562004345,
+    "last": 360
+   },
+   {
+    "hit": 299,
+    "failed": null,
+    "value": 916755.308869729,
+    "last": 360
+   },
+   {
+    "hit": 296,
+    "failed": null,
+    "value": 1670338.397364977,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 796362.1925329602,
+    "last": 360
+   },
+   {
+    "hit": 198,
+    "failed": null,
+    "value": 1369960.9239258708,
+    "last": 360
+   },
+   {
+    "hit": 223,
+    "failed": null,
+    "value": 3073112.799620855,
+    "last": 360
+   },
+   {
+    "hit": 242,
+    "failed": null,
+    "value": 1722172.8474755764,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 699085.3734276006,
+    "last": 360
+   },
+   {
+    "hit": 332,
+    "failed": null,
+    "value": 746153.2731269308,
+    "last": 360
+   },
+   {
+    "hit": 252,
+    "failed": null,
+    "value": 1196846.0312179173,
+    "last": 360
+   },
+   {
+    "hit": 287,
+    "failed": null,
+    "value": 2994606.236060816,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 764290.2692526955,
+    "last": 360
+   },
+   {
+    "hit": 267,
+    "failed": null,
+    "value": 1159900.9897682876,
+    "last": 360
+   },
+   {
+    "hit": 349,
+    "failed": null,
+    "value": 846205.7217550939,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 703569.0763239744,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 822137.3482413228,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 709176.3863318119,
+    "last": 360
+   },
+   {
+    "hit": 167,
+    "failed": null,
+    "value": 2898214.404926034,
+    "last": 360
+   },
+   {
+    "hit": 294,
+    "failed": null,
+    "value": 836057.2635877914,
+    "last": 360
+   },
+   {
+    "hit": 244,
+    "failed": null,
+    "value": 1555116.0437816433,
+    "last": 360
+   },
+   {
+    "hit": 259,
+    "failed": null,
+    "value": 1962652.2746787572,
+    "last": 360
+   },
+   {
+    "hit": 317,
+    "failed": null,
+    "value": 1419978.945123764,
+    "last": 360
+   },
+   {
+    "hit": 307,
+    "failed": null,
+    "value": 2002116.1641083818,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 809293.5088560798,
+    "last": 360
+   },
+   {
+    "hit": 307,
+    "failed": null,
+    "value": 2414557.1105630505,
+    "last": 360
+   },
+   {
+    "hit": 322,
+    "failed": null,
+    "value": 935892.17382403,
+    "last": 360
+   },
+   {
+    "hit": 329,
+    "failed": null,
+    "value": 1113884.1557347183,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 532741.6468148811,
+    "last": 360
+   },
+   {
+    "hit": 332,
+    "failed": null,
+    "value": 1249442.173374629,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 612704.9537962308,
+    "last": 360
+   },
+   {
+    "hit": 294,
+    "failed": null,
+    "value": 2696271.4053266,
+    "last": 360
+   },
+   {
+    "hit": 279,
+    "failed": null,
+    "value": 1004880.9754149853,
+    "last": 360
+   },
+   {
+    "hit": 313,
+    "failed": null,
+    "value": 1789073.1545865797,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 398215.3842413406,
+    "last": 360
+   },
+   {
+    "hit": 228,
+    "failed": null,
+    "value": 2077215.9277377021,
+    "last": 360
+   },
+   {
+    "hit": 195,
+    "failed": null,
+    "value": 3396138.8604008555,
+    "last": 360
+   },
+   {
+    "hit": 247,
+    "failed": null,
+    "value": 1096547.0074330026,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 779718.1831755826,
+    "last": 360
+   },
+   {
+    "hit": 281,
+    "failed": null,
+    "value": 1302908.5455233823,
+    "last": 360
+   },
+   {
+    "hit": 312,
+    "failed": null,
+    "value": 1903182.0165162291,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 534717.6330752391,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 809697.9432906852,
+    "last": 360
+   },
+   {
+    "hit": 307,
+    "failed": null,
+    "value": 1450185.2450974206,
+    "last": 360
+   },
+   {
+    "hit": 294,
+    "failed": null,
+    "value": 1336859.9247828682,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 559439.2499364626,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 620846.0339443688,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 663352.9618290744,
+    "last": 360
+   },
+   {
+    "hit": 354,
+    "failed": null,
+    "value": 1223463.6822713388,
+    "last": 360
+   },
+   {
+    "hit": 358,
+    "failed": null,
+    "value": 1071891.1700243207,
+    "last": 360
+   },
+   {
+    "hit": 222,
+    "failed": null,
+    "value": 1600001.4226304132,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 815960.8063151791,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 782997.7659154505,
+    "last": 360
+   },
+   {
+    "hit": 267,
+    "failed": null,
+    "value": 1187018.9608920957,
+    "last": 360
+   },
+   {
+    "hit": 244,
+    "failed": null,
+    "value": 1207444.9342764874,
+    "last": 360
+   },
+   {
+    "hit": 308,
+    "failed": null,
+    "value": 2283875.2745268457,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 836841.0252510485,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 826222.73570401,
+    "last": 360
+   },
+   {
+    "hit": 320,
+    "failed": null,
+    "value": 868846.7704065918,
+    "last": 360
+   },
+   {
+    "hit": 293,
+    "failed": null,
+    "value": 569592.0465427235,
+    "last": 360
+   },
+   {
+    "hit": 261,
+    "failed": null,
+    "value": 1530585.0788927767,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 662526.963607557,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 746051.1947970935,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 666334.040322638,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 964724.920039784,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 891563.3113569464,
+    "last": 360
+   },
+   {
+    "hit": 338,
+    "failed": null,
+    "value": 1132603.4096802373,
+    "last": 360
+   },
+   {
+    "hit": 240,
+    "failed": null,
+    "value": 1238006.5899495608,
+    "last": 360
+   },
+   {
+    "hit": 280,
+    "failed": null,
+    "value": 793804.2595531176,
+    "last": 360
+   },
+   {
+    "hit": 316,
+    "failed": null,
+    "value": 1212204.3151148323,
+    "last": 360
+   },
+   {
+    "hit": 355,
+    "failed": null,
+    "value": 1164855.2033866819,
+    "last": 360
+   },
+   {
+    "hit": 338,
+    "failed": null,
+    "value": 1113766.4575390015,
+    "last": 360
+   },
+   {
+    "hit": 308,
+    "failed": null,
+    "value": 1144423.7802368547,
+    "last": 360
+   },
+   {
+    "hit": 317,
+    "failed": null,
+    "value": 1212597.8815713236,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 368911.2197472979,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 934819.5133528052,
+    "last": 360
+   },
+   {
+    "hit": 229,
+    "failed": null,
+    "value": 1773798.013662232,
+    "last": 360
+   },
+   {
+    "hit": 282,
+    "failed": null,
+    "value": 2393319.7622379316,
+    "last": 360
+   },
+   {
+    "hit": 276,
+    "failed": null,
+    "value": 1478731.7166296674,
+    "last": 360
+   },
+   {
+    "hit": 299,
+    "failed": null,
+    "value": 1048083.8649931663,
+    "last": 360
+   },
+   {
+    "hit": 334,
+    "failed": null,
+    "value": 1411161.7468945044,
+    "last": 360
+   },
+   {
+    "hit": 350,
+    "failed": null,
+    "value": 1292648.624232392,
+    "last": 360
+   },
+   {
+    "hit": 264,
+    "failed": null,
+    "value": 2848507.076723791,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 632670.5672409631,
+    "last": 360
+   },
+   {
+    "hit": 271,
+    "failed": null,
+    "value": 1825039.514354377,
+    "last": 360
+   },
+   {
+    "hit": 293,
+    "failed": null,
+    "value": 1518484.4263683937,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 604926.9812120536,
+    "last": 360
+   },
+   {
+    "hit": 356,
+    "failed": null,
+    "value": 1047481.4773649689,
+    "last": 360
+   },
+   {
+    "hit": 224,
+    "failed": null,
+    "value": 3253912.8023193004,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 602557.6590063516,
+    "last": 360
+   },
+   {
+    "hit": 285,
+    "failed": null,
+    "value": 1191463.312384632,
+    "last": 360
+   },
+   {
+    "hit": 320,
+    "failed": null,
+    "value": 727922.6486732153,
+    "last": 360
+   },
+   {
+    "hit": 337,
+    "failed": null,
+    "value": 1234302.0193910806,
+    "last": 360
+   },
+   {
+    "hit": 337,
+    "failed": null,
+    "value": 1378463.5999409647,
+    "last": 360
+   },
+   {
+    "hit": 359,
+    "failed": null,
+    "value": 1037776.3754229196,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 682977.7607379027,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 417300.0020628522,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 880772.1615662797,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 337852.8473104888,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 548121.2734489552,
+    "last": 360
+   },
+   {
+    "hit": 305,
+    "failed": null,
+    "value": 1422613.239171579,
+    "last": 360
+   },
+   {
+    "hit": 273,
+    "failed": null,
+    "value": 1248059.4694416765,
+    "last": 360
+   },
+   {
+    "hit": 306,
+    "failed": null,
+    "value": 1948411.4093165912,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 470874.79644219915,
+    "last": 360
+   },
+   {
+    "hit": 349,
+    "failed": null,
+    "value": 1122396.78135893,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 460878.97443558625,
+    "last": 360
+   },
+   {
+    "hit": 251,
+    "failed": null,
+    "value": 1089619.501050993,
+    "last": 360
+   },
+   {
+    "hit": 318,
+    "failed": null,
+    "value": 1600831.3122005437,
+    "last": 360
+   },
+   {
+    "hit": 320,
+    "failed": null,
+    "value": 1729279.2557329722,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 789350.5391891428,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 737263.9350006093,
+    "last": 360
+   },
+   {
+    "hit": 202,
+    "failed": null,
+    "value": 2931540.7243203106,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 446007.482866914,
+    "last": 360
+   },
+   {
+    "hit": 313,
+    "failed": null,
+    "value": 1535959.701454739,
+    "last": 360
+   },
+   {
+    "hit": 300,
+    "failed": null,
+    "value": 1139114.8591690022,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 881064.3337475862,
+    "last": 360
+   },
+   {
+    "hit": 249,
+    "failed": null,
+    "value": 2583055.977053505,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 342833.837191732,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 717812.0717954081,
+    "last": 360
+   },
+   {
+    "hit": 273,
+    "failed": null,
+    "value": 778856.3022837421,
+    "last": 360
+   },
+   {
+    "hit": 274,
+    "failed": null,
+    "value": 3346196.4996245448,
+    "last": 360
+   },
+   {
+    "hit": 342,
+    "failed": null,
+    "value": 1359280.7783041217,
+    "last": 360
+   },
+   {
+    "hit": 259,
+    "failed": null,
+    "value": 1097169.0647019967,
+    "last": 360
+   },
+   {
+    "hit": 335,
+    "failed": null,
+    "value": 813319.9342000014,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 501651.9783046461,
+    "last": 360
+   },
+   {
+    "hit": 325,
+    "failed": null,
+    "value": 1126738.2523215634,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 750113.102190332,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 251154.91652271306,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 789629.6913722624,
+    "last": 360
+   },
+   {
+    "hit": 256,
+    "failed": null,
+    "value": 1513593.1307771532,
+    "last": 360
+   },
+   {
+    "hit": 286,
+    "failed": null,
+    "value": 1119640.8024518525,
+    "last": 360
+   },
+   {
+    "hit": 322,
+    "failed": null,
+    "value": 803896.4529179431,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 482743.81670648797,
+    "last": 360
+   },
+   {
+    "hit": 261,
+    "failed": null,
+    "value": 2448666.569603573,
+    "last": 360
+   },
+   {
+    "hit": 300,
+    "failed": null,
+    "value": 1283064.0861163158,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 740652.0055440433,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 746225.4133600491,
+    "last": 360
+   },
+   {
+    "hit": 322,
+    "failed": null,
+    "value": 1119120.3156048,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 825031.1434935709,
+    "last": 360
+   },
+   {
+    "hit": 263,
+    "failed": null,
+    "value": 939583.2045184107,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 910692.4869927262,
+    "last": 360
+   },
+   {
+    "hit": 325,
+    "failed": null,
+    "value": 988567.4206958675,
+    "last": 360
+   },
+   {
+    "hit": 282,
+    "failed": null,
+    "value": 1833275.3276733172,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 621239.2632879602,
+    "last": 360
+   },
+   {
+    "hit": 255,
+    "failed": null,
+    "value": 1229988.532117785,
+    "last": 360
+   },
+   {
+    "hit": 357,
+    "failed": null,
+    "value": 915866.066331935,
+    "last": 360
+   },
+   {
+    "hit": 268,
+    "failed": null,
+    "value": 1113145.0245470565,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 522155.4983157414,
+    "last": 360
+   },
+   {
+    "hit": 277,
+    "failed": null,
+    "value": 816855.2615793957,
+    "last": 360
+   },
+   {
+    "hit": 190,
+    "failed": null,
+    "value": 6167724.085917635,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 461598.67319527187,
+    "last": 360
+   },
+   {
+    "hit": 238,
+    "failed": null,
+    "value": 1536013.9580442568,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 805906.7631449735,
+    "last": 360
+   },
+   {
+    "hit": 242,
+    "failed": null,
+    "value": 1295219.0572903932,
+    "last": 360
+   },
+   {
+    "hit": 268,
+    "failed": null,
+    "value": 3453104.4260528227,
+    "last": 360
+   },
+   {
+    "hit": 221,
+    "failed": null,
+    "value": 1281342.0448552913,
+    "last": 360
+   },
+   {
+    "hit": 326,
+    "failed": null,
+    "value": 1432835.8007119617,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 506742.97429152764,
+    "last": 360
+   },
+   {
+    "hit": 159,
+    "failed": null,
+    "value": 1171711.096805266,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 896587.1996691631,
+    "last": 360
+   },
+   {
+    "hit": 275,
+    "failed": null,
+    "value": 2160612.0696362075,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 720802.0072261132,
+    "last": 360
+   },
+   {
+    "hit": 340,
+    "failed": null,
+    "value": 1043435.7762889029,
+    "last": 360
+   },
+   {
+    "hit": 233,
+    "failed": null,
+    "value": 3060686.3112358935,
+    "last": 360
+   },
+   {
+    "hit": 355,
+    "failed": null,
+    "value": 1068900.867814176,
+    "last": 360
+   },
+   {
+    "hit": 276,
+    "failed": null,
+    "value": 1243336.6368393132,
+    "last": 360
+   },
+   {
+    "hit": 288,
+    "failed": null,
+    "value": 924398.4820469067,
+    "last": 360
+   },
+   {
+    "hit": 209,
+    "failed": null,
+    "value": 3352170.342633255,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 452527.20244424354,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 744019.1502323723,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 961734.5588470319,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 921440.9244434359,
+    "last": 360
+   },
+   {
+    "hit": 331,
+    "failed": null,
+    "value": 1023578.4358048318,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 860555.71549773,
+    "last": 360
+   },
+   {
+    "hit": 322,
+    "failed": null,
+    "value": 893584.2265598413,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 522031.32116054837,
+    "last": 360
+   },
+   {
+    "hit": 323,
+    "failed": null,
+    "value": 1237921.8265610668,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 798299.1652274765,
+    "last": 360
+   },
+   {
+    "hit": 302,
+    "failed": null,
+    "value": 1121016.4772388083,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 764987.4824859812,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 338148.366813837,
+    "last": 360
+   },
+   {
+    "hit": 258,
+    "failed": null,
+    "value": 1239387.594949302,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 595723.0982679732,
+    "last": 360
+   },
+   {
+    "hit": 348,
+    "failed": null,
+    "value": 1142030.4948843606,
+    "last": 360
+   },
+   {
+    "hit": 249,
+    "failed": null,
+    "value": 1147885.8030611828,
+    "last": 360
+   },
+   {
+    "hit": 230,
+    "failed": null,
+    "value": 1823377.4513186968,
+    "last": 360
+   },
+   {
+    "hit": 214,
+    "failed": null,
+    "value": 5589800.679169804,
+    "last": 360
+   },
+   {
+    "hit": 241,
+    "failed": null,
+    "value": 2596595.488144262,
+    "last": 360
+   },
+   {
+    "hit": 247,
+    "failed": null,
+    "value": 348703.7980330494,
+    "last": 360
+   },
+   {
+    "hit": 238,
+    "failed": null,
+    "value": 941369.3333125325,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 479549.39360756887,
+    "last": 360
+   },
+   {
+    "hit": 299,
+    "failed": null,
+    "value": 2037857.5847502402,
+    "last": 360
+   },
+   {
+    "hit": 304,
+    "failed": null,
+    "value": 1395640.1358623689,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 554979.6847951098,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 629264.7399823137,
+    "last": 360
+   },
+   {
+    "hit": 282,
+    "failed": null,
+    "value": 1214758.2442615365,
+    "last": 360
+   },
+   {
+    "hit": 191,
+    "failed": null,
+    "value": 3237193.2673109914,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 528581.0960521104,
+    "last": 360
+   },
+   {
+    "hit": 283,
+    "failed": null,
+    "value": 1173095.3004058157,
+    "last": 360
+   },
+   {
+    "hit": 317,
+    "failed": null,
+    "value": 1080090.8397862643,
+    "last": 360
+   },
+   {
+    "hit": 314,
+    "failed": null,
+    "value": 1692507.474925431,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 790817.8475381022,
+    "last": 360
+   },
+   {
+    "hit": 300,
+    "failed": null,
+    "value": 1583090.644646627,
+    "last": 360
+   },
+   {
+    "hit": 244,
+    "failed": null,
+    "value": 2215680.9675827073,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 413594.63359151507,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 884787.0771330819,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 794028.1392298854,
+    "last": 360
+   },
+   {
+    "hit": 247,
+    "failed": null,
+    "value": 2000477.9532695534,
+    "last": 360
+   },
+   {
+    "hit": 208,
+    "failed": null,
+    "value": 1612013.4887632527,
+    "last": 360
+   },
+   {
+    "hit": 300,
+    "failed": null,
+    "value": 1049834.0883210048,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 474889.56312100915,
+    "last": 360
+   },
+   {
+    "hit": 314,
+    "failed": null,
+    "value": 1442336.433934762,
+    "last": 360
+   },
+   {
+    "hit": 232,
+    "failed": null,
+    "value": 1471942.6820045495,
+    "last": 360
+   },
+   {
+    "hit": 320,
+    "failed": null,
+    "value": 802814.4327670175,
+    "last": 360
+   },
+   {
+    "hit": 271,
+    "failed": null,
+    "value": 885706.0540149037,
+    "last": 360
+   },
+   {
+    "hit": 294,
+    "failed": null,
+    "value": 2303314.4333043573,
+    "last": 360
+   },
+   {
+    "hit": 302,
+    "failed": null,
+    "value": 1167891.3889900146,
+    "last": 360
+   },
+   {
+    "hit": 273,
+    "failed": null,
+    "value": 779884.7981092205,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 452237.7219141407,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 963254.3869429145,
+    "last": 360
+   },
+   {
+    "hit": 266,
+    "failed": null,
+    "value": 2718358.2464389303,
+    "last": 360
+   },
+   {
+    "hit": 237,
+    "failed": null,
+    "value": 2407457.692846799,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 549644.3195179873,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 641174.9115489505,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 657898.9339916513,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 358243.8236214801,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 887369.4773439156,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 481355.8743937699,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 725464.7094946412,
+    "last": 360
+   },
+   {
+    "hit": 242,
+    "failed": null,
+    "value": 1756355.354879783,
+    "last": 360
+   },
+   {
+    "hit": 189,
+    "failed": null,
+    "value": 4784582.415416129,
+    "last": 360
+   },
+   {
+    "hit": 308,
+    "failed": null,
+    "value": 1619336.4798488175,
+    "last": 360
+   },
+   {
+    "hit": 246,
+    "failed": null,
+    "value": 2205198.17221497,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 769540.0399962766,
+    "last": 360
+   },
+   {
+    "hit": 309,
+    "failed": null,
+    "value": 1179478.178655729,
+    "last": 360
+   },
+   {
+    "hit": 305,
+    "failed": null,
+    "value": 2900878.410203781,
+    "last": 360
+   },
+   {
+    "hit": 346,
+    "failed": null,
+    "value": 1388729.8102026947,
+    "last": 360
+   },
+   {
+    "hit": 232,
+    "failed": null,
+    "value": 1219086.8989915987,
+    "last": 360
+   },
+   {
+    "hit": 258,
+    "failed": null,
+    "value": 1565870.884633173,
+    "last": 360
+   },
+   {
+    "hit": 289,
+    "failed": null,
+    "value": 1142952.1833102847,
+    "last": 360
+   },
+   {
+    "hit": 284,
+    "failed": null,
+    "value": 1178833.8998183187,
+    "last": 360
+   },
+   {
+    "hit": 341,
+    "failed": null,
+    "value": 1031686.0060823589,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 528077.1709338035,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 481515.7067203159,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 646121.6261428494,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 659119.9320009364,
+    "last": 360
+   },
+   {
+    "hit": 207,
+    "failed": null,
+    "value": 1188260.7076584976,
+    "last": 360
+   },
+   {
+    "hit": 301,
+    "failed": null,
+    "value": 1347775.3527416014,
+    "last": 360
+   },
+   {
+    "hit": 330,
+    "failed": null,
+    "value": 1361545.808989475,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 601911.958454927,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 467399.6991303674,
+    "last": 360
+   },
+   {
+    "hit": 250,
+    "failed": null,
+    "value": 2231620.4675569576,
+    "last": 360
+   },
+   {
+    "hit": 277,
+    "failed": null,
+    "value": 3000289.8542807414,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 635020.0631249562,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 689921.6079153806,
+    "last": 360
+   },
+   {
+    "hit": 222,
+    "failed": null,
+    "value": 2249043.446836438,
+    "last": 360
+   },
+   {
+    "hit": 267,
+    "failed": null,
+    "value": 2563842.1474462273,
+    "last": 360
+   },
+   {
+    "hit": 319,
+    "failed": null,
+    "value": 989335.3761925569,
+    "last": 360
+   },
+   {
+    "hit": 251,
+    "failed": null,
+    "value": 1992583.8321456264,
+    "last": 360
+   },
+   {
+    "hit": 231,
+    "failed": null,
+    "value": 3941103.151933011,
+    "last": 360
+   },
+   {
+    "hit": 299,
+    "failed": null,
+    "value": 1611917.0666390732,
+    "last": 360
+   },
+   {
+    "hit": 235,
+    "failed": null,
+    "value": 1750989.04253902,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 771733.636412347,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 781489.3325333758,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 479602.5846925847,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 813197.4806281764,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 450917.00648674753,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 611369.0912758403,
+    "last": 360
+   },
+   {
+    "hit": 345,
+    "failed": null,
+    "value": 1073026.853625148,
+    "last": 360
+   },
+   {
+    "hit": 321,
+    "failed": null,
+    "value": 1226692.6740055205,
+    "last": 360
+   },
+   {
+    "hit": 343,
+    "failed": null,
+    "value": 1290700.155870064,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 382848.20148175757,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 586595.5386577019,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 510880.5616928504,
+    "last": 360
+   },
+   {
+    "hit": 245,
+    "failed": null,
+    "value": 879119.4184832206,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 621546.8043431878,
+    "last": 360
+   },
+   {
+    "hit": 315,
+    "failed": null,
+    "value": 1052236.2345310075,
+    "last": 360
+   },
+   {
+    "hit": 276,
+    "failed": null,
+    "value": 2046334.7601814969,
+    "last": 360
+   },
+   {
+    "hit": 315,
+    "failed": null,
+    "value": 1592556.1745222772,
+    "last": 360
+   },
+   {
+    "hit": 290,
+    "failed": null,
+    "value": 538192.7651803155,
+    "last": 360
+   },
+   {
+    "hit": 264,
+    "failed": null,
+    "value": 699956.3518842949,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 895014.8334050789,
+    "last": 360
+   },
+   {
+    "hit": 351,
+    "failed": null,
+    "value": 1001739.1667293643,
+    "last": 360
+   },
+   {
+    "hit": 262,
+    "failed": null,
+    "value": 671131.752159522,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 734017.1988813127,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 562563.3180383662,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 531301.7570701991,
+    "last": 360
+   },
+   {
+    "hit": 310,
+    "failed": null,
+    "value": 2083983.1311830182,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 567925.7461336498,
+    "last": 360
+   },
+   {
+    "hit": 257,
+    "failed": null,
+    "value": 2345487.5233285045,
+    "last": 360
+   },
+   {
+    "hit": 206,
+    "failed": null,
+    "value": 1796913.2555483866,
+    "last": 360
+   },
+   {
+    "hit": 317,
+    "failed": null,
+    "value": 983972.7795918982,
+    "last": 360
+   },
+   {
+    "hit": 330,
+    "failed": null,
+    "value": 1341314.8582479395,
+    "last": 360
+   },
+   {
+    "hit": 336,
+    "failed": null,
+    "value": 1216504.9130158254,
+    "last": 360
+   },
+   {
+    "hit": 302,
+    "failed": null,
+    "value": 1583751.2446407832,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 746218.7755612466,
+    "last": 360
+   },
+   {
+    "hit": 264,
+    "failed": null,
+    "value": 1105826.5403946585,
+    "last": 360
+   },
+   {
+    "hit": 306,
+    "failed": null,
+    "value": 1298616.4098215706,
+    "last": 360
+   },
+   {
+    "hit": 333,
+    "failed": null,
+    "value": 1045650.9391573814,
+    "last": 360
+   },
+   {
+    "hit": 157,
+    "failed": null,
+    "value": 1136107.8923201454,
+    "last": 360
+   },
+   {
+    "hit": 243,
+    "failed": null,
+    "value": 1569587.5051737835,
+    "last": 360
+   },
+   {
+    "hit": 308,
+    "failed": null,
+    "value": 2869111.867793161,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 293600.91602658574,
+    "last": 360
+   },
+   {
+    "hit": 270,
+    "failed": null,
+    "value": 1917386.206641627,
+    "last": 360
+   },
+   {
+    "hit": 223,
+    "failed": null,
+    "value": 962482.1270139822,
+    "last": 360
+   },
+   {
+    "hit": 220,
+    "failed": null,
+    "value": 3880709.508744588,
+    "last": 360
+   },
+   {
+    "hit": 328,
+    "failed": null,
+    "value": 1352676.4993709063,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 524295.6853864169,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 716159.549960089,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 567969.4536431024,
+    "last": 360
+   },
+   {
+    "hit": 285,
+    "failed": null,
+    "value": 1732549.684178171,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 597800.7719906773,
+    "last": 360
+   },
+   {
+    "hit": 210,
+    "failed": null,
+    "value": 1198319.9104159689,
+    "last": 360
+   },
+   {
+    "hit": 324,
+    "failed": null,
+    "value": 1604763.3810001563,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 912740.5353438775,
+    "last": 360
+   },
+   {
+    "hit": 227,
+    "failed": null,
+    "value": 676841.0425761763,
+    "last": 360
+   },
+   {
+    "hit": 213,
+    "failed": null,
+    "value": 2050135.1873361105,
+    "last": 360
+   },
+   {
+    "hit": 341,
+    "failed": null,
+    "value": 1255979.6307194675,
+    "last": 360
+   },
+   {
+    "hit": 329,
+    "failed": null,
+    "value": 1283499.6465564666,
+    "last": 360
+   },
+   {
+    "hit": 249,
+    "failed": null,
+    "value": 2948850.798982683,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 716938.5994054677,
+    "last": 360
+   },
+   {
+    "hit": 305,
+    "failed": null,
+    "value": 1087705.7734693675,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 753381.3417549921,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 920747.7866710915,
+    "last": 360
+   },
+   {
+    "hit": 298,
+    "failed": null,
+    "value": 1169579.8121565252,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 540996.2361490037,
+    "last": 360
+   },
+   {
+    "hit": 345,
+    "failed": null,
+    "value": 1238671.745599383,
+    "last": 360
+   },
+   {
+    "hit": 314,
+    "failed": null,
+    "value": 1063229.9496839426,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 696621.2262772904,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 669663.8839061762,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 308518.29917093075,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 893647.6573063713,
+    "last": 360
+   },
+   {
+    "hit": 267,
+    "failed": null,
+    "value": 1467822.1155587349,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 578112.6147403067,
+    "last": 360
+   },
+   {
+    "hit": 263,
+    "failed": null,
+    "value": 1399330.8133948718,
+    "last": 360
+   },
+   {
+    "hit": 350,
+    "failed": null,
+    "value": 891797.674893674,
+    "last": 360
+   },
+   {
+    "hit": 324,
+    "failed": null,
+    "value": 1303293.0412534813,
+    "last": 360
+   },
+   {
+    "hit": 311,
+    "failed": null,
+    "value": 1160923.5133255578,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 775797.2328441637,
+    "last": 360
+   },
+   {
+    "hit": 276,
+    "failed": null,
+    "value": 1177894.0118401991,
+    "last": 360
+   },
+   {
+    "hit": 350,
+    "failed": null,
+    "value": 1171297.7341681384,
+    "last": 360
+   },
+   {
+    "hit": 224,
+    "failed": null,
+    "value": 2135100.979416337,
+    "last": 360
+   },
+   {
+    "hit": 358,
+    "failed": null,
+    "value": 1055930.1876758337,
+    "last": 360
+   },
+   {
+    "hit": 195,
+    "failed": null,
+    "value": 1215046.1708445554,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 792332.305972554,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 978238.2476859792,
+    "last": 360
+   },
+   {
+    "hit": 339,
+    "failed": null,
+    "value": 1259140.1793767603,
+    "last": 360
+   },
+   {
+    "hit": 291,
+    "failed": null,
+    "value": 1862389.4313823737,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 419238.97644348483,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 817887.2771935328,
+    "last": 360
+   },
+   {
+    "hit": 294,
+    "failed": null,
+    "value": 1889301.7646693203,
+    "last": 360
+   },
+   {
+    "hit": 275,
+    "failed": null,
+    "value": 1242284.1735829895,
+    "last": 360
+   },
+   {
+    "hit": 314,
+    "failed": null,
+    "value": 2156990.2020645393,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 399844.70422943734,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 590938.260605417,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 796168.044708092,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 447807.77895280125,
+    "last": 360
+   },
+   {
+    "hit": 360,
+    "failed": null,
+    "value": 1000997.8855616362,
+    "last": 360
+   },
+   {
+    "hit": 233,
+    "failed": null,
+    "value": 4752333.600633571,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 437066.9278072692,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 710314.7428154533,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 487569.7129502071,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 683525.086891085,
+    "last": 360
+   },
+   {
+    "hit": 284,
+    "failed": null,
+    "value": 866661.3756166766,
+    "last": 360
+   },
+   {
+    "hit": 239,
+    "failed": null,
+    "value": 1644186.8436241795,
+    "last": 360
+   },
+   {
+    "hit": 291,
+    "failed": null,
+    "value": 1413798.3259314694,
+    "last": 360
+   },
+   {
+    "hit": 308,
+    "failed": null,
+    "value": 853481.4272418257,
+    "last": 360
+   },
+   {
+    "hit": 252,
+    "failed": null,
+    "value": 1441340.1530711893,
+    "last": 360
+   },
+   {
+    "hit": 237,
+    "failed": null,
+    "value": 1622177.995078627,
+    "last": 360
+   },
+   {
+    "hit": 298,
+    "failed": null,
+    "value": 1321088.3910076523,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 345596.0113949291,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 817864.7558733355,
+    "last": 360
+   },
+   {
+    "hit": 282,
+    "failed": null,
+    "value": 1588271.0427326555,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 670107.4348995767,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 672742.7885231875,
+    "last": 360
+   },
+   {
+    "hit": 276,
+    "failed": null,
+    "value": 1163972.838135416,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 778843.0448199024,
+    "last": 360
+   },
+   {
+    "hit": 239,
+    "failed": null,
+    "value": 1483268.1174802291,
+    "last": 360
+   },
+   {
+    "hit": 353,
+    "failed": null,
+    "value": 1082311.3358967917,
+    "last": 360
+   },
+   {
+    "hit": 261,
+    "failed": null,
+    "value": 2596211.0299614975,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 729123.9933805927,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 661858.518705744,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 623439.2256960734,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 738470.9807152518,
+    "last": 360
+   },
+   {
+    "hit": 217,
+    "failed": null,
+    "value": 2027322.3294482848,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 656689.0692261962,
+    "last": 360
+   },
+   {
+    "hit": 289,
+    "failed": null,
+    "value": 903368.683133497,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 663574.6661973967,
+    "last": 360
+   },
+   {
+    "hit": 333,
+    "failed": null,
+    "value": 939351.9313420543,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 620915.9538992563,
+    "last": 360
+   },
+   {
+    "hit": 347,
+    "failed": null,
+    "value": 1057143.0094951596,
+    "last": 360
+   },
+   {
+    "hit": 230,
+    "failed": null,
+    "value": 1676154.4891945655,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 566491.6553671409,
+    "last": 360
+   },
+   {
+    "hit": 275,
+    "failed": null,
+    "value": 1102174.3680478341,
+    "last": 360
+   },
+   {
+    "hit": 216,
+    "failed": null,
+    "value": 2184675.4638331444,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 532585.1385063996,
+    "last": 360
+   },
+   {
+    "hit": 247,
+    "failed": null,
+    "value": 2027687.695081546,
+    "last": 360
+   },
+   {
+    "hit": 358,
+    "failed": null,
+    "value": 984410.6406579555,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 777921.6709985433,
+    "last": 360
+   },
+   {
+    "hit": 230,
+    "failed": null,
+    "value": 1781123.5998218788,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 666531.8302407088,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 852624.785404231,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 451423.8083678531,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 915542.341221624,
+    "last": 360
+   },
+   {
+    "hit": 315,
+    "failed": null,
+    "value": 1299892.3595162993,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 339710.891796447,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 512844.58305744815,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 864093.3416904368,
+    "last": 360
+   },
+   {
+    "hit": 320,
+    "failed": null,
+    "value": 1060993.271920446,
+    "last": 360
+   },
+   {
+    "hit": 291,
+    "failed": null,
+    "value": 1636833.5022785927,
+    "last": 360
+   },
+   {
+    "hit": 202,
+    "failed": null,
+    "value": 1365551.6426944535,
+    "last": 360
+   },
+   {
+    "hit": 227,
+    "failed": null,
+    "value": 2669794.6939367396,
+    "last": 360
+   },
+   {
+    "hit": 267,
+    "failed": null,
+    "value": 2271035.030626809,
+    "last": 360
+   },
+   {
+    "hit": 235,
+    "failed": null,
+    "value": 1300066.5352192125,
+    "last": 360
+   },
+   {
+    "hit": 320,
+    "failed": null,
+    "value": 1049287.3149244767,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 609879.9296929312,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 591660.2106959829,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 632207.6051980346,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 647757.1409675247,
+    "last": 360
+   },
+   {
+    "hit": 253,
+    "failed": null,
+    "value": 1469551.0575180822,
+    "last": 360
+   },
+   {
+    "hit": 287,
+    "failed": null,
+    "value": 796994.44555128,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 593504.1692934965,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 605242.9503018152,
+    "last": 360
+   },
+   {
+    "hit": 282,
+    "failed": null,
+    "value": 1090001.3863061685,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 529548.9395095219,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 716462.6935335756,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 415281.53454639536,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 728724.7554319897,
+    "last": 360
+   },
+   {
+    "hit": 324,
+    "failed": null,
+    "value": 925693.5149208755,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 689771.8212426897,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 521634.5699957408,
+    "last": 360
+   },
+   {
+    "hit": 285,
+    "failed": null,
+    "value": 2041146.8863136093,
+    "last": 360
+   },
+   {
+    "hit": 319,
+    "failed": null,
+    "value": 850916.5576341815,
+    "last": 360
+   },
+   {
+    "hit": 322,
+    "failed": null,
+    "value": 949438.3536734722,
+    "last": 360
+   },
+   {
+    "hit": 300,
+    "failed": null,
+    "value": 1705593.4609762973,
+    "last": 360
+   },
+   {
+    "hit": 287,
+    "failed": null,
+    "value": 2296295.8187942854,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 847499.394278388,
+    "last": 360
+   },
+   {
+    "hit": 320,
+    "failed": null,
+    "value": 1455609.3334449094,
+    "last": 360
+   },
+   {
+    "hit": 264,
+    "failed": null,
+    "value": 2611986.299559898,
+    "last": 360
+   },
+   {
+    "hit": 191,
+    "failed": null,
+    "value": 888642.1787941166,
+    "last": 360
+   },
+   {
+    "hit": 277,
+    "failed": null,
+    "value": 2708223.825710674,
+    "last": 360
+   },
+   {
+    "hit": 246,
+    "failed": null,
+    "value": 2798442.875606058,
+    "last": 360
+   },
+   {
+    "hit": 282,
+    "failed": null,
+    "value": 2368738.84682482,
+    "last": 360
+   },
+   {
+    "hit": 286,
+    "failed": null,
+    "value": 1327743.4047723967,
+    "last": 360
+   },
+   {
+    "hit": 261,
+    "failed": null,
+    "value": 1311342.4340000306,
+    "last": 360
+   },
+   {
+    "hit": 307,
+    "failed": null,
+    "value": 2089915.1513468137,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 602462.2515721733,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 608256.0497361029,
+    "last": 360
+   },
+   {
+    "hit": 313,
+    "failed": null,
+    "value": 1471177.0876572835,
+    "last": 360
+   },
+   {
+    "hit": 241,
+    "failed": null,
+    "value": 1417425.6499813844,
+    "last": 360
+   },
+   {
+    "hit": 348,
+    "failed": null,
+    "value": 990803.923102467,
+    "last": 360
+   },
+   {
+    "hit": 236,
+    "failed": null,
+    "value": 1584736.297671199,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 762419.5175723156,
+    "last": 360
+   },
+   {
+    "hit": 204,
+    "failed": null,
+    "value": 1800077.3258925406,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 468240.7666419098,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 495293.85561623226,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 414963.76154265774,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 928990.3511901777,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 481475.7396044382,
+    "last": 360
+   },
+   {
+    "hit": 332,
+    "failed": null,
+    "value": 1021150.1778226418,
+    "last": 360
+   },
+   {
+    "hit": 346,
+    "failed": null,
+    "value": 1222002.6619463877,
+    "last": 360
+   },
+   {
+    "hit": 224,
+    "failed": null,
+    "value": 2018182.835326132,
+    "last": 360
+   },
+   {
+    "hit": 298,
+    "failed": null,
+    "value": 2231353.6623937413,
+    "last": 360
+   },
+   {
+    "hit": 354,
+    "failed": null,
+    "value": 974892.0664956507,
+    "last": 360
+   },
+   {
+    "hit": 314,
+    "failed": null,
+    "value": 746001.2611917704,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 756814.3090606115,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 615178.9627719816,
+    "last": 360
+   },
+   {
+    "hit": 276,
+    "failed": null,
+    "value": 2720163.841405445,
+    "last": 360
+   },
+   {
+    "hit": 310,
+    "failed": null,
+    "value": 1385698.1475905597,
+    "last": 360
+   },
+   {
+    "hit": 289,
+    "failed": null,
+    "value": 944162.9536962693,
+    "last": 360
+   },
+   {
+    "hit": 212,
+    "failed": null,
+    "value": 2634462.814189296,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 502439.70440684876,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 930398.1948656382,
+    "last": 360
+   },
+   {
+    "hit": 270,
+    "failed": null,
+    "value": 1047184.9702752728,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 790895.4300216065,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 409236.93378212187,
+    "last": 360
+   },
+   {
+    "hit": 229,
+    "failed": null,
+    "value": 2144605.518401847,
+    "last": 360
+   },
+   {
+    "hit": 255,
+    "failed": null,
+    "value": 1232015.4733511177,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 680012.4002747065,
+    "last": 360
+   },
+   {
+    "hit": 290,
+    "failed": null,
+    "value": 1859238.318239158,
+    "last": 360
+   },
+   {
+    "hit": 278,
+    "failed": null,
+    "value": 1756838.9078946866,
+    "last": 360
+   },
+   {
+    "hit": 343,
+    "failed": null,
+    "value": 861377.3502582421,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 627635.9406803005,
+    "last": 360
+   },
+   {
+    "hit": 325,
+    "failed": null,
+    "value": 1655696.4003998959,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 827945.9300596826,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 585620.0087905747,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 850348.6649097303,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 683927.6634073361,
+    "last": 360
+   },
+   {
+    "hit": 326,
+    "failed": null,
+    "value": 888352.050813589,
+    "last": 360
+   },
+   {
+    "hit": 272,
+    "failed": null,
+    "value": 1994638.152819192,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 734349.9054125453,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 552880.8126814264,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 859562.1224434354,
+    "last": 360
+   },
+   {
+    "hit": 326,
+    "failed": null,
+    "value": 1595929.4792138168,
+    "last": 360
+   },
+   {
+    "hit": 327,
+    "failed": null,
+    "value": 1219125.4419306086,
+    "last": 360
+   },
+   {
+    "hit": 336,
+    "failed": null,
+    "value": 1287289.748651576,
+    "last": 360
+   },
+   {
+    "hit": 261,
+    "failed": null,
+    "value": 1592930.8288675756,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 421613.4825018889,
+    "last": 360
+   },
+   {
+    "hit": 290,
+    "failed": null,
+    "value": 1241040.2735965645,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 537503.8108461857,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 511870.55332385143,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 824774.5509768418,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 689609.10861289,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 713761.8944253493,
+    "last": 360
+   },
+   {
+    "hit": 212,
+    "failed": null,
+    "value": 3374013.5916313585,
+    "last": 360
+   },
+   {
+    "hit": 245,
+    "failed": null,
+    "value": 1571914.1999963946,
+    "last": 360
+   },
+   {
+    "hit": 349,
+    "failed": null,
+    "value": 700890.3343797252,
+    "last": 360
+   },
+   {
+    "hit": 264,
+    "failed": null,
+    "value": 1385730.4649160537,
+    "last": 360
+   },
+   {
+    "hit": 234,
+    "failed": null,
+    "value": 2509616.893493524,
+    "last": 360
+   },
+   {
+    "hit": 270,
+    "failed": null,
+    "value": 1106986.5959978297,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 820669.6608861536,
+    "last": 360
+   },
+   {
+    "hit": 182,
+    "failed": null,
+    "value": 2166642.184193868,
+    "last": 360
+   },
+   {
+    "hit": 336,
+    "failed": null,
+    "value": 1871489.6256280968,
+    "last": 360
+   },
+   {
+    "hit": 246,
+    "failed": null,
+    "value": 2388391.0774037535,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 802460.2004512069,
+    "last": 360
+   },
+   {
+    "hit": 183,
+    "failed": null,
+    "value": 592430.1911141983,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 374919.2057861139,
+    "last": 360
+   },
+   {
+    "hit": 310,
+    "failed": null,
+    "value": 973496.8321330459,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 604885.7442222594,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 847636.0042627238,
+    "last": 360
+   },
+   {
+    "hit": 221,
+    "failed": null,
+    "value": 2925640.680320086,
+    "last": 360
+   },
+   {
+    "hit": 338,
+    "failed": null,
+    "value": 923182.4195550763,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 438289.8226632982,
+    "last": 360
+   },
+   {
+    "hit": 314,
+    "failed": null,
+    "value": 1245284.0993193986,
+    "last": 360
+   },
+   {
+    "hit": 336,
+    "failed": null,
+    "value": 843298.7611154759,
+    "last": 360
+   },
+   {
+    "hit": 218,
+    "failed": null,
+    "value": 1703709.8367669906,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 721259.5515955499,
+    "last": 360
+   },
+   {
+    "hit": 293,
+    "failed": null,
+    "value": 1368101.1713819974,
+    "last": 360
+   },
+   {
+    "hit": 220,
+    "failed": null,
+    "value": 1265892.6488668208,
+    "last": 360
+   },
+   {
+    "hit": 276,
+    "failed": null,
+    "value": 1217663.1841021331,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 873837.0670322868,
+    "last": 360
+   },
+   {
+    "hit": 328,
+    "failed": null,
+    "value": 1405798.7778656634,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 727207.8390374365,
+    "last": 360
+   },
+   {
+    "hit": 252,
+    "failed": null,
+    "value": 1400883.8673864617,
+    "last": 360
+   },
+   {
+    "hit": 333,
+    "failed": null,
+    "value": 1586053.2497524014,
+    "last": 360
+   },
+   {
+    "hit": 303,
+    "failed": null,
+    "value": 996159.6965412259,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 544317.4942211113,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 793169.3632176785,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 462961.35846602335,
+    "last": 360
+   },
+   {
+    "hit": 293,
+    "failed": null,
+    "value": 1199020.9841869364,
+    "last": 360
+   },
+   {
+    "hit": 291,
+    "failed": null,
+    "value": 781159.9177048238,
+    "last": 360
+   },
+   {
+    "hit": 226,
+    "failed": null,
+    "value": 3078478.171126424,
+    "last": 360
+   },
+   {
+    "hit": 353,
+    "failed": null,
+    "value": 944355.100115684,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 713708.720138338,
+    "last": 360
+   },
+   {
+    "hit": 340,
+    "failed": null,
+    "value": 1550546.2608739075,
+    "last": 360
+   },
+   {
+    "hit": 229,
+    "failed": null,
+    "value": 1814180.6502642813,
+    "last": 360
+   },
+   {
+    "hit": 263,
+    "failed": null,
+    "value": 1423490.3476666932,
+    "last": 360
+   },
+   {
+    "hit": 299,
+    "failed": null,
+    "value": 1377270.0134417366,
+    "last": 360
+   },
+   {
+    "hit": 238,
+    "failed": null,
+    "value": 2136943.5781854866,
+    "last": 360
+   },
+   {
+    "hit": 195,
+    "failed": null,
+    "value": 2329494.219979375,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 307934.11237911537,
+    "last": 360
+   },
+   {
+    "hit": 241,
+    "failed": null,
+    "value": 1705343.635286266,
+    "last": 360
+   },
+   {
+    "hit": 329,
+    "failed": null,
+    "value": 1067272.2509689531,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 513935.34315165307,
+    "last": 360
+   },
+   {
+    "hit": 301,
+    "failed": null,
+    "value": 1027618.5392497783,
+    "last": 360
+   },
+   {
+    "hit": 322,
+    "failed": null,
+    "value": 1150916.5088553235,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 695427.2955076809,
+    "last": 360
+   },
+   {
+    "hit": 338,
+    "failed": null,
+    "value": 1654615.2647273669,
+    "last": 360
+   },
+   {
+    "hit": 343,
+    "failed": null,
+    "value": 962997.6353961524,
+    "last": 360
+   },
+   {
+    "hit": 280,
+    "failed": null,
+    "value": 2323794.8413956566,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 229307.9982971339,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 772013.9601881183,
+    "last": 360
+   },
+   {
+    "hit": 339,
+    "failed": null,
+    "value": 1376905.6346728532,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 733204.6111400808,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 500373.8942173691,
+    "last": 360
+   },
+   {
+    "hit": 343,
+    "failed": null,
+    "value": 1141417.6976109853,
+    "last": 360
+   },
+   {
+    "hit": 247,
+    "failed": null,
+    "value": 1455301.045937928,
+    "last": 360
+   },
+   {
+    "hit": 242,
+    "failed": null,
+    "value": 886671.6977637123,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 767919.1600711594,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 384841.6993991987,
+    "last": 360
+   },
+   {
+    "hit": 294,
+    "failed": null,
+    "value": 2050996.696994074,
+    "last": 360
+   },
+   {
+    "hit": 272,
+    "failed": null,
+    "value": 597467.6775557782,
+    "last": 360
+   },
+   {
+    "hit": 301,
+    "failed": null,
+    "value": 1005539.7466164721,
+    "last": 360
+   },
+   {
+    "hit": 293,
+    "failed": null,
+    "value": 1814267.8878951224,
+    "last": 360
+   },
+   {
+    "hit": 350,
+    "failed": null,
+    "value": 1064606.4373556727,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 680314.6218064338,
+    "last": 360
+   },
+   {
+    "hit": 270,
+    "failed": null,
+    "value": 1703450.9534966217,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 288078.7175406169,
+    "last": 360
+   },
+   {
+    "hit": 305,
+    "failed": null,
+    "value": 1943343.876367221,
+    "last": 360
+   },
+   {
+    "hit": 355,
+    "failed": null,
+    "value": 1089179.8864456029,
+    "last": 360
+   },
+   {
+    "hit": 326,
+    "failed": null,
+    "value": 1847743.766204535,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 850300.820964924,
+    "last": 360
+   },
+   {
+    "hit": 255,
+    "failed": null,
+    "value": 1377960.7974642732,
+    "last": 360
+   },
+   {
+    "hit": 317,
+    "failed": null,
+    "value": 1477236.4301021497,
+    "last": 360
+   },
+   {
+    "hit": 255,
+    "failed": null,
+    "value": 1919733.6533387366,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 908770.6856412833,
+    "last": 360
+   },
+   {
+    "hit": 292,
+    "failed": null,
+    "value": 1104180.2729070026,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 819341.6594573224,
+    "last": 360
+   },
+   {
+    "hit": 280,
+    "failed": null,
+    "value": 1194566.0669747603,
+    "last": 360
+   },
+   {
+    "hit": 360,
+    "failed": null,
+    "value": 1001190.243542588,
+    "last": 360
+   },
+   {
+    "hit": 253,
+    "failed": null,
+    "value": 1133250.3978099707,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 362764.260595629,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 745915.1531920402,
+    "last": 360
+   },
+   {
+    "hit": 208,
+    "failed": null,
+    "value": 1579650.8526151914,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 881844.687191507,
+    "last": 360
+   },
+   {
+    "hit": 313,
+    "failed": null,
+    "value": 896862.7484469624,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 845778.1046134637,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 526915.714371221,
+    "last": 360
+   },
+   {
+    "hit": 354,
+    "failed": null,
+    "value": 1007569.9161331765,
+    "last": 360
+   },
+   {
+    "hit": 352,
+    "failed": null,
+    "value": 969919.9698203792,
+    "last": 360
+   },
+   {
+    "hit": 347,
+    "failed": null,
+    "value": 1361549.3731116396,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 416555.25435889093,
+    "last": 360
+   },
+   {
+    "hit": 288,
+    "failed": null,
+    "value": 832896.2545866641,
+    "last": 360
+   },
+   {
+    "hit": 263,
+    "failed": null,
+    "value": 977691.9275724947,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 650936.5685415941,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 645611.1608683039,
+    "last": 360
+   },
+   {
+    "hit": 334,
+    "failed": null,
+    "value": 871353.6956986585,
+    "last": 360
+   },
+   {
+    "hit": 286,
+    "failed": null,
+    "value": 760443.0460456602,
+    "last": 360
+   },
+   {
+    "hit": 355,
+    "failed": null,
+    "value": 938676.3271594562,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 734755.8977382738,
+    "last": 360
+   },
+   {
+    "hit": 259,
+    "failed": null,
+    "value": 2658424.459451743,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 761772.5370967636,
+    "last": 360
+   },
+   {
+    "hit": 280,
+    "failed": null,
+    "value": 1224499.9019474543,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 757349.1721795504,
+    "last": 360
+   },
+   {
+    "hit": 345,
+    "failed": null,
+    "value": 1211744.2392981667,
+    "last": 360
+   },
+   {
+    "hit": 276,
+    "failed": null,
+    "value": 1999137.80794406,
+    "last": 360
+   },
+   {
+    "hit": 228,
+    "failed": null,
+    "value": 4170867.2255030316,
+    "last": 360
+   },
+   {
+    "hit": 316,
+    "failed": null,
+    "value": 1208448.23981153,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 402448.6652604196,
+    "last": 360
+   },
+   {
+    "hit": null,
+    "failed": null,
+    "value": 648749.6721594386,
+    "last": 360
+   }
+  ]
+ }
+}
