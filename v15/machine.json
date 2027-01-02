@@ -1,0 +1,24 @@
+{
+  "A": null,
+  "B": null,
+  "validation_ns": 266306,
+  "model_tokens": 421,
+  "C": {
+    "correct": 8,
+    "errors": 0,
+    "ns": 124691,
+    "correct_per_second": 64158.6000593467
+  },
+  "D": {
+    "correct": 4,
+    "errors": 4,
+    "ns": 129595692318,
+    "correct_per_second": 0.030865223438020294
+  },
+  "E": {
+    "correct": 8,
+    "errors": 0,
+    "ns": 129595958624,
+    "correct_per_second": 0.06173032002649558
+  }
+}
