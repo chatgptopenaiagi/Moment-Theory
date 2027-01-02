@@ -1,0 +1,8 @@
+'V14.anti' does not depend on any axioms
+'V14.orderedCuts' does not depend on any axioms
+'V14.expired' does not depend on any axioms
+'V14.disjoint' does not depend on any axioms
+'V14.supportAfterExpiry' does not depend on any axioms
+'V14.lostParent' does not depend on any axioms
+'V14.falseEarly' does not depend on any axioms
+'V14.reopen' does not depend on any axioms
