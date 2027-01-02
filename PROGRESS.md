@@ -26,3 +26,6 @@ Pe aceste scenarii, MIDE a confirmat în pasul apariției 9/9 episoade noi. Jurn
 ## Misiunea 002 · Portal V13.0
 
 Checkpoint v13.0-pre-portal la 217eb53. Am verificat cele 67 de teste, sumele de control și raportul Lean cu 26 de declarații. Portalul folosește datele existente, fără apeluri neuronale noi. F și E au 51/60 și 19 citiri fiecare. Timpul agregat diferă, iar costul exclusiv al verificării nu poate fi dedus.
+
+## V14.0 · Misiunea 003
+Am verificat V13 la 2b224aa. Protocolul 907b103 precedă implementarea și rulările. La zece citiri impuse H a obținut 198/720 față de 147 pentru B. La 5 ms Lite a depășit H cu 334 față de 279. H14.3 rămâne neconcludentă. H14.5 este un pilot cu numai trei cazuri semantice. H14.6 folosește prețuri simulate. Pentru reluare verificați v14/README.md, sumele de control și analiza offline. Nu relansați cele 36 de apeluri finalizate.

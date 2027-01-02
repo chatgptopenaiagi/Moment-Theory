@@ -16,3 +16,6 @@ Preserved v12.0-evidence at 169fc55. Added interval and tick analysis, 11 Lean d
 ## Mission 002 · V13.0 research portal
 
 Trilingual research guides, static Pages site, original vector illustrations, data-driven dashboard, citation metadata and reproduction guide. Recovery tag v13.0-pre-portal. Scientific inputs unchanged.
+
+## V14.0 · Mission 003 · 2027-01-02
+Recovery tag v14.0-pre-adversarial. Local protocol 907b103. Five dynamic families, controlled read/time/cost trials, balanced Qwen3 semantic controls, Lean cuts and counterexamples, paired analysis and new portal panels. Raw records preserved in v14. No change to earlier research data or licensing.

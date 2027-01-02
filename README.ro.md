@@ -1,6 +1,6 @@
 ![Moment Theory](docs/assets/banner.svg)
 
-# MOMENT THEORY · V13.0
+# MOMENT THEORY · V14.0
 
 Founder and Concept Originator — Mihai-Bogdan Simion
 
@@ -8,9 +8,27 @@ Founder and Concept Originator — Mihai-Bogdan Simion
 
 Studiem cum timpul, resursele și cunoașterea deschid sau închid căile către un obiectiv. MIDE este laboratorul experimental al Teoriei Momentului.
 
-[English](README.md) · [Română](README.ro.md) · [Deutsch](README.de.md) · [Site](https://chatgptopenaiagi.github.io/Moment-Theory/ro.html) · [PDF](v13/brief.pdf) · [V13.0](v13/README.md)
+[English](README.md) · [Română](README.ro.md) · [Deutsch](README.de.md) · [Site](https://chatgptopenaiagi.github.io/Moment-Theory/ro.html) · [PDF](v14/brief.pdf) · [V14.0](v14/README.md)
 
-**67/67 teste · 26 declarații Lean · 480 de decizii simbolice · 160 de răspunsuri neuronale**
+## V14 · Ce buget contează?
+
+Cu exact zece citiri pe sarcină, MIDE a obținut 198/720 față de 147/720 pentru jurnalul cu expirare. La 5 ms pe sarcină, Lite a depășit MIDE cu 334 față de 279. MIDE a lăsat 212 pași neexecutați. Clasamentul depinde de constrângere.
+
+Critica lui Claude privind V13 a motivat controlul consumului. Vechiul jurnal a folosit 3 citiri, MIDE 19. V14 testează 30 de sarcini noi în 11 regimuri. J este referința evaluatorului. Graficul compară afirmațiile corecte, cu zero puncte pentru erori și abțineri.
+
+[V14 · PDF](v14/brief.pdf) · [H14.1–6](v14/PROTOCOL.md) · [A–J](v14/METHOD.md) · [V13 → V14](v14/RECOVERY.md)
+
+![Afirmații corecte / 720 · A–I · 10 / 5 ms](docs/assets/budget-ro.svg)
+
+## Ce a rezistat verificării?
+
+Diferențe medii pe sarcină cu intervale descriptive bootstrap perechi de 95%. H14.1 expirarea a evitat 4,23 [3,90, 4,53] reutilizări greșite. H14.2 MIDE a câștigat 1,70 [1,33, 2,07] afirmații corecte față de B. H14.3 față de C în șase cazuri conflictuale rămâne neconcludentă, 0 [−0,50, 0,50]. H14.4 separă patru situații epistemice prin construcție.
+
+H14.5 Qwen3-4B a obținut 11/18 cu recomandări corecte și 8/18 fără ele. Ambele variante au fost stabile în 5/6 triplete. Doar trei cazuri semantice, alt model decât în V13 și niciun alt consilier. H14.6 a economisit 2,40 [1,67, 3,07] unități sintetice pe sarcină. Economia de muncă umană rămâne necunoscută.
+
+La plafonul de zece, A a obținut 424 corecte cu 256 de erori. H a obținut 221 cu patru erori. Numărarea exclusivă a reușitelor poate favoriza presupunerile expirate. Superioritatea generală rămâne nedemonstrată. Mai jos sunt limitele formale, cele opt verificări Lean și contraexemplele.
+
+[Results](v14/RESULTS.md) · [JSON](v14/summary.json) · [JSONL · 2970](v14/jobs.jsonl) · [JSONL · 36](v14/neural.jsonl) · [F · A · K](v14/MATH.md) · [Lean](v14/Windows.lean) · [Reproduction](v14/README.md) · [Literature](v14/PRIOR.md) · [License options](v14/LICENSING.md)
 
 ## Origini
 
@@ -46,7 +64,9 @@ Separăm realizabilitatea tᵣ, accesul tₐ și confirmarea curentă tₖ. Măs
 
 ![Justificări valide pe pas, 0 → 2 → 1 → 0](docs/assets/revision-ro.svg)
 
-## Laborator experimental
+## V13 · Laborator experimental
+
+**V13 · 67/67 teste · 26 declarații Lean · 480 de decizii simbolice · 160 de răspunsuri neuronale**
 
 Opt strategii au parcurs fiecare zece sarcini de șase pași. O afirmație corectă valorează un punct. Abținerea nu aduce puncte. Separat, Qwen2.5-0.5B-Instruct a primit recomandări și opțiuni în poziții aleatorii. Alegerile sale nu au controlat simularea.
 
@@ -77,7 +97,7 @@ Rezultat neuronal · Toate strategiile au obținut 5/20. Prima literă a apărut
 
 [JSON](v13/scores.json) · [V13.0](v13/ro.md)
 
-## Dovezi și limite
+## V13 · Dovezi și limite
 
 **IMPLEMENTED** — Ferestre temporale și revizuirea dovezilor
 
@@ -99,13 +119,15 @@ Rezultat neuronal · Toate strategiile au obținut 5/20. Prima literă a apărut
 
 V9 este prima sursă păstrată aici. V10 introduce motorul de diagnosticare a imposibilității (MIDE). V11 urmărește reviziile modelului și costurile. V12 separă traseele confirmate de cele plauzibile. V13 asociază dovezile cu episoade.
 
-[V9](01-Origins/V9.0.ro.txt) · [V10](mide/RESULTS.md) · [V11](v11/README.md) · [V12](v12/RESULTS.md) · [V13](v13/README.md) · [Git](CHANGELOG.md)
+[V9](01-Origins/V9.0.ro.txt) · [V10](mide/RESULTS.md) · [V11](v11/README.md) · [V12](v12/RESULTS.md) · [V13](v13/README.md) · [V14](v14/README.md) · [Git](CHANGELOG.md)
 
 ![V9 → V13](docs/assets/history-ro.svg)
 
 ## Reproducere și critică
 
 Rulați din rădăcina depozitului cu Python 3.11+. Validatorul verifică local rezultatele păstrate. Ghidul acoperă cele 67 de teste și Lean 4.14.0 cu Mathlib. Urmează comparații mai exigente și măsurarea costului întreținerii dovezilor.
+
+[V14 · reproduction](v14/README.md)
 
 ~~~sh
 sha256sum -c v13/recovered.sha256
@@ -116,6 +138,6 @@ python3 -IS v13/validate.py
 
 ## Publicații și contribuții
 
-Citați Mihai-Bogdan Simion, Moment Theory V13.0, adresa depozitului și commitul exact. Trimiteți un contraexemplu minimal cu ipoteze și pași reproductibili. Nu a fost aleasă o licență.
+Citați Mihai-Bogdan Simion, Moment Theory V14.0, adresa depozitului și commitul exact. Trimiteți un contraexemplu minimal cu ipoteze și pași reproductibili. Nu a fost aleasă o licență.
 
 [PDF · V13](v13/brief.pdf) · [CITATION.cff](CITATION.cff) · [Contribute](CONTRIBUTING.md) · [Literature](v13/LITERATURE.md) · [Bibliography](BIBLIOGRAPHY.md)

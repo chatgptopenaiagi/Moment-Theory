@@ -1,6 +1,6 @@
 ![Moment Theory](docs/assets/banner.svg)
 
-# MOMENT THEORY · V13.0
+# MOMENT THEORY · V14.0
 
 Founder and Concept Originator — Mihai-Bogdan Simion
 
@@ -8,9 +8,27 @@ Founder and Concept Originator — Mihai-Bogdan Simion
 
 Wir untersuchen, wie Zeit, Ressourcen und Wissen Wege zu einem Ziel öffnen oder schließen. MIDE ist das Versuchslabor der Moment Theory.
 
-[English](README.md) · [Română](README.ro.md) · [Deutsch](README.de.md) · [Website](https://chatgptopenaiagi.github.io/Moment-Theory/de.html) · [PDF](v13/brief.pdf) · [V13.0](v13/README.md)
+[English](README.md) · [Română](README.ro.md) · [Deutsch](README.de.md) · [Website](https://chatgptopenaiagi.github.io/Moment-Theory/de.html) · [PDF](v14/brief.pdf) · [V14.0](v14/README.md)
 
-**67/67 Tests · 26 Lean-Deklarationen · 480 symbolische Entscheidungen · 160 neuronale Antworten**
+## V14 · Welches Budget zählt?
+
+Bei genau zehn Abfragen pro Aufgabe erreichte MIDE 198/720 gegenüber 147/720 für das Journal mit Ablaufprüfung. Bei 5 ms je Aufgabe lag Lite mit 334 vor MIDE mit 279. MIDE ließ 212 Schritte offen. Die Rangfolge hängt vom Budget ab.
+
+Claudes Kritik an V13 führte zur Kontrolle gleicher Nutzung. Das frühere Journal nutzte 3 Abfragen, MIDE 19. V14 prüft 30 neue Aufgaben in 11 Varianten. J ist die Referenz der Auswertung. Das Diagramm zählt korrekte Aussagen. Fehler und Enthaltungen erhalten null Punkte.
+
+[V14 · PDF](v14/brief.pdf) · [H14.1–6](v14/PROTOCOL.md) · [A–J](v14/METHOD.md) · [V13 → V14](v14/RECOVERY.md)
+
+![Richtige Aussagen / 720 · A–I · 10 / 5 ms](docs/assets/budget-de.svg)
+
+## Was hielt der Prüfung stand?
+
+Mittlere Differenzen pro Aufgabe mit deskriptiven gepaarten 95%-Bootstrap-Intervallen. H14.1 Ablaufprüfung vermied 4,23 [3,90, 4,53] falsche Übernahmen. H14.2 MIDE gewann 1,70 [1,33, 2,07] richtige Aussagen gegenüber B. H14.3 gegenüber C in sechs Konfliktfällen blieb unentschieden, 0 [−0,50, 0,50]. H14.4 trennt konstruktiv vier Evidenzfälle.
+
+H14.5 Qwen3-4B erreichte 11/18 mit korrektem Rat und 8/18 ohne Rat. Beide blieben bei 5/6 Tripeln stabil. Nur drei semantische Fälle, anderes Modell als V13 und kein zweiter Ratgeber. H14.6 sparte 2,40 [1,67, 3,07] synthetische Einheiten pro Aufgabe. Menschliche Zeitersparnis bleibt unbekannt.
+
+Bei höchstens zehn Abfragen erreichte A 424 Treffer mit 256 Fehlern. H erreichte 221 mit vier Fehlern. Reine Trefferzahlen können veraltete Vermutungen begünstigen. Eine allgemeine Überlegenheit folgt daraus nicht. Unten stehen Formalisierung, acht Lean-Prüfungen und Gegenbeispiele.
+
+[Results](v14/RESULTS.md) · [JSON](v14/summary.json) · [JSONL · 2970](v14/jobs.jsonl) · [JSONL · 36](v14/neural.jsonl) · [F · A · K](v14/MATH.md) · [Lean](v14/Windows.lean) · [Reproduction](v14/README.md) · [Literature](v14/PRIOR.md) · [License options](v14/LICENSING.md)
 
 ## Ursprung
 
@@ -46,7 +64,9 @@ Wir trennen Realisierbarkeit tᵣ, Zugang tₐ und aktuelle Bestätigung tₖ. W
 
 ![Gültige Begründungen je Schritt, 0 → 2 → 1 → 0](docs/assets/revision-de.svg)
 
-## Versuchslabor
+## V13 · Versuchslabor
+
+**V13 · 67/67 Tests · 26 Lean-Deklarationen · 480 symbolische Entscheidungen · 160 neuronale Antworten**
 
 Acht Strategien bearbeiteten je zehn Aufgaben mit sechs Schritten. Eine korrekte Aussage zählt einen Punkt, Enthaltung keinen. Separat erhielt Qwen2.5-0.5B-Instruct Empfehlungen und zufällig angeordnete Antworten. Seine Auswahl steuerte die Simulation nie.
 
@@ -77,7 +97,7 @@ Neuronales Ergebnis · Alle Gruppen erreichten 5/20. Der erste Buchstabe erschie
 
 [JSON](v13/scores.json) · [V13.0](v13/de.md)
 
-## Evidenz und Grenzen
+## V13 · Evidenz und Grenzen
 
 **IMPLEMENTED** — Zeitfenster und Evidenzrevision
 
@@ -99,13 +119,15 @@ Neuronales Ergebnis · Alle Gruppen erreichten 5/20. Der erste Buchstabe erschie
 
 V9 ist die früheste hier erhaltene Quelle. V10 führte das Diagnosesystem MIDE ein. V11 erfasst Modellrevisionen und Kosten. V12 trennt bestätigte von plausiblen Pfaden. V13 ordnet Belege einzelnen Episoden zu.
 
-[V9](01-Origins/V9.0.ro.txt) · [V10](mide/RESULTS.md) · [V11](v11/README.md) · [V12](v12/RESULTS.md) · [V13](v13/README.md) · [Git](CHANGELOG.md)
+[V9](01-Origins/V9.0.ro.txt) · [V10](mide/RESULTS.md) · [V11](v11/README.md) · [V12](v12/RESULTS.md) · [V13](v13/README.md) · [V14](v14/README.md) · [Git](CHANGELOG.md)
 
 ![V9 → V13](docs/assets/history-de.svg)
 
 ## Reproduktion und Kritik
 
 Im Projektverzeichnis mit Python 3.11+ ausführen. Die Validierung prüft gespeicherte Ergebnisse offline. Der Leitfaden umfasst 67 Tests und Lean 4.14.0 mit Mathlib. Als Nächstes sind stärkere Vergleichsmethoden und Kosten der Evidenzpflege zu untersuchen.
+
+[V14 · reproduction](v14/README.md)
 
 ~~~sh
 sha256sum -c v13/recovered.sha256
@@ -116,6 +138,6 @@ python3 -IS v13/validate.py
 
 ## Publikationen und Beiträge
 
-Zitieren Sie Mihai-Bogdan Simion, Moment Theory V13.0, Repository-URL und genauen Commit. Reichen Sie ein minimales Gegenbeispiel mit Annahmen und reproduzierbaren Schritten ein. Keine Lizenz gewählt.
+Zitieren Sie Mihai-Bogdan Simion, Moment Theory V14.0, Repository-URL und genauen Commit. Reichen Sie ein minimales Gegenbeispiel mit Annahmen und reproduzierbaren Schritten ein. Keine Lizenz gewählt.
 
 [PDF · V13](v13/brief.pdf) · [CITATION.cff](CITATION.cff) · [Contribute](CONTRIBUTING.md) · [Literature](v13/LITERATURE.md) · [Bibliography](BIBLIOGRAPHY.md)

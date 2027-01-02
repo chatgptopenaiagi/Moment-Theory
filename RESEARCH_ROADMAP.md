@@ -18,3 +18,6 @@ Predeclare counterbalanced labels, multiple models, input-length controls and fr
 
 ## V13.0 follow-up
 Preregister fresh tasks with explicit sensor delays and errors. Match probe budgets and costs across an expiry-aware journal, general assumption maintenance and planning baselines. Counterbalance every answer permutation and measure semantic actions beyond one-letter readouts. Treat confirmatory physical tests as a separate program. Retain the current frozen traces.
+
+## V15
+[Price sensitivity, matched advisers and external replication](v14/RESULTS.md#v15).

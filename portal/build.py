@@ -2,6 +2,7 @@
 from html import escape
 from figures import LANGS, ROOT, NAMES, SCORES, build
 from art import art
+from adversarial import add
 
 REPO = 'https://github.com/chatgptopenaiagi/Moment-Theory'
 SITE = 'https://chatgptopenaiagi.github.io/Moment-Theory/'
@@ -47,10 +48,10 @@ def render(i, lang):
     intro=tr('We study how time, resources and knowledge open or close paths to a goal. MIDE is the experimental laboratory of Moment Theory.|Studiem cum timpul, resursele și cunoașterea deschid sau închid căile către un obiectiv. MIDE este laboratorul experimental al Teoriei Momentului.|Wir untersuchen, wie Zeit, Ressourcen und Wissen Wege zu einem Ziel öffnen oder schließen. MIDE ist das Versuchslabor der Moment Theory.')
     html=[]
     toc=[]
-    md=['![Moment Theory](docs/assets/banner.svg)', '# MOMENT THEORY · V13.0',FOUNDER, '**'+goal+'**',intro]
-    links(*zip(LANGUAGE,BOOKS),(tr('Website|Site|Website'),SITE+PAGES[i]),('PDF','v13/brief.pdf'),('V13.0','v13/README.md'))
+    md=['![Moment Theory](docs/assets/banner.svg)', '# MOMENT THEORY · V14.0',FOUNDER, '**'+goal+'**',intro]
+    links(*zip(LANGUAGE,BOOKS),(tr('Website|Site|Website'),SITE+PAGES[i]),('PDF','v14/brief.pdf'),('V14.0','v14/README.md'))
     summary=tr('67/67 tests · 26 Lean declarations · 480 symbolic decisions · 160 neural responses|67/67 teste · 26 declarații Lean · 480 de decizii simbolice · 160 de răspunsuri neuronale|67/67 Tests · 26 Lean-Deklarationen · 480 symbolische Entscheidungen · 160 neuronale Antworten')
-    md.append('**'+summary+'**')
+    add(lang,tr,section,para,links,figure)
     section('origins','Origins|Origini|Ursprung')
     md.append('> '+QUOTE)
     html.append('<blockquote>'+QUOTE+'</blockquote>')
@@ -70,7 +71,8 @@ def render(i, lang):
     para('Track real feasibility tᵣ, access tₐ and current confirmation tₖ separately. Measure tₖ − tₐ only within one episode. At tick 2 a backup proof survives withdrawal. At 3 it expires. The verdict becomes STALE without establishing a physical change.|Separăm realizabilitatea tᵣ, accesul tₐ și confirmarea curentă tₖ. Măsurăm tₖ − tₐ doar în același episod. La pasul 2 rămâne o justificare alternativă. La 3 expiră. Verdictul devine STALE fără a dovedi o schimbare fizică.|Wir trennen Realisierbarkeit tᵣ, Zugang tₐ und aktuelle Bestätigung tₖ. Wir messen tₖ − tₐ nur innerhalb einer Episode. Bei Schritt 2 bleibt eine alternative Begründung. Bei 3 verfällt sie. Das Urteil wird STALE, ohne eine physische Änderung zu belegen.')
     links(('Python','v13/revision.py'),('JSON','v13/examples.json'))
     figure('revision','Live supports by tick, 0 → 2 → 1 → 0|Justificări valide pe pas, 0 → 2 → 1 → 0|Gültige Begründungen je Schritt, 0 → 2 → 1 → 0')
-    section('lab','Experimental laboratory|Laborator experimental|Versuchslabor')
+    section('lab','V13 · Experimental laboratory|V13 · Laborator experimental|V13 · Versuchslabor')
+    md.append('**V13 · '+summary+'**')
     para('Eight policies each faced ten six-step tasks. A correct assertion earns one point. Abstentions earn none. Separately, Qwen2.5-0.5B-Instruct received advice and randomized answer positions. Its choices never controlled the simulator.|Opt strategii au parcurs fiecare zece sarcini de șase pași. O afirmație corectă valorează un punct. Abținerea nu aduce puncte. Separat, Qwen2.5-0.5B-Instruct a primit recomandări și opțiuni în poziții aleatorii. Alegerile sale nu au controlat simularea.|Acht Strategien bearbeiteten je zehn Aufgaben mit sechs Schritten. Eine korrekte Aussage zählt einen Punkt, Enthaltung keinen. Separat erhielt Qwen2.5-0.5B-Instruct Empfehlungen und zufällig angeordnete Antworten. Seine Auswahl steuerte die Simulation nie.')
     links(('Protocol','v13/PROTOCOL.md'),('A–H','v13/policies.py'),('JSONL · 480','v13/symbolic.jsonl'),('JSONL · 160','v13/readout.jsonl'))
     figure('architecture','Symbolic and neural experiments|Experimente simbolice și neuronale|Symbolische und neuronale Versuche')
@@ -86,7 +88,7 @@ def render(i, lang):
     para('Against journal B, which ignores expiry, F missed 0 versus 3 of 9 openings. Median observed delay was zero for both. Reuse of invalid conclusions and wasted attempts each fell from 8 to 0. Accuracy rose by 16.7 percentage points (paired 95% bootstrap interval 5.0–28.3 across ten jobs). C is a restricted ATMS-style policy. G and H remove expiry and the alternative route respectively.|Față de jurnalul B, care ignoră expirarea, F a ratat 0 față de 3 din 9 deschideri. Mediana întârzierii observate a fost zero pentru ambele. Reutilizările concluziilor invalidate și încercările inutile au scăzut fiecare de la 8 la 0. Precizia a crescut cu 16,7 puncte procentuale (interval bootstrap perechi 95% între 5,0 și 28,3 pentru zece sarcini). C este o strategie restrânsă de tip ATMS. G elimină expirarea, H ruta alternativă.|Gegenüber Journal B ohne Ablaufprüfung verpasste F 0 statt 3 von 9 Öffnungen. Der Median der beobachteten Verzögerung war bei beiden null. Wiederverwendungen ungültiger Schlüsse und unnötige Versuche sanken jeweils von 8 auf 0. Der Anteil richtiger Antworten stieg um 16,7 Prozentpunkte (gepaartes 95%-Bootstrap-Intervall 5,0–28,3 für zehn Aufgaben). C ist eine eingeschränkte ATMS-artige Strategie. G entfernt die Ablaufprüfung, H den alternativen Weg.')
     para('Neural result · Every arm scored 5/20. The first letter appeared 152/160 times. Rotating the mapping changed 72/80 actions. Strong position bias limits interpretation. No neural advantage was observed.|Rezultat neuronal · Toate strategiile au obținut 5/20. Prima literă a apărut de 152/160 ori. Rotirea corespondenței a schimbat 72/80 de acțiuni. Preferința pentru poziție limitează interpretarea. Nu s-a observat avantaj neuronal.|Neuronales Ergebnis · Alle Gruppen erreichten 5/20. Der erste Buchstabe erschien 152/160 Mal. Die Rotation der Zuordnung änderte 72/80 Aktionen. Die starke Positionspräferenz begrenzt die Aussagekraft. Kein neuronaler Vorteil beobachtet.')
     links(('JSON','v13/scores.json'),('V13.0',['v13/README.md','v13/ro.md','v13/de.md'][i]))
-    section('limits','Evidence and limits|Dovezi și limite|Evidenz und Grenzen')
+    section('limits','V13 · Evidence and limits|V13 · Dovezi și limite|V13 · Evidenz und Grenzen')
     for status,line in [
         ('IMPLEMENTED','Temporal windows and evidence revision|Ferestre temporale și revizuirea dovezilor|Zeitfenster und Evidenzrevision'),
         ('FORMALLY VERIFIED','26 Lean declarations across versions, including 11 in V13. Scope includes discrete onset and support alternatives.|26 de declarații Lean în total, dintre care 11 în V13. Includ primul moment discret și justificări alternative.|26 Lean-Deklarationen insgesamt, davon 11 in V13. Darunter diskreter Beginn und alternative Begründungen.'),
@@ -100,29 +102,31 @@ def render(i, lang):
     links(('Lean 4','11-Formal-Proofs/README.md'),('Lean · log','v13/lean-check.txt'),('Registry','SCIENTIFIC_STATUS.md'),('Counterexamples','COUNTEREXAMPLES.md'))
     section('history','Research history|Istoria cercetării|Forschungsgeschichte')
     para('V9 is the earliest source preserved here. V10 introduced the Mathematical Impossibility Diagnostic Engine (MIDE). V11 tracks model revisions and costs. V12 separates confirmed and plausible paths. V13 ties evidence to episodes.|V9 este prima sursă păstrată aici. V10 introduce motorul de diagnosticare a imposibilității (MIDE). V11 urmărește reviziile modelului și costurile. V12 separă traseele confirmate de cele plauzibile. V13 asociază dovezile cu episoade.|V9 ist die früheste hier erhaltene Quelle. V10 führte das Diagnosesystem MIDE ein. V11 erfasst Modellrevisionen und Kosten. V12 trennt bestätigte von plausiblen Pfaden. V13 ordnet Belege einzelnen Episoden zu.')
-    links(('V9','01-Origins/V9.0.ro.txt'),('V10','mide/RESULTS.md'),('V11','v11/README.md'),('V12','v12/RESULTS.md'),('V13','v13/README.md'),('Git','CHANGELOG.md'))
+    links(('V9','01-Origins/V9.0.ro.txt'),('V10','mide/RESULTS.md'),('V11','v11/README.md'),('V12','v12/RESULTS.md'),('V13','v13/README.md'),('V14','v14/README.md'),('Git','CHANGELOG.md'))
     figure('history','V9 → V13')
     section('verify','Reproduce and challenge|Reproducere și critică|Reproduktion und Kritik')
     para('Run from the repository root with Python 3.11+. The validator checks stored results offline. See the guide for all 67 tests and Lean 4.14.0 with Mathlib. Next, test stronger comparators and measure the cost of maintaining evidence.|Rulați din rădăcina depozitului cu Python 3.11+. Validatorul verifică local rezultatele păstrate. Ghidul acoperă cele 67 de teste și Lean 4.14.0 cu Mathlib. Urmează comparații mai exigente și măsurarea costului întreținerii dovezilor.|Im Projektverzeichnis mit Python 3.11+ ausführen. Die Validierung prüft gespeicherte Ergebnisse offline. Der Leitfaden umfasst 67 Tests und Lean 4.14.0 mit Mathlib. Als Nächstes sind stärkere Vergleichsmethoden und Kosten der Evidenzpflege zu untersuchen.')
+    links(('V14 · reproduction','v14/README.md'))
     cmd='sha256sum -c v13/recovered.sha256\npython3 -IS v13/validate.py'
     md.append('~~~sh\n'+cmd+'\n~~~')
     html.append('<pre>'+cmd+'</pre>')
     links(('Reproduction','REPRODUCIBILITY.md'),('Roadmap','RESEARCH_ROADMAP.md'),('Questions','OPEN_QUESTIONS.md'))
     section('cite','Publications and contributions|Publicații și contribuții|Publikationen und Beiträge')
-    para('Cite Mihai-Bogdan Simion, Moment Theory V13.0, repository URL and exact commit. Submit a minimal counterexample with assumptions and reproducible steps. No license has been selected.|Citați Mihai-Bogdan Simion, Moment Theory V13.0, adresa depozitului și commitul exact. Trimiteți un contraexemplu minimal cu ipoteze și pași reproductibili. Nu a fost aleasă o licență.|Zitieren Sie Mihai-Bogdan Simion, Moment Theory V13.0, Repository-URL und genauen Commit. Reichen Sie ein minimales Gegenbeispiel mit Annahmen und reproduzierbaren Schritten ein. Keine Lizenz gewählt.')
+    para('Cite Mihai-Bogdan Simion, Moment Theory V14.0, repository URL and exact commit. Submit a minimal counterexample with assumptions and reproducible steps. No license has been selected.|Citați Mihai-Bogdan Simion, Moment Theory V14.0, adresa depozitului și commitul exact. Trimiteți un contraexemplu minimal cu ipoteze și pași reproductibili. Nu a fost aleasă o licență.|Zitieren Sie Mihai-Bogdan Simion, Moment Theory V14.0, Repository-URL und genauen Commit. Reichen Sie ein minimales Gegenbeispiel mit Annahmen und reproduzierbaren Schritten ein. Keine Lizenz gewählt.')
     links(('PDF · V13','v13/brief.pdf'),('CITATION.cff','CITATION.cff'),('Contribute','CONTRIBUTING.md'),('Literature','v13/LITERATURE.md'),('Bibliography','BIBLIOGRAPHY.md'))
     nav=' '.join(anchor(page,label) for page,label in zip(PAGES,LANGUAGE))
+    summary=tr('198/720 MIDE · 147/720 Expiry journal · 334/720 Lite (5 ms) · 279/720 MIDE (5 ms)|198/720 MIDE · 147/720 Jurnal cu expirare · 334/720 Lite (5 ms) · 279/720 MIDE (5 ms)|198/720 MIDE · 147/720 Ablaufjournal · 334/720 Lite (5 ms) · 279/720 MIDE (5 ms)').replace('198/720 MIDE','198/720 MIDE (10)').replace('147/720 ','147/720 (10) ')
     stats=''.join('<div><b>'+x.split(' ',1)[0]+'</b>'+x.split(' ',1)[1]+'</div>' for x in summary.split(' · '))
     page=f'''<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Moment Theory · V13.0 — {goal}</title>
+<title>Moment Theory · V14.0 — {goal}</title>
 <meta name="description" content="{intro}"><meta property="og:image" content="{SITE}assets/social.png">
-<meta property="og:title" content="Moment Theory · V13.0"><meta property="og:description" content="{intro}">
+<meta property="og:title" content="Moment Theory · V14.0"><meta property="og:description" content="{intro}">
 <link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="style.css"></head>
 <body><header><nav><a href="{REPO}"><img src="assets/logo.svg" width="38" height="38" alt=""> GitHub ↗</a><div>{nav}</div></nav>
-<div class="hero"><div><small>V13.0 &nbsp; / &nbsp; {LANGUAGE[i]}</small><h1>Moment Theory</h1>
+<div class="hero"><div><small>V14.0 &nbsp; / &nbsp; {LANGUAGE[i]}</small><h1>Moment Theory</h1>
 <h2>{goal}</h2><p>{intro}</p><p class="by">{FOUNDER}</p>
-<a class="cta" href="#results">{tr('Explore results|Vezi rezultatele|Ergebnisse ansehen')} ↓</a></div>
+<a class="cta" href="#adversarial">{tr('Explore results|Vezi rezultatele|Ergebnisse ansehen')} ↓</a></div>
 <img src="assets/orbit.svg" alt=""></div></header>
 <main><div class="stats">{stats}</div><aside>{' '.join(toc)}</aside>
 {''.join(html)}</div></section></main><footer>{FOUNDER} · {anchor(REPO,'GitHub ↗')}</footer></body></html>'''

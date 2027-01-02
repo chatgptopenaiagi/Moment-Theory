@@ -13,3 +13,6 @@ Reviewed the full Git object set, remote references, GitHub inventories, experim
 
 ## Mission 002 · V13 portal
 The portal adds original generated SVG artwork, a PNG rasterization, static HTML, CSS and documentation. No scripts execute on page load. The site includes no analytics, model files, external fonts or third-party image assets. The GitHub repository preview uses a separate upload control. The prepared [PNG](docs/assets/social.png) is also the site's Open Graph image. The pre-portal tag preserves the prior presentation. No project license was added.
+
+## Mission 003
+New artifacts are original program text, generated Boolean records, semantic test prompts and outputs, vector diagrams, a rasterized banner and a generated PDF. The local Qwen3 file is identified by digest only. No model weights or third-party packages are included. The license decision remains pending.

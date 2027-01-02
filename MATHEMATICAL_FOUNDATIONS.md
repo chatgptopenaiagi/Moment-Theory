@@ -134,3 +134,5 @@ With a random trajectory, τ(ω) is a first-passage variable, possibly infinite.
 $$G(N)=\sum_{i=1}^N(a_i-b_i-r_i)-s.$$
 
 Charge setup once, diagnosis and matched operational costs to b, revision and maintenance to r, and count failed probes and recovery once on the corresponding side. In one unit strict gain requires cumulative marginal savings above setup. If every marginal saving is nonpositive and setup is nonnegative, strict gain never occurs. Partial reuse can reduce setup while recurring updates erase savings. Evaluate each resource separately. Use Pareto dominance for matched outcome vectors, never treating an unobserved dimension as zero. The F17 example in v13/models.py passes from equality to gain to loss.
+
+## V14 · [Temporal cuts, scope and Lean inventory](v14/MATH.md)

@@ -47,3 +47,9 @@ for source in (ROOT/'docs/assets').glob('*.svg'):
         bars = tree.findall(".//{*}rect[@height='20']")
         assert [int(x.get('width')) for x in bars] == [5*scores[a]['correct'] for a in 'ABCDEFGH']
 print('Portal checks OK')
+measures=json.loads((ROOT/'v14/summary.json').read_text())['totals']
+for lang in ('en','ro','de'):
+    chart=ET.parse(ROOT/f'docs/assets/budget-{lang}.svg')
+    bars=chart.findall(".//{*}rect[@height='14']")
+    assert [float(b.get('width'))*2 for b in bars]==[
+        measures[m][a]['correct'] for a in 'ABCDEFGHI' for m in ('forced','time')]

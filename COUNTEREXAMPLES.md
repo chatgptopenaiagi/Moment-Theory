@@ -28,3 +28,6 @@
 - C18 · A certificate arriving at 5 about [2,4) cannot establish current access on [5,7). The first episode was missed. A valid receipt at 6 belongs to the second.
 - C19 · Confirmed-only medians can tie at zero while one policy misses three of nine openings and another misses none. Report censoring, denominators and penalties.
 - C20 · Withdrawal of one support need not retract access. In v13/examples.json the independent backup remains valid until tick 3.
+
+## V14
+A false positive at 0 with true onset at 1 reverses the proposed order. See [falseEarly](v14/Windows.lean). The simple journal also beat H on raw hits while incurring many more errors. See [negative controls](v14/RESULTS.md).

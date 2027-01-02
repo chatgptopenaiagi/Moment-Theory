@@ -70,3 +70,34 @@ class Checks(u.TestCase):
         a.update(0,[],[('root',1,1,2,None),('child',2,1,4,'root'),('alt',2,1,3,None)])
         self.assertEqual(a.update(1,['root'],[]),{2:1})
         self.assertEqual(a.update(3,[],[]),{})
+
+    def test_graph_disagreement(self):
+        import json
+        from pathlib import Path
+        import xml.etree.ElementTree as tree
+        root=Path(__file__).resolve().parents[1]
+        summary=json.loads((root/'v14/summary.json').read_text())
+        expected=[summary['totals'][mode][arm]['correct'] for arm in ARMS for mode in ('forced','time')]
+        for lang in ['en','ro','de']:
+            svg=tree.parse(root/f'docs/assets/budget-{lang}.svg')
+            bars=[2*float(b.get('width')) for b in svg.findall(".//{*}rect[@height='14']")]
+            self.assertEqual(bars,expected)
+            bars[0]+=1
+            self.assertNotEqual(bars,expected)
+
+    def test_duplicate_and_rotation(self):
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from .analyze import neural
+        with TemporaryDirectory() as temp:
+            path=Path(temp)/'fake.jsonl'
+            rows=[row|dict(timing=dict(cache_n=0,prompt_n=1,predicted_n=1),ns=1,answer=row['opts'][0])
+                  for row in trials()]
+            path.write_text(''.join(json.dumps(r)+'\n' for r in rows))
+            self.assertEqual(neural(path)[1]['positions'],[18,0,0])
+            self.assertEqual(neural(path)[1]['correct'],6)
+            rows[1]=rows[0]
+            path.write_text(''.join(json.dumps(r)+'\n' for r in rows))
+            with self.assertRaises(AssertionError):
+                neural(path)

@@ -15,3 +15,6 @@
 - Q14 What evidence narrows delay bounds without assuming a single hidden transition?
 - Q15 Can an expiry-aware journal with identical probes match F at lower cost?
 - Q16 Does a balanced semantic action interface preserve correct use of advice across model families?
+
+## V14
+Would the advice effect survive an equally correct plain Boolean adviser? Would a different ratio of error cost to abstention cost reverse the cost comparison?

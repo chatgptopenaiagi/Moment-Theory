@@ -1,6 +1,6 @@
 ![Moment Theory](docs/assets/banner.svg)
 
-# MOMENT THEORY · V13.0
+# MOMENT THEORY · V14.0
 
 Founder and Concept Originator — Mihai-Bogdan Simion
 
@@ -8,9 +8,27 @@ Founder and Concept Originator — Mihai-Bogdan Simion
 
 We study how time, resources and knowledge open or close paths to a goal. MIDE is the experimental laboratory of Moment Theory.
 
-[English](README.md) · [Română](README.ro.md) · [Deutsch](README.de.md) · [Website](https://chatgptopenaiagi.github.io/Moment-Theory/index.html) · [PDF](v13/brief.pdf) · [V13.0](v13/README.md)
+[English](README.md) · [Română](README.ro.md) · [Deutsch](README.de.md) · [Website](https://chatgptopenaiagi.github.io/Moment-Theory/index.html) · [PDF](v14/brief.pdf) · [V14.0](v14/README.md)
 
-**67/67 tests · 26 Lean declarations · 480 symbolic decisions · 160 neural responses**
+## V14 · Which budget matters?
+
+With exactly ten reads per task, MIDE scored 198/720 against 147/720 for an expiry-aware journal. With 5 ms per task, Lite led MIDE 334 to 279. MIDE left 212 ticks unfinished. The ranking depends on the constraint.
+
+Claude’s critique of V13 prompted a matched-use control. The old journal used 3 reads against 19 for MIDE. V14 tests 30 new tasks in 11 regimes. J is the evaluator’s truth reference. The chart compares correct assertions, with errors and abstentions both scoring zero.
+
+[V14 · PDF](v14/brief.pdf) · [H14.1–6](v14/PROTOCOL.md) · [A–J](v14/METHOD.md) · [V13 → V14](v14/RECOVERY.md)
+
+![Correct assertions / 720 · A–I · 10 / 5 ms](docs/assets/budget-en.svg)
+
+## What survived the controls?
+
+Mean differences per task with descriptive paired 95% bootstrap intervals. H14.1 expiry avoided 4.23 [3.90, 4.53] wrong carryovers. H14.2 MIDE gained 1.70 [1.33, 2.07] correct assertions over B. H14.3 against C on six conflict tasks was inconclusive, 0 [−0.50, 0.50]. H14.4 distinguishes four evidence states by construction.
+
+H14.5 Qwen3-4B scored 11/18 with correct advice and 8/18 unaided. Both were stable in 5/6 triples. Just three semantic cases, a different model from V13 and no competing adviser. H14.6 saved 2.40 [1.67, 3.07] synthetic units per task. Human savings remain unknown.
+
+At a cap of ten, A achieved 424 correct with 256 errors. H achieved 221 with four errors. Counting only hits can favor stale guesses. No general superiority follows. See the formal scope, eight Lean proof checks and counterexamples below.
+
+[Results](v14/RESULTS.md) · [JSON](v14/summary.json) · [JSONL · 2970](v14/jobs.jsonl) · [JSONL · 36](v14/neural.jsonl) · [F · A · K](v14/MATH.md) · [Lean](v14/Windows.lean) · [Reproduction](v14/README.md) · [Literature](v14/PRIOR.md) · [License options](v14/LICENSING.md)
 
 ## Origins
 
@@ -46,7 +64,9 @@ Track real feasibility tᵣ, access tₐ and current confirmation tₖ separatel
 
 ![Live supports by tick, 0 → 2 → 1 → 0](docs/assets/revision-en.svg)
 
-## Experimental laboratory
+## V13 · Experimental laboratory
+
+**V13 · 67/67 tests · 26 Lean declarations · 480 symbolic decisions · 160 neural responses**
 
 Eight policies each faced ten six-step tasks. A correct assertion earns one point. Abstentions earn none. Separately, Qwen2.5-0.5B-Instruct received advice and randomized answer positions. Its choices never controlled the simulator.
 
@@ -77,7 +97,7 @@ Neural result · Every arm scored 5/20. The first letter appeared 152/160 times.
 
 [JSON](v13/scores.json) · [V13.0](v13/README.md)
 
-## Evidence and limits
+## V13 · Evidence and limits
 
 **IMPLEMENTED** — Temporal windows and evidence revision
 
@@ -99,13 +119,15 @@ Neural result · Every arm scored 5/20. The first letter appeared 152/160 times.
 
 V9 is the earliest source preserved here. V10 introduced the Mathematical Impossibility Diagnostic Engine (MIDE). V11 tracks model revisions and costs. V12 separates confirmed and plausible paths. V13 ties evidence to episodes.
 
-[V9](01-Origins/V9.0.ro.txt) · [V10](mide/RESULTS.md) · [V11](v11/README.md) · [V12](v12/RESULTS.md) · [V13](v13/README.md) · [Git](CHANGELOG.md)
+[V9](01-Origins/V9.0.ro.txt) · [V10](mide/RESULTS.md) · [V11](v11/README.md) · [V12](v12/RESULTS.md) · [V13](v13/README.md) · [V14](v14/README.md) · [Git](CHANGELOG.md)
 
 ![V9 → V13](docs/assets/history-en.svg)
 
 ## Reproduce and challenge
 
 Run from the repository root with Python 3.11+. The validator checks stored results offline. See the guide for all 67 tests and Lean 4.14.0 with Mathlib. Next, test stronger comparators and measure the cost of maintaining evidence.
+
+[V14 · reproduction](v14/README.md)
 
 ~~~sh
 sha256sum -c v13/recovered.sha256
@@ -116,6 +138,6 @@ python3 -IS v13/validate.py
 
 ## Publications and contributions
 
-Cite Mihai-Bogdan Simion, Moment Theory V13.0, repository URL and exact commit. Submit a minimal counterexample with assumptions and reproducible steps. No license has been selected.
+Cite Mihai-Bogdan Simion, Moment Theory V14.0, repository URL and exact commit. Submit a minimal counterexample with assumptions and reproducible steps. No license has been selected.
 
 [PDF · V13](v13/brief.pdf) · [CITATION.cff](CITATION.cff) · [Contribute](CONTRIBUTING.md) · [Literature](v13/LITERATURE.md) · [Bibliography](BIBLIOGRAPHY.md)

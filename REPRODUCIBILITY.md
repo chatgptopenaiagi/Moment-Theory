@@ -56,3 +56,6 @@ rsvg-convert docs/assets/social.svg -o docs/assets/social.png
 python3 portal/check.py
 git diff --exit-code -- README.md README.ro.md README.de.md docs
 ~~~
+
+## V14.0 · [Offline reproduction and independent analysis](v14/README.md)
+The preceding 67 tests and 26 declarations describe V13. V14 adds eleven Python tests and eight Lean proof checks separately.

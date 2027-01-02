@@ -54,3 +54,6 @@ The JSON field verification records checker outcome, distinct from this evidence
 - HYPOTHETICAL · Generalization beyond synthetic episodes, physical-scale interpretation and original theory contributions.
 - UNKNOWN · Total comparative costs, undisclosed historical timings, population effects and causation of position preference.
 - NOT_EXECUTED · Confirmatory trial, complete general ATMS/POMDP comparisons, multi-model end-to-end temporal agents, physical or quantum validation. V13 is an exploratory milestone.
+
+## V14.0
+IMPLEMENTED — [benchmark](v14/METHOD.md). FORMALLY VERIFIED — [bounded claims and conditional order](v14/MATH.md). EXPERIMENTALLY SUPPORTED under the registered rules — H14.1, H14.2, H14.5 (three-case pilot), H14.6 (synthetic units). H14.4 is a fixture check. INCONCLUSIVE — H14.3. The time-cap comparison contradicts any claim that full MIDE always matches Lite. UNKNOWN — general superiority, human savings and novelty. NOT EXECUTED — external replication. [Detailed results](v14/RESULTS.md).
